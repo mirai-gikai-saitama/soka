@@ -1,9 +1,13 @@
 {
   "site": {
-    "name": "みらい議会 Lite 草加市版（データ準備中）",
+    "name": "みらい議会＠草加市",
+    "cityName": "草加市",
+    "preparing": true,
+    "councilUrl": "https://www.city.soka.saitama.jp/cont/s1102/010/010/01.html",
+    "contactUrl": "https://github.com/mirai-gikai-saitama/soka/issues",
     "operator": "mirai-gikai-saitama",
     "updated": "2026-12-14",
-    "sourceCodeUrl": "https://github.com/mirai-gikai-lite/local-mirai-gikai/tree/908e25f36fe89a5e55ce97b8592a7bb5ee16d99f"
+    "sourceCodeUrl": "https://github.com/mirai-gikai-lite/local-mirai-gikai/tree/07ed4acdb4cc28bcdc5aab1daa94e406763f52a5"
   },
   "council_sessions": []
 }

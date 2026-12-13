@@ -23,7 +23,7 @@ jobs:
       - uses: actions/checkout@v6
         with:
           repository: mirai-gikai-lite/local-mirai-gikai
-          ref: 908e25f36fe89a5e55ce97b8592a7bb5ee16d99f
+          ref: 07ed4acdb4cc28bcdc5aab1daa94e406763f52a5
           path: lite
           persist-credentials: false
       - uses: actions/setup-node@v6
@@ -37,6 +37,7 @@ jobs:
       - run: pnpm build:json
         working-directory: lite
         env:
+          GIKAI_URL: https://mirai-gikai-saitama.github.io/soka/
           GIKAI_JSON: ${{ github.workspace }}/data.json
       - uses: actions/upload-pages-artifact@v4
         with:
