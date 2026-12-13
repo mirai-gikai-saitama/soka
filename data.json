@@ -1,0 +1,9 @@
+{
+  "site": {
+    "name": "みらい議会 Lite 草加市版（データ準備中）",
+    "operator": "mirai-gikai-saitama",
+    "updated": "2026-12-14",
+    "sourceCodeUrl": "https://github.com/mirai-gikai-lite/local-mirai-gikai/tree/908e25f36fe89a5e55ce97b8592a7bb5ee16d99f"
+  },
+  "council_sessions": []
+}
