@@ -2,12 +2,2908 @@
   "site": {
     "name": "みらい議会＠草加市",
     "cityName": "草加市",
-    "preparing": true,
+    "preparing": false,
     "councilUrl": "https://www.city.soka.saitama.jp/cont/s1102/010/010/01.html",
     "contactUrl": "https://github.com/mirai-gikai-saitama/soka/issues",
     "operator": "mirai-gikai-saitama",
     "updated": "2026-12-14",
     "sourceCodeUrl": "https://github.com/mirai-gikai-lite/local-mirai-gikai/tree/07ed4acdb4cc28bcdc5aab1daa94e406763f52a5"
   },
-  "council_sessions": []
+  "council_sessions": [
+    {
+      "id": "soka-2026-12",
+      "slug": "soka-2026-12",
+      "name": "令和8年12月定例会",
+      "start_date": "2026-12-03",
+      "end_date": "2026-12-21",
+      "council_url": "http://www.soka-shigikai.jp/g07_gian_shosai.asp?KaigiID=135"
+    },
+    {
+      "id": "soka-2026-09",
+      "slug": "soka-2026-09",
+      "name": "令和8年9月定例会",
+      "start_date": "2026-08-27",
+      "end_date": "2026-09-16",
+      "council_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg581_R0809_gaiyou.pdf"
+    },
+    {
+      "id": "soka-2026-02",
+      "slug": "soka-2026-02",
+      "name": "令和8年2月定例会",
+      "start_date": "2026-02-18",
+      "end_date": "2026-03-18",
+      "council_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg549_gaiyo.pdf"
+    },
+    {
+      "id": "soka-2025-12",
+      "slug": "soka-2025-12",
+      "name": "令和7年12月定例会",
+      "start_date": "2025-12-04",
+      "end_date": "2025-12-22",
+      "council_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg539_R071222kekka%20.pdf"
+    },
+    {
+      "id": "soka-2025-09",
+      "slug": "soka-2025-09",
+      "name": "令和7年9月定例会",
+      "start_date": "2025-09-04",
+      "end_date": "2025-09-30",
+      "council_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg494_gianhokoku.pdf"
+    },
+    {
+      "id": "soka-2025-02",
+      "slug": "soka-2025-02",
+      "name": "令和7年2月定例会",
+      "start_date": "2025-02-19",
+      "end_date": "2025-03-19",
+      "council_url": "https://www.city.soka.saitama.jp/kohosoka/r07/25050100/No.257.pdf"
+    },
+    {
+      "id": "soka-2024-12",
+      "slug": "soka-2024-12",
+      "name": "令和6年12月定例会",
+      "start_date": "2024-12-05",
+      "end_date": "2024-12-23",
+      "council_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg440_Kg428_R612sityoteisyutugiann.pdf"
+    },
+    {
+      "id": "soka-2024-06",
+      "slug": "soka-2024-06",
+      "name": "令和6年6月定例会",
+      "start_date": "2024-06-06",
+      "end_date": "2024-06-24",
+      "council_url": "https://www.city.soka.saitama.jp/kohosoka/r06/24080150/2408sigi_04.pdf"
+    },
+    {
+      "id": "soka-2023-02",
+      "slug": "soka-2023-02",
+      "name": "令和5年2月定例会",
+      "start_date": "2023-02-22",
+      "end_date": "2023-03-23",
+      "council_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg339_gian.pdf"
+    }
+  ],
+  "bills": [
+    {
+      "id": "soka-2026-12-bill-67",
+      "council_session_id": "soka-2026-12",
+      "bill_number": "議案第67号",
+      "name": "令和8年度一般会計補正予算（第4号）",
+      "status": "plenary_session",
+      "publish_status": "published",
+      "discussion_summary": "12月7日の議案質疑で、佐藤敬治議員と平野厚子議員がこの議案について質疑しました。"
+    },
+    {
+      "id": "soka-2026-12-bill-68",
+      "council_session_id": "soka-2026-12",
+      "bill_number": "議案第68号",
+      "name": "令和8年度草加市駐車場事業特別会計補正予算（第1号）",
+      "status": "plenary_session",
+      "publish_status": "published",
+      "discussion_summary": "12月7日の議案質疑で、平野厚子議員がこの議案について質疑しました。"
+    },
+    {
+      "id": "soka-2026-12-bill-69",
+      "council_session_id": "soka-2026-12",
+      "bill_number": "議案第69号",
+      "name": "令和8年度草加都市計画事業新田駅西口土地区画整理事業特別会計補正予算（第2号）",
+      "status": "plenary_session",
+      "publish_status": "published"
+    },
+    {
+      "id": "soka-2026-12-bill-70",
+      "council_session_id": "soka-2026-12",
+      "bill_number": "議案第70号",
+      "name": "令和8年度草加市国民健康保険特別会計補正予算（第2号）",
+      "status": "plenary_session",
+      "publish_status": "published"
+    },
+    {
+      "id": "soka-2026-12-bill-71",
+      "council_session_id": "soka-2026-12",
+      "bill_number": "議案第71号",
+      "name": "令和8年度草加市介護保険特別会計補正予算（第2号）",
+      "status": "plenary_session",
+      "publish_status": "published"
+    },
+    {
+      "id": "soka-2026-12-bill-72",
+      "council_session_id": "soka-2026-12",
+      "bill_number": "議案第72号",
+      "name": "令和8年度草加市後期高齢者医療特別会計補正予算（第2号）",
+      "status": "plenary_session",
+      "publish_status": "published"
+    },
+    {
+      "id": "soka-2026-12-bill-73",
+      "council_session_id": "soka-2026-12",
+      "bill_number": "議案第73号",
+      "name": "令和8年度草加市水道事業会計補正予算（第1号）",
+      "status": "plenary_session",
+      "publish_status": "published"
+    },
+    {
+      "id": "soka-2026-12-bill-74",
+      "council_session_id": "soka-2026-12",
+      "bill_number": "議案第74号",
+      "name": "令和8年度草加市立病院事業会計補正予算（第2号）",
+      "status": "plenary_session",
+      "publish_status": "published"
+    },
+    {
+      "id": "soka-2026-12-bill-75",
+      "council_session_id": "soka-2026-12",
+      "bill_number": "議案第75号",
+      "name": "令和8年度草加市公共下水道事業会計補正予算（第1号）",
+      "status": "plenary_session",
+      "publish_status": "published"
+    },
+    {
+      "id": "soka-2026-12-bill-76",
+      "council_session_id": "soka-2026-12",
+      "bill_number": "議案第76号",
+      "name": "草加市監査委員に関する条例の一部を改正する条例の制定について",
+      "status": "plenary_session",
+      "publish_status": "published",
+      "discussion_summary": "12月7日の議案質疑で、平野厚子議員がこの議案について質疑しました。"
+    },
+    {
+      "id": "soka-2026-12-bill-77",
+      "council_session_id": "soka-2026-12",
+      "bill_number": "議案第77号",
+      "name": "草加市市長等の給与等に関する条例及び議会の議員の議員報酬及び費用弁償等に関する条例の一部を改正する条例の制定について",
+      "status": "plenary_session",
+      "publish_status": "published"
+    },
+    {
+      "id": "soka-2026-12-bill-78",
+      "council_session_id": "soka-2026-12",
+      "bill_number": "議案第78号",
+      "name": "草加市職員の給与に関する条例等の一部を改正する条例の制定について",
+      "status": "plenary_session",
+      "publish_status": "published",
+      "discussion_summary": "12月7日の議案質疑で、平野厚子議員がこの議案について質疑しました。"
+    },
+    {
+      "id": "soka-2026-12-bill-79",
+      "council_session_id": "soka-2026-12",
+      "bill_number": "議案第79号",
+      "name": "草加市会計年度任用職員の給与及び費用弁償に関する条例等の一部を改正する条例の制定について",
+      "status": "plenary_session",
+      "publish_status": "published",
+      "discussion_summary": "12月7日の議案質疑で、平野厚子議員がこの議案について質疑しました。"
+    },
+    {
+      "id": "soka-2026-12-bill-80",
+      "council_session_id": "soka-2026-12",
+      "bill_number": "議案第80号",
+      "name": "草加市体育施設設置及び管理条例の一部を改正する条例の制定について",
+      "status": "plenary_session",
+      "publish_status": "published"
+    },
+    {
+      "id": "soka-2026-12-bill-81",
+      "council_session_id": "soka-2026-12",
+      "bill_number": "議案第81号",
+      "name": "草加市放課後児童健全育成事業の設備及び運営に関する基準を定める条例の一部を改正する条例の制定について",
+      "status": "plenary_session",
+      "publish_status": "published"
+    },
+    {
+      "id": "soka-2026-12-bill-82",
+      "council_session_id": "soka-2026-12",
+      "bill_number": "議案第82号",
+      "name": "草加市障害福祉サービス事業所設置及び管理条例の一部を改正する条例の制定について",
+      "status": "plenary_session",
+      "publish_status": "published"
+    },
+    {
+      "id": "soka-2026-12-bill-83",
+      "council_session_id": "soka-2026-12",
+      "bill_number": "議案第83号",
+      "name": "草加市道路占用料徴収条例の一部を改正する条例の制定について",
+      "status": "plenary_session",
+      "publish_status": "published"
+    },
+    {
+      "id": "soka-2026-12-bill-84",
+      "council_session_id": "soka-2026-12",
+      "bill_number": "議案第84号",
+      "name": "草加市下水道条例及び草加市水洗便所改造資金融資条例の一部を改正する条例の制定について",
+      "status": "plenary_session",
+      "publish_status": "published"
+    },
+    {
+      "id": "soka-2026-12-bill-85",
+      "council_session_id": "soka-2026-12",
+      "bill_number": "議案第85号",
+      "name": "西町職員住宅解体工事請負契約の締結について",
+      "status": "plenary_session",
+      "publish_status": "published"
+    },
+    {
+      "id": "soka-2026-12-bill-86",
+      "council_session_id": "soka-2026-12",
+      "bill_number": "議案第86号",
+      "name": "新田駅東口地区新田東口交通広場整備工事請負契約の締結について",
+      "status": "plenary_session",
+      "publish_status": "published"
+    },
+    {
+      "id": "soka-2026-12-bill-87",
+      "council_session_id": "soka-2026-12",
+      "bill_number": "議案第87号",
+      "name": "財産の取得の変更について",
+      "status": "plenary_session",
+      "publish_status": "published"
+    },
+    {
+      "id": "soka-2026-12-bill-88",
+      "council_session_id": "soka-2026-12",
+      "bill_number": "議案第88号",
+      "name": "指定管理者の指定について",
+      "status": "plenary_session",
+      "publish_status": "published",
+      "discussion_summary": "第88号〜第98号の11件は、いずれも件名が「指定管理者の指定について」で、公式の議案一覧に施設名の記載はありません。"
+    },
+    {
+      "id": "soka-2026-12-bill-89",
+      "council_session_id": "soka-2026-12",
+      "bill_number": "議案第89号",
+      "name": "指定管理者の指定について",
+      "status": "plenary_session",
+      "publish_status": "published"
+    },
+    {
+      "id": "soka-2026-12-bill-90",
+      "council_session_id": "soka-2026-12",
+      "bill_number": "議案第90号",
+      "name": "指定管理者の指定について",
+      "status": "plenary_session",
+      "publish_status": "published"
+    },
+    {
+      "id": "soka-2026-12-bill-91",
+      "council_session_id": "soka-2026-12",
+      "bill_number": "議案第91号",
+      "name": "指定管理者の指定について",
+      "status": "plenary_session",
+      "publish_status": "published"
+    },
+    {
+      "id": "soka-2026-12-bill-92",
+      "council_session_id": "soka-2026-12",
+      "bill_number": "議案第92号",
+      "name": "指定管理者の指定について",
+      "status": "plenary_session",
+      "publish_status": "published"
+    },
+    {
+      "id": "soka-2026-12-bill-93",
+      "council_session_id": "soka-2026-12",
+      "bill_number": "議案第93号",
+      "name": "指定管理者の指定について",
+      "status": "plenary_session",
+      "publish_status": "published"
+    },
+    {
+      "id": "soka-2026-12-bill-94",
+      "council_session_id": "soka-2026-12",
+      "bill_number": "議案第94号",
+      "name": "指定管理者の指定について",
+      "status": "plenary_session",
+      "publish_status": "published"
+    },
+    {
+      "id": "soka-2026-12-bill-95",
+      "council_session_id": "soka-2026-12",
+      "bill_number": "議案第95号",
+      "name": "指定管理者の指定について",
+      "status": "plenary_session",
+      "publish_status": "published"
+    },
+    {
+      "id": "soka-2026-12-bill-96",
+      "council_session_id": "soka-2026-12",
+      "bill_number": "議案第96号",
+      "name": "指定管理者の指定について",
+      "status": "plenary_session",
+      "publish_status": "published"
+    },
+    {
+      "id": "soka-2026-12-bill-97",
+      "council_session_id": "soka-2026-12",
+      "bill_number": "議案第97号",
+      "name": "指定管理者の指定について",
+      "status": "plenary_session",
+      "publish_status": "published"
+    },
+    {
+      "id": "soka-2026-12-bill-98",
+      "council_session_id": "soka-2026-12",
+      "bill_number": "議案第98号",
+      "name": "指定管理者の指定について",
+      "status": "plenary_session",
+      "publish_status": "published"
+    },
+    {
+      "id": "soka-2026-12-bill-99",
+      "council_session_id": "soka-2026-12",
+      "bill_number": "議案第99号",
+      "name": "埼玉県市町村総合事務組合を組織する地方公共団体の数の減少及び同組合の規約の変更について",
+      "status": "plenary_session",
+      "publish_status": "published"
+    },
+    {
+      "id": "soka-2026-12-bill-100",
+      "council_session_id": "soka-2026-12",
+      "bill_number": "議案第100号",
+      "name": "市道路線の廃止について",
+      "status": "plenary_session",
+      "publish_status": "published"
+    },
+    {
+      "id": "soka-2026-12-bill-101",
+      "council_session_id": "soka-2026-12",
+      "bill_number": "議案第101号",
+      "name": "市道路線の認定について",
+      "status": "plenary_session",
+      "publish_status": "published"
+    },
+    {
+      "id": "soka-2026-12-bill-102",
+      "council_session_id": "soka-2026-12",
+      "bill_number": "議案第102号",
+      "name": "教育委員会委員の任命につき同意を求めることについて",
+      "status": "plenary_session",
+      "publish_status": "published"
+    },
+    {
+      "id": "soka-2026-12-bill-103",
+      "council_session_id": "soka-2026-12",
+      "bill_number": "議案第103号",
+      "name": "人権擁護委員の推薦につき意見を求めることについて",
+      "status": "plenary_session",
+      "publish_status": "published"
+    },
+    {
+      "id": "soka-2026-09-bill-43",
+      "council_session_id": "soka-2026-09",
+      "bill_number": "議案第43号",
+      "name": "令和7年度草加市一般会計歳入歳出決算の認定について",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg582_R0809_gian.pdf",
+      "discussion_summary": "9月定例会の中心議案。実質収支は黒字に転じた一方、財政の硬直化が論点になり、賛成・反対双方の討論が行われました。川﨑久範議員は討論で、実質単年度収支が黒字となったこと、財政調整基金残高が標準財政規模の10％程度を確保できていることなどを評価して認定に賛成。賛否が分かれて認定されました（議会だよりNo.263）。 議決結果は「認定」です（Liteの表示上は「可決」となります）。"
+    },
+    {
+      "id": "soka-2026-09-bill-44",
+      "council_session_id": "soka-2026-09",
+      "bill_number": "議案第44号",
+      "name": "令和7年度草加都市計画新田西部土地区画整理事業特別会計歳入歳出決算の認定について",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg582_R0809_gian.pdf",
+      "discussion_summary": "議決結果は「認定」です（Liteの表示上は「可決」となります）。"
+    },
+    {
+      "id": "soka-2026-09-bill-45",
+      "council_session_id": "soka-2026-09",
+      "bill_number": "議案第45号",
+      "name": "令和7年度草加市駐車場事業特別会計歳入歳出決算の認定について",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg582_R0809_gian.pdf",
+      "discussion_summary": "議決結果は「認定」です（Liteの表示上は「可決」となります）。"
+    },
+    {
+      "id": "soka-2026-09-bill-46",
+      "council_session_id": "soka-2026-09",
+      "bill_number": "議案第46号",
+      "name": "令和7年度草加都市計画事業新田駅西口土地区画整理事業特別会計歳入歳出決算の認定について",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg582_R0809_gian.pdf",
+      "discussion_summary": "議決結果は「認定」です（Liteの表示上は「可決」となります）。"
+    },
+    {
+      "id": "soka-2026-09-bill-47",
+      "council_session_id": "soka-2026-09",
+      "bill_number": "議案第47号",
+      "name": "令和7年度草加市国民健康保険特別会計歳入歳出決算の認定について",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg582_R0809_gian.pdf",
+      "discussion_summary": "議決結果は「認定」です（Liteの表示上は「可決」となります）。"
+    },
+    {
+      "id": "soka-2026-09-bill-48",
+      "council_session_id": "soka-2026-09",
+      "bill_number": "議案第48号",
+      "name": "令和7年度草加市介護保険特別会計歳入歳出決算の認定について",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg582_R0809_gian.pdf",
+      "discussion_summary": "議決結果は「認定」です（Liteの表示上は「可決」となります）。"
+    },
+    {
+      "id": "soka-2026-09-bill-49",
+      "council_session_id": "soka-2026-09",
+      "bill_number": "議案第49号",
+      "name": "令和7年度草加市後期高齢者医療特別会計歳入歳出決算の認定について",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg582_R0809_gian.pdf",
+      "discussion_summary": "議決結果は「認定」です（Liteの表示上は「可決」となります）。"
+    },
+    {
+      "id": "soka-2026-09-bill-50",
+      "council_session_id": "soka-2026-09",
+      "bill_number": "議案第50号",
+      "name": "令和7年度草加市水道事業決算の認定について",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg582_R0809_gian.pdf",
+      "discussion_summary": "川﨑久範議員は討論で、厳しい経営状況を認識しつつも、費用削減や施設・管路の更新、耐震化など必要な取組が進められていることを評価し、認定に賛成しました。全員賛成で認定。 議決結果は「認定」です（Liteの表示上は「可決」となります）。"
+    },
+    {
+      "id": "soka-2026-09-bill-51",
+      "council_session_id": "soka-2026-09",
+      "bill_number": "議案第51号",
+      "name": "令和7年度草加市立病院事業決算の認定について",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg582_R0809_gian.pdf",
+      "discussion_summary": "議案質疑では、手術支援ロボット「ダビンチ」の導入により傷口が最小限で済み、術後の早期退院につながっているとの答弁がありました。全員賛成で認定。 議決結果は「認定」です（Liteの表示上は「可決」となります）。"
+    },
+    {
+      "id": "soka-2026-09-bill-52",
+      "council_session_id": "soka-2026-09",
+      "bill_number": "議案第52号",
+      "name": "令和7年度草加市公共下水道事業決算の認定について",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg582_R0809_gian.pdf",
+      "discussion_summary": "川﨑議員は討論で、財政状態の改善や必要な維持管理・更新への取組を評価して認定に賛成。全員賛成で認定されました。 議決結果は「認定」です（Liteの表示上は「可決」となります）。"
+    },
+    {
+      "id": "soka-2026-09-bill-53",
+      "council_session_id": "soka-2026-09",
+      "bill_number": "議案第53号",
+      "name": "令和8年度草加市一般会計補正予算（第3号）",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg582_R0809_gian.pdf",
+      "discussion_summary": "議会だよりNo.263の「注目の議案」に取り上げられた補正予算。一般質問では、長年使用している財政課のシステムについて、コスト面も含めた見直しのためプロポーザルを実施する補正が出されていることが紹介されました。全員賛成で可決。"
+    },
+    {
+      "id": "soka-2026-09-bill-54",
+      "council_session_id": "soka-2026-09",
+      "bill_number": "議案第54号",
+      "name": "令和8年度草加都市計画新田西部土地区画整理事業特別会計補正予算（第1号）",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg582_R0809_gian.pdf"
+    },
+    {
+      "id": "soka-2026-09-bill-55",
+      "council_session_id": "soka-2026-09",
+      "bill_number": "議案第55号",
+      "name": "令和8年度草加都市計画事業新田駅西口土地区画整理事業特別会計補正予算（第1号）",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg582_R0809_gian.pdf"
+    },
+    {
+      "id": "soka-2026-09-bill-56",
+      "council_session_id": "soka-2026-09",
+      "bill_number": "議案第56号",
+      "name": "令和8年度草加市国民健康保険特別会計補正予算（第1号）",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg582_R0809_gian.pdf"
+    },
+    {
+      "id": "soka-2026-09-bill-57",
+      "council_session_id": "soka-2026-09",
+      "bill_number": "議案第57号",
+      "name": "令和8年度草加市介護保険特別会計補正予算（第1号）",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg582_R0809_gian.pdf"
+    },
+    {
+      "id": "soka-2026-09-bill-58",
+      "council_session_id": "soka-2026-09",
+      "bill_number": "議案第58号",
+      "name": "令和8年度草加市後期高齢者医療特別会計補正予算（第1号）",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg582_R0809_gian.pdf"
+    },
+    {
+      "id": "soka-2026-09-bill-59",
+      "council_session_id": "soka-2026-09",
+      "bill_number": "議案第59号",
+      "name": "令和8年度草加市立病院事業会計補正予算（第1号）",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg582_R0809_gian.pdf"
+    },
+    {
+      "id": "soka-2026-09-bill-60",
+      "council_session_id": "soka-2026-09",
+      "bill_number": "議案第60号",
+      "name": "地方自治法の一部を改正する法律の施行に伴う関係条例の整理に関する条例の制定について",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg582_R0809_gian.pdf"
+    },
+    {
+      "id": "soka-2026-09-bill-61",
+      "council_session_id": "soka-2026-09",
+      "bill_number": "議案第61号",
+      "name": "草加市認可地縁団体印鑑条例の一部を改正する条例の制定について",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg582_R0809_gian.pdf"
+    },
+    {
+      "id": "soka-2026-09-bill-62",
+      "council_session_id": "soka-2026-09",
+      "bill_number": "議案第62号",
+      "name": "草加市景観条例の一部を改正する条例の制定について",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg582_R0809_gian.pdf"
+    },
+    {
+      "id": "soka-2026-09-bill-63",
+      "council_session_id": "soka-2026-09",
+      "bill_number": "議案第63号",
+      "name": "新田駅西口地区調整池本体整備工事請負契約の締結について",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg582_R0809_gian.pdf",
+      "discussion_summary": "契約金額854,047,700円、相手方は長栄・雅特定建設工事共同企業体。議会だよりNo.263の「注目の議案」にも取り上げられました。新田駅西口の治水対策の要となる調整池の本体工事です。全員賛成で可決。"
+    },
+    {
+      "id": "soka-2026-09-bill-64",
+      "council_session_id": "soka-2026-09",
+      "bill_number": "議案第64号",
+      "name": "財産の取得について",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg582_R0809_gian.pdf",
+      "discussion_summary": "LED照明器具の取得です。取得価格29,529,654円、相手方は株式会社サクノ電気。全員賛成で可決されました。"
+    },
+    {
+      "id": "soka-2026-09-bill-65",
+      "council_session_id": "soka-2026-09",
+      "bill_number": "議案第65号",
+      "name": "公平委員会委員の選任につき同意を求めることについて",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg582_R0809_gian.pdf",
+      "discussion_summary": "公平委員会委員に関昌央氏（継続）を選任することに同意。全員賛成でした。 議決結果は「同意」です（Liteの表示上は「可決」となります）。"
+    },
+    {
+      "id": "soka-2026-02-bill-3",
+      "council_session_id": "soka-2026-02",
+      "bill_number": "議案第3号",
+      "name": "令和7年度草加市一般会計補正予算（第11号）",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg550_gian.pdf",
+      "discussion_summary": "補正後の一般会計は960億5,604万4千円（3億7,959万4千円の減額）。年度末の調整を行う補正で、全員賛成で可決されました。"
+    },
+    {
+      "id": "soka-2026-02-bill-4",
+      "council_session_id": "soka-2026-02",
+      "bill_number": "議案第4号",
+      "name": "令和7年度草加都市計画事業新田駅西口土地区画整理事業特別会計補正予算（第2号）",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg550_gian.pdf"
+    },
+    {
+      "id": "soka-2026-02-bill-5",
+      "council_session_id": "soka-2026-02",
+      "bill_number": "議案第5号",
+      "name": "令和7年度草加市国民健康保険特別会計補正予算（第3号）",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg550_gian.pdf"
+    },
+    {
+      "id": "soka-2026-02-bill-6",
+      "council_session_id": "soka-2026-02",
+      "bill_number": "議案第6号",
+      "name": "令和7年度草加市介護保険特別会計補正予算（第3号）",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg550_gian.pdf"
+    },
+    {
+      "id": "soka-2026-02-bill-7",
+      "council_session_id": "soka-2026-02",
+      "bill_number": "議案第7号",
+      "name": "令和8年度草加市一般会計予算",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg550_gian.pdf",
+      "discussion_summary": "総額971億6,300万円（前年度比＋54億8,700万円、＋6.0％）で過去最大。歳入は市税が増えた一方で、繰入金44億5,979万円と基金の取り崩しに頼る構図で、代表質問では単年度赤字の原因が問われました（上の「議事で読む」参照）。款ごとの金額・割合は「予算の内訳」タブで年度比較できます。議会だよりの賛否表では反対1名（平野厚子議員と判読）とされ、賛成多数で原案可決されました。増額の要因として新田駅東西口のまちづくり、草加消防署新庁舎、市立病院への繰出金、学校タブレット更新、流域治水が挙げられています。"
+    },
+    {
+      "id": "soka-2026-02-bill-8",
+      "council_session_id": "soka-2026-02",
+      "bill_number": "議案第8号",
+      "name": "令和8年度草加都市計画新田西部土地区画整理事業特別会計予算",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg550_gian.pdf"
+    },
+    {
+      "id": "soka-2026-02-bill-9",
+      "council_session_id": "soka-2026-02",
+      "bill_number": "議案第9号",
+      "name": "令和8年度草加市駐車場事業特別会計予算",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg550_gian.pdf"
+    },
+    {
+      "id": "soka-2026-02-bill-10",
+      "council_session_id": "soka-2026-02",
+      "bill_number": "議案第10号",
+      "name": "令和8年度草加都市計画事業新田駅西口土地区画整理事業特別会計予算",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg550_gian.pdf"
+    },
+    {
+      "id": "soka-2026-02-bill-11",
+      "council_session_id": "soka-2026-02",
+      "bill_number": "議案第11号",
+      "name": "令和8年度草加市国民健康保険特別会計予算",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg550_gian.pdf",
+      "discussion_summary": "議会だよりの賛否表では、市民共同の2名と平野厚子議員が反対と判読されます。第22号の国保税引き上げと一体で審議されました。"
+    },
+    {
+      "id": "soka-2026-02-bill-12",
+      "council_session_id": "soka-2026-02",
+      "bill_number": "議案第12号",
+      "name": "令和8年度草加市介護保険特別会計予算",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg550_gian.pdf",
+      "discussion_summary": "議会だよりの賛否表では、平野厚子・吉沢哲夫両議員が反対と判読されます。"
+    },
+    {
+      "id": "soka-2026-02-bill-13",
+      "council_session_id": "soka-2026-02",
+      "bill_number": "議案第13号",
+      "name": "令和8年度草加市後期高齢者医療特別会計予算",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg550_gian.pdf",
+      "discussion_summary": "後期高齢者医療の保険料も改定され、均等割は合計5万3,700円、賦課限度額は87万1,000円に。議会だよりの賛否表では平野・吉沢両議員が反対と判読されます。"
+    },
+    {
+      "id": "soka-2026-02-bill-14",
+      "council_session_id": "soka-2026-02",
+      "bill_number": "議案第14号",
+      "name": "令和8年度草加市水道事業会計予算",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg550_gian.pdf",
+      "discussion_summary": "全員賛成で可決。一方で代表質問では、平成4年以来改定されていない水道料金の見直しが大きな論点になりました。"
+    },
+    {
+      "id": "soka-2026-02-bill-15",
+      "council_session_id": "soka-2026-02",
+      "bill_number": "議案第15号",
+      "name": "令和8年度草加市立病院事業会計予算",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg550_gian.pdf",
+      "discussion_summary": "市立病院への繰出金は財政論議でも取り上げられました。議会だよりの賛否表では反対1名（吉沢哲夫議員と判読）とされます。"
+    },
+    {
+      "id": "soka-2026-02-bill-16",
+      "council_session_id": "soka-2026-02",
+      "bill_number": "議案第16号",
+      "name": "令和8年度草加市公共下水道事業会計予算",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg550_gian.pdf"
+    },
+    {
+      "id": "soka-2026-02-bill-17",
+      "council_session_id": "soka-2026-02",
+      "bill_number": "議案第17号",
+      "name": "草加市行政手続条例の一部を改正する条例の制定について",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg550_gian.pdf",
+      "discussion_summary": "行政手続法の改正に伴い、聴聞等の通知の公示方法を見直すもの（令和8年5月21日施行）。議会だよりの賛否表では反対1名とされます。"
+    },
+    {
+      "id": "soka-2026-02-bill-18",
+      "council_session_id": "soka-2026-02",
+      "bill_number": "議案第18号",
+      "name": "職員の育児休業等に関する条例等の一部を改正する条例の制定について",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg550_gian.pdf"
+    },
+    {
+      "id": "soka-2026-02-bill-19",
+      "council_session_id": "soka-2026-02",
+      "bill_number": "議案第19号",
+      "name": "市長の給与の特例に関する条例の制定について",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg550_gian.pdf",
+      "discussion_summary": "市の財政状況等に鑑み、市長の給料を月額93万6,000円とする特例を、令和8年4月1日から10月28日まで設けるもの。全員賛成で可決されました。12月定例会の第92号（市長等の給与等の改正）とは別の議案です。"
+    },
+    {
+      "id": "soka-2026-02-bill-20",
+      "council_session_id": "soka-2026-02",
+      "bill_number": "議案第20号",
+      "name": "草加市開発・建築関係手数料徴収条例の一部を改正する条例の制定について",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg550_gian.pdf"
+    },
+    {
+      "id": "soka-2026-02-bill-21",
+      "council_session_id": "soka-2026-02",
+      "bill_number": "議案第21号",
+      "name": "草加市保育園設置及び管理条例の一部を改正する条例の制定について",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg550_gian.pdf",
+      "discussion_summary": "市立やはた保育園分園を廃止する改正。議会だよりの賛否表では反対1名とされ、保育の受け皿をめぐる論点になりました。"
+    },
+    {
+      "id": "soka-2026-02-bill-22",
+      "council_session_id": "soka-2026-02",
+      "bill_number": "議案第22号",
+      "name": "草加市国民健康保険税条例の一部を改正する条例の制定について",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg550_gian.pdf",
+      "discussion_summary": "合計で所得割12.73％→14.51％、均等割6万2,100円→7万8,500円、賦課限度額106万円→112万円。子ども・子育て支援金分（所得割0.3％・均等割1,900円・限度額3万円）を新設し、埼玉県の標準保険税率に向けた段階的見直しと説明されました。議会だよりの賛否表では市民共同の2名と平野厚子議員が反対と判読され、賛否が分かれて原案可決されました。"
+    },
+    {
+      "id": "soka-2026-02-bill-23",
+      "council_session_id": "soka-2026-02",
+      "bill_number": "議案第23号",
+      "name": "草加市下水道条例の一部を改正する条例の制定について",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg550_gian.pdf"
+    },
+    {
+      "id": "soka-2026-02-bill-24",
+      "council_session_id": "soka-2026-02",
+      "bill_number": "議案第24号",
+      "name": "草加市水道事業給水条例の一部を改正する条例の制定について",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg550_gian.pdf"
+    },
+    {
+      "id": "soka-2026-02-bill-25",
+      "council_session_id": "soka-2026-02",
+      "bill_number": "議案第25号",
+      "name": "教育委員会委員の任命につき同意を求めることについて",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg550_gian.pdf",
+      "discussion_summary": "議会だよりの賛否表では反対1名（吉沢哲夫議員と判読）とされます。 議決結果は「同意」です（Liteの表示上は「可決」となります）。"
+    },
+    {
+      "id": "soka-2025-12-bill-82",
+      "council_session_id": "soka-2025-12",
+      "bill_number": "議案第82号",
+      "name": "令和7年度草加市一般会計補正予算（第7号）",
+      "status": "approved",
+      "publish_status": "published"
+    },
+    {
+      "id": "soka-2025-12-bill-83",
+      "council_session_id": "soka-2025-12",
+      "bill_number": "議案第83号",
+      "name": "令和7年度草加都市計画新田西部土地区画整理事業特別会計補正予算（第2号）",
+      "status": "approved",
+      "publish_status": "published"
+    },
+    {
+      "id": "soka-2025-12-bill-84",
+      "council_session_id": "soka-2025-12",
+      "bill_number": "議案第84号",
+      "name": "令和7年度草加市駐車場事業特別会計補正予算（第1号）",
+      "status": "approved",
+      "publish_status": "published"
+    },
+    {
+      "id": "soka-2025-12-bill-85",
+      "council_session_id": "soka-2025-12",
+      "bill_number": "議案第85号",
+      "name": "令和7年度草加市国民健康保険特別会計補正予算（第2号）",
+      "status": "approved",
+      "publish_status": "published"
+    },
+    {
+      "id": "soka-2025-12-bill-86",
+      "council_session_id": "soka-2025-12",
+      "bill_number": "議案第86号",
+      "name": "令和7年度草加市介護保険特別会計補正予算（第2号）",
+      "status": "approved",
+      "publish_status": "published",
+      "discussion_summary": "平野厚子・吉沢哲夫の両議員（無所属）が反対し、賛否が分かれて原案可決されました（議会だよりNo.260の賛否表の判読）。詳しくは上の「議事で読む」をご覧ください。"
+    },
+    {
+      "id": "soka-2025-12-bill-87",
+      "council_session_id": "soka-2025-12",
+      "bill_number": "議案第87号",
+      "name": "令和7年度草加市後期高齢者医療特別会計補正予算（第2号）",
+      "status": "approved",
+      "publish_status": "published"
+    },
+    {
+      "id": "soka-2025-12-bill-88",
+      "council_session_id": "soka-2025-12",
+      "bill_number": "議案第88号",
+      "name": "令和7年度草加市水道事業会計補正予算（第1号）",
+      "status": "approved",
+      "publish_status": "published"
+    },
+    {
+      "id": "soka-2025-12-bill-89",
+      "council_session_id": "soka-2025-12",
+      "bill_number": "議案第89号",
+      "name": "令和7年度草加市立病院事業会計補正予算（第2号）",
+      "status": "approved",
+      "publish_status": "published"
+    },
+    {
+      "id": "soka-2025-12-bill-90",
+      "council_session_id": "soka-2025-12",
+      "bill_number": "議案第90号",
+      "name": "令和7年度草加市公共下水道事業会計補正予算（第1号）",
+      "status": "approved",
+      "publish_status": "published"
+    },
+    {
+      "id": "soka-2025-12-bill-91",
+      "council_session_id": "soka-2025-12",
+      "bill_number": "議案第91号",
+      "name": "草加市の選挙公営に関する条例の一部を改正する条例の制定について",
+      "status": "approved",
+      "publish_status": "published"
+    },
+    {
+      "id": "soka-2025-12-bill-92",
+      "council_session_id": "soka-2025-12",
+      "bill_number": "議案第92号",
+      "name": "市長等の給与等に関する条例等の一部を改正する条例の制定について",
+      "status": "approved",
+      "publish_status": "published",
+      "discussion_summary": "無所属の平野厚子・川﨑久範・吉沢哲夫の3人全員が反対し、他の会派は全員賛成。賛成多数で原案可決されました（議会だよりNo.260の賛否表の判読）。"
+    },
+    {
+      "id": "soka-2025-12-bill-93",
+      "council_session_id": "soka-2025-12",
+      "bill_number": "議案第93号",
+      "name": "実費弁償に関する条例の一部を改正する条例の制定について",
+      "status": "approved",
+      "publish_status": "published"
+    },
+    {
+      "id": "soka-2025-12-bill-94",
+      "council_session_id": "soka-2025-12",
+      "bill_number": "議案第94号",
+      "name": "職員の給与に関する条例等の一部を改正する条例の制定について",
+      "status": "approved",
+      "publish_status": "published"
+    },
+    {
+      "id": "soka-2025-12-bill-95",
+      "council_session_id": "soka-2025-12",
+      "bill_number": "議案第95号",
+      "name": "草加市職員の旅費に関する条例の制定について",
+      "status": "approved",
+      "publish_status": "published"
+    },
+    {
+      "id": "soka-2025-12-bill-96",
+      "council_session_id": "soka-2025-12",
+      "bill_number": "議案第96号",
+      "name": "草加市地域型保育事業の設備及び運営に関する基準を定める条例の一部を改正する条例の制定について",
+      "status": "approved",
+      "publish_status": "published"
+    },
+    {
+      "id": "soka-2025-12-bill-97",
+      "council_session_id": "soka-2025-12",
+      "bill_number": "議案第97号",
+      "name": "草加市乳児等通園支援事業の設備及び運営に関する基準を定める条例の制定について",
+      "status": "approved",
+      "publish_status": "published",
+      "discussion_summary": "国の「こども誰でも通園制度」の実施に向けた基準づくり。翌2月定例会で事業費4,333万円が予算化されました。"
+    },
+    {
+      "id": "soka-2025-12-bill-98",
+      "council_session_id": "soka-2025-12",
+      "bill_number": "議案第98号",
+      "name": "草加市特定乳児等通園支援事業の運営に関する基準を定める条例の制定について",
+      "status": "approved",
+      "publish_status": "published"
+    },
+    {
+      "id": "soka-2025-12-bill-99",
+      "council_session_id": "soka-2025-12",
+      "bill_number": "議案第99号",
+      "name": "草加市ペット霊園等の設置及び管理に関する条例の一部を改正する条例の制定について",
+      "status": "approved",
+      "publish_status": "published"
+    },
+    {
+      "id": "soka-2025-12-bill-100",
+      "council_session_id": "soka-2025-12",
+      "bill_number": "議案第100号",
+      "name": "草加市印鑑条例の一部を改正する条例の制定について",
+      "status": "approved",
+      "publish_status": "published"
+    },
+    {
+      "id": "soka-2025-12-bill-101",
+      "council_session_id": "soka-2025-12",
+      "bill_number": "議案第101号",
+      "name": "指定管理者の指定について",
+      "status": "approved",
+      "publish_status": "published"
+    },
+    {
+      "id": "soka-2025-12-bill-102",
+      "council_session_id": "soka-2025-12",
+      "bill_number": "議案第102号",
+      "name": "指定管理者の指定について",
+      "status": "approved",
+      "publish_status": "published"
+    },
+    {
+      "id": "soka-2025-12-bill-103",
+      "council_session_id": "soka-2025-12",
+      "bill_number": "議案第103号",
+      "name": "市道路線の廃止について",
+      "status": "approved",
+      "publish_status": "published"
+    },
+    {
+      "id": "soka-2025-12-bill-104",
+      "council_session_id": "soka-2025-12",
+      "bill_number": "議案第104号",
+      "name": "市道路線の認定について",
+      "status": "approved",
+      "publish_status": "published"
+    },
+    {
+      "id": "soka-2025-12-bill-105",
+      "council_session_id": "soka-2025-12",
+      "bill_number": "議案第105号",
+      "name": "人権擁護委員の推薦につき意見を求めることについて",
+      "status": "approved",
+      "publish_status": "published",
+      "discussion_summary": "議決結果は「同意」です（Liteの表示上は「可決」となります）。"
+    },
+    {
+      "id": "soka-2025-12-bill-106",
+      "council_session_id": "soka-2025-12",
+      "bill_number": "議案第106号",
+      "name": "令和7年度草加市一般会計補正予算（第8号）",
+      "status": "approved",
+      "publish_status": "published"
+    },
+    {
+      "id": "soka-2025-12-gi-9",
+      "council_session_id": "soka-2025-12",
+      "bill_number": "議第9号",
+      "name": "介護保険料の標準段階に係る基準について、令和7年度税制改正に伴う影響への対応及び介護保険料収入への適切な財政措置を求める意見書",
+      "status": "rejected",
+      "publish_status": "published",
+      "discussion_summary": "賛成は市民共同・立憲民主党・無所属の一部にとどまり、否決されました。介護保険料の負担軽減を国に求めるかどうかで意見が分かれた議案です。"
+    },
+    {
+      "id": "soka-2025-09-bill-58",
+      "council_session_id": "soka-2025-09",
+      "bill_number": "議案第58号",
+      "name": "令和6年度草加市一般会計歳入歳出決算の認定について",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg494_gianhokoku.pdf",
+      "discussion_summary": "9月定例会の中心議案。令和6年度の歳入は958億3,943万円。一般会計決算特別委員会を設置し、3日間にわたり集中的に審査しました。本会議では賛否が分かれて認定されました（議会だよりNo.259）。 議決結果は「認定」です（Liteの表示上は「可決」となります）。"
+    },
+    {
+      "id": "soka-2025-09-bill-59",
+      "council_session_id": "soka-2025-09",
+      "bill_number": "議案第59号",
+      "name": "令和6年度草加都市計画新田西部土地区画整理事業特別会計歳入歳出決算の認定について",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg494_gianhokoku.pdf",
+      "discussion_summary": "議決結果は「認定」です（Liteの表示上は「可決」となります）。"
+    },
+    {
+      "id": "soka-2025-09-bill-60",
+      "council_session_id": "soka-2025-09",
+      "bill_number": "議案第60号",
+      "name": "令和6年度草加市駐車場事業特別会計歳入歳出決算の認定について",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg494_gianhokoku.pdf",
+      "discussion_summary": "議決結果は「認定」です（Liteの表示上は「可決」となります）。"
+    },
+    {
+      "id": "soka-2025-09-bill-61",
+      "council_session_id": "soka-2025-09",
+      "bill_number": "議案第61号",
+      "name": "令和6年度草加都市計画事業新田駅西口土地区画整理事業特別会計歳入歳出決算の認定について",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg494_gianhokoku.pdf",
+      "discussion_summary": "議決結果は「認定」です（Liteの表示上は「可決」となります）。"
+    },
+    {
+      "id": "soka-2025-09-bill-62",
+      "council_session_id": "soka-2025-09",
+      "bill_number": "議案第62号",
+      "name": "令和6年度草加市国民健康保険特別会計歳入歳出決算の認定について",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg494_gianhokoku.pdf",
+      "discussion_summary": "議決結果は「認定」です（Liteの表示上は「可決」となります）。"
+    },
+    {
+      "id": "soka-2025-09-bill-63",
+      "council_session_id": "soka-2025-09",
+      "bill_number": "議案第63号",
+      "name": "令和6年度草加市介護保険特別会計歳入歳出決算の認定について",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg494_gianhokoku.pdf",
+      "discussion_summary": "議決結果は「認定」です（Liteの表示上は「可決」となります）。"
+    },
+    {
+      "id": "soka-2025-09-bill-64",
+      "council_session_id": "soka-2025-09",
+      "bill_number": "議案第64号",
+      "name": "令和6年度草加市後期高齢者医療特別会計歳入歳出決算の認定について",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg494_gianhokoku.pdf",
+      "discussion_summary": "議決結果は「認定」です（Liteの表示上は「可決」となります）。"
+    },
+    {
+      "id": "soka-2025-09-bill-65",
+      "council_session_id": "soka-2025-09",
+      "bill_number": "議案第65号",
+      "name": "令和6年度草加市水道事業決算の認定について",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg494_gianhokoku.pdf",
+      "discussion_summary": "議決結果は「認定」です（Liteの表示上は「可決」となります）。"
+    },
+    {
+      "id": "soka-2025-09-bill-66",
+      "council_session_id": "soka-2025-09",
+      "bill_number": "議案第66号",
+      "name": "令和6年度草加市立病院事業決算の認定について",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg494_gianhokoku.pdf",
+      "discussion_summary": "議決結果は「認定」です（Liteの表示上は「可決」となります）。"
+    },
+    {
+      "id": "soka-2025-09-bill-67",
+      "council_session_id": "soka-2025-09",
+      "bill_number": "議案第67号",
+      "name": "令和6年度草加市公共下水道事業決算の認定について",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg494_gianhokoku.pdf",
+      "discussion_summary": "議決結果は「認定」です（Liteの表示上は「可決」となります）。"
+    },
+    {
+      "id": "soka-2025-09-bill-68",
+      "council_session_id": "soka-2025-09",
+      "bill_number": "議案第68号",
+      "name": "令和7年度草加市一般会計補正予算（第6号）",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg494_gianhokoku.pdf",
+      "discussion_summary": "議会だよりNo.259が取り上げた補正では、ひとり親家庭等支援事業に850万5,000円、商店街元気倍増事業に4,878万3,000円の増額などが盛り込まれました。委員会では所管ごとに審査され、本会議では賛否が分かれて可決されました。"
+    },
+    {
+      "id": "soka-2025-09-bill-69",
+      "council_session_id": "soka-2025-09",
+      "bill_number": "議案第69号",
+      "name": "令和7年度草加都市計画新田西部土地区画整理事業特別会計補正予算（第1号）",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg494_gianhokoku.pdf"
+    },
+    {
+      "id": "soka-2025-09-bill-70",
+      "council_session_id": "soka-2025-09",
+      "bill_number": "議案第70号",
+      "name": "令和7年度草加都市計画事業新田駅西口土地区画整理事業特別会計補正予算（第1号）",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg494_gianhokoku.pdf"
+    },
+    {
+      "id": "soka-2025-09-bill-71",
+      "council_session_id": "soka-2025-09",
+      "bill_number": "議案第71号",
+      "name": "令和7年度草加市国民健康保険特別会計補正予算（第1号）",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg494_gianhokoku.pdf"
+    },
+    {
+      "id": "soka-2025-09-bill-72",
+      "council_session_id": "soka-2025-09",
+      "bill_number": "議案第72号",
+      "name": "令和7年度草加市介護保険特別会計補正予算（第1号）",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg494_gianhokoku.pdf"
+    },
+    {
+      "id": "soka-2025-09-bill-73",
+      "council_session_id": "soka-2025-09",
+      "bill_number": "議案第73号",
+      "name": "令和7年度草加市後期高齢者医療特別会計補正予算（第1号）",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg494_gianhokoku.pdf"
+    },
+    {
+      "id": "soka-2025-09-bill-74",
+      "council_session_id": "soka-2025-09",
+      "bill_number": "議案第74号",
+      "name": "令和7年度草加市立病院事業会計補正予算（第1号）",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg494_gianhokoku.pdf"
+    },
+    {
+      "id": "soka-2025-09-bill-75",
+      "council_session_id": "soka-2025-09",
+      "bill_number": "議案第75号",
+      "name": "職員の育児休業等に関する条例等の一部を改正する条例の制定について",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg494_gianhokoku.pdf"
+    },
+    {
+      "id": "soka-2025-09-bill-76",
+      "council_session_id": "soka-2025-09",
+      "bill_number": "議案第76号",
+      "name": "草加市重度心身障害者医療費支給に関する条例の一部を改正する条例の制定について",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg494_gianhokoku.pdf"
+    },
+    {
+      "id": "soka-2025-09-bill-77",
+      "council_session_id": "soka-2025-09",
+      "bill_number": "議案第77号",
+      "name": "しんえい保育園耐震補強等工事請負契約の締結について",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg494_gianhokoku.pdf"
+    },
+    {
+      "id": "soka-2025-09-bill-78",
+      "council_session_id": "soka-2025-09",
+      "bill_number": "議案第78号",
+      "name": "固定資産評価審査委員会委員の選任につき同意を求めることについて",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg494_gianhokoku.pdf",
+      "discussion_summary": "議決結果は「同意」です（Liteの表示上は「可決」となります）。"
+    },
+    {
+      "id": "soka-2025-09-bill-79",
+      "council_session_id": "soka-2025-09",
+      "bill_number": "議案第79号",
+      "name": "草加市地域型保育事業の設備及び運営に関する基準を定める条例等の一部を改正する条例の制定について",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg494_gianhokoku.pdf",
+      "discussion_summary": "会期中に市長が追加提出した議案（9月19日提出）。家庭的保育事業等の国の基準改正に伴い、関係条例の条文を整備するもので、委員会付託は省略され、最終日に当初議案とあわせて採決されました。"
+    },
+    {
+      "id": "soka-2025-02-bill-1",
+      "council_session_id": "soka-2025-02",
+      "bill_number": "議案第1号",
+      "name": "令和6年度草加市一般会計補正予算（第10号）",
+      "status": "approved",
+      "publish_status": "published"
+    },
+    {
+      "id": "soka-2025-02-bill-9",
+      "council_session_id": "soka-2025-02",
+      "bill_number": "議案第9号",
+      "name": "令和7年度草加市一般会計予算",
+      "status": "approved",
+      "publish_status": "published",
+      "discussion_summary": "総額916億7,600万円（前年度比＋21億1,100万円、＋2.4％）。歳出では民生費468億1,967万円が最大で、総務費108億2,435万円、土木費95億772万円、教育費59億49万円と続きます（款別の年度比較は「予算の内訳」タブで見られます）。"
+    },
+    {
+      "id": "soka-2025-02-bill-38",
+      "council_session_id": "soka-2025-02",
+      "bill_number": "議案第38号",
+      "name": "令和7年度草加市一般会計補正予算（第1号）",
+      "status": "approved",
+      "publish_status": "published",
+      "discussion_summary": "追加提出。学校給食管理運営事業に1億3,492万6,000円、特色ある学校経営推進事業に2,735万8,000円を増額しました。"
+    },
+    {
+      "id": "soka-2024-12-bill-88",
+      "council_session_id": "soka-2024-12",
+      "bill_number": "議案第88号",
+      "name": "令和6年度草加市一般会計補正予算（第7号）",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg440_Kg428_R612sityoteisyutugiann.pdf",
+      "discussion_summary": "議会だよりNo.256には、この補正予算に関する附帯決議の記載があります。"
+    },
+    {
+      "id": "soka-2024-12-bill-89",
+      "council_session_id": "soka-2024-12",
+      "bill_number": "議案第89号",
+      "name": "令和6年度草加市一般会計補正予算（第8号）",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg440_Kg428_R612sityoteisyutugiann.pdf"
+    },
+    {
+      "id": "soka-2024-12-bill-94",
+      "council_session_id": "soka-2024-12",
+      "bill_number": "議案第94号",
+      "name": "草加市こども基金条例の制定について",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg440_Kg428_R612sityoteisyutugiann.pdf"
+    },
+    {
+      "id": "soka-2024-12-bill-96",
+      "council_session_id": "soka-2024-12",
+      "bill_number": "議案第96号",
+      "name": "（仮称）草加市こどもの権利に関する条例検討委員会設置条例の制定について",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg440_Kg428_R612sityoteisyutugiann.pdf"
+    },
+    {
+      "id": "soka-2024-12-bill-97",
+      "council_session_id": "soka-2024-12",
+      "bill_number": "議案第97号",
+      "name": "草加市国民健康保険税条例の一部を改正する条例の制定について",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg440_Kg428_R612sityoteisyutugiann.pdf"
+    },
+    {
+      "id": "soka-2024-12-bill-99",
+      "council_session_id": "soka-2024-12",
+      "bill_number": "議案第99号",
+      "name": "草加市廃棄物の処理及び再利用に関する条例の一部を改正する条例の制定について",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg440_Kg428_R612sityoteisyutugiann.pdf"
+    },
+    {
+      "id": "soka-2024-12-bill-101",
+      "council_session_id": "soka-2024-12",
+      "bill_number": "議案第101号",
+      "name": "草加市下水道条例の一部を改正する条例の制定について",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg440_Kg428_R612sityoteisyutugiann.pdf"
+    },
+    {
+      "id": "soka-2024-12-bill-103",
+      "council_session_id": "soka-2024-12",
+      "bill_number": "議案第103号",
+      "name": "新田駅東口地区調整池築造工事請負契約の変更契約の締結について",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg440_Kg428_R612sityoteisyutugiann.pdf"
+    },
+    {
+      "id": "soka-2024-06-bill-38",
+      "council_session_id": "soka-2024-06",
+      "bill_number": "議案第38号",
+      "name": "令和6年度草加市一般会計補正予算（第1号）",
+      "status": "approved",
+      "publish_status": "published",
+      "discussion_summary": "給付金を早期に届けるため、開会日（6月6日）に先議して可決されました。"
+    },
+    {
+      "id": "soka-2023-02-bill-6",
+      "council_session_id": "soka-2023-02",
+      "bill_number": "議案第6号",
+      "name": "令和5年度草加市一般会計予算",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg339_gian.pdf",
+      "discussion_summary": "総額884億2,600万円（前年度比△1.1％）。全会計の総額は1,690億2,522万円でした。国保・市立病院の各予算とともに、賛否が分かれて原案可決されました。"
+    },
+    {
+      "id": "soka-2023-02-bill-22",
+      "council_session_id": "soka-2023-02",
+      "bill_number": "議案第22号",
+      "name": "草加市児童発達支援センター設置及び管理条例の一部を改正する条例の制定について",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg339_gian.pdf"
+    }
+  ],
+  "bill_contents": [
+    {
+      "id": "soka-2026-12-bill-67-normal",
+      "bill_id": "soka-2026-12-bill-67",
+      "difficulty_level": "normal",
+      "title": "今年度の予算を組み替え（一般会計補正・第4号）",
+      "summary": "「今年度の予算を組み替え（一般会計補正・第4号）」という内容の議案です。",
+      "content": "正式名称は「令和8年度一般会計補正予算（第4号）」です。\n\n12月7日の議案質疑で、佐藤敬治議員と平野厚子議員がこの議案について質疑しました。\n\n2026年12月14日時点で審議中です。12月8日〜10日に各常任委員会で審査され、12月21日の本会議で討論・表決が行われる予定です。"
+    },
+    {
+      "id": "soka-2026-12-bill-68-normal",
+      "bill_id": "soka-2026-12-bill-68",
+      "difficulty_level": "normal",
+      "title": "駐車場事業の予算を組み替え",
+      "summary": "「駐車場事業の予算を組み替え」という内容の議案です。",
+      "content": "正式名称は「令和8年度草加市駐車場事業特別会計補正予算（第1号）」です。\n\n12月7日の議案質疑で、平野厚子議員がこの議案について質疑しました。\n\n2026年12月14日時点で審議中です。12月8日〜10日に各常任委員会で審査され、12月21日の本会議で討論・表決が行われる予定です。"
+    },
+    {
+      "id": "soka-2026-12-bill-69-normal",
+      "bill_id": "soka-2026-12-bill-69",
+      "difficulty_level": "normal",
+      "title": "新田駅西口の区画整理の予算を組み替え",
+      "summary": "「新田駅西口の区画整理の予算を組み替え」という内容の議案です。",
+      "content": "正式名称は「令和8年度草加都市計画事業新田駅西口土地区画整理事業特別会計補正予算（第2号）」です。\n\n2026年12月14日時点で審議中です。12月8日〜10日に各常任委員会で審査され、12月21日の本会議で討論・表決が行われる予定です。"
+    },
+    {
+      "id": "soka-2026-12-bill-70-normal",
+      "bill_id": "soka-2026-12-bill-70",
+      "difficulty_level": "normal",
+      "title": "国民健康保険の予算を組み替え",
+      "summary": "「国民健康保険の予算を組み替え」という内容の議案です。",
+      "content": "正式名称は「令和8年度草加市国民健康保険特別会計補正予算（第2号）」です。\n\n2026年12月14日時点で審議中です。12月8日〜10日に各常任委員会で審査され、12月21日の本会議で討論・表決が行われる予定です。"
+    },
+    {
+      "id": "soka-2026-12-bill-71-normal",
+      "bill_id": "soka-2026-12-bill-71",
+      "difficulty_level": "normal",
+      "title": "介護保険の予算を組み替え",
+      "summary": "「介護保険の予算を組み替え」という内容の議案です。",
+      "content": "正式名称は「令和8年度草加市介護保険特別会計補正予算（第2号）」です。\n\n2026年12月14日時点で審議中です。12月8日〜10日に各常任委員会で審査され、12月21日の本会議で討論・表決が行われる予定です。"
+    },
+    {
+      "id": "soka-2026-12-bill-72-normal",
+      "bill_id": "soka-2026-12-bill-72",
+      "difficulty_level": "normal",
+      "title": "後期高齢者医療の予算を組み替え",
+      "summary": "「後期高齢者医療の予算を組み替え」という内容の議案です。",
+      "content": "正式名称は「令和8年度草加市後期高齢者医療特別会計補正予算（第2号）」です。\n\n2026年12月14日時点で審議中です。12月8日〜10日に各常任委員会で審査され、12月21日の本会議で討論・表決が行われる予定です。"
+    },
+    {
+      "id": "soka-2026-12-bill-73-normal",
+      "bill_id": "soka-2026-12-bill-73",
+      "difficulty_level": "normal",
+      "title": "水道事業の予算を組み替え",
+      "summary": "「水道事業の予算を組み替え」という内容の議案です。",
+      "content": "正式名称は「令和8年度草加市水道事業会計補正予算（第1号）」です。\n\n2026年12月14日時点で審議中です。12月8日〜10日に各常任委員会で審査され、12月21日の本会議で討論・表決が行われる予定です。"
+    },
+    {
+      "id": "soka-2026-12-bill-74-normal",
+      "bill_id": "soka-2026-12-bill-74",
+      "difficulty_level": "normal",
+      "title": "市立病院の予算を組み替え",
+      "summary": "「市立病院の予算を組み替え」という内容の議案です。",
+      "content": "正式名称は「令和8年度草加市立病院事業会計補正予算（第2号）」です。\n\n2026年12月14日時点で審議中です。12月8日〜10日に各常任委員会で審査され、12月21日の本会議で討論・表決が行われる予定です。"
+    },
+    {
+      "id": "soka-2026-12-bill-75-normal",
+      "bill_id": "soka-2026-12-bill-75",
+      "difficulty_level": "normal",
+      "title": "公共下水道事業の予算を組み替え",
+      "summary": "「公共下水道事業の予算を組み替え」という内容の議案です。",
+      "content": "正式名称は「令和8年度草加市公共下水道事業会計補正予算（第1号）」です。\n\n2026年12月14日時点で審議中です。12月8日〜10日に各常任委員会で審査され、12月21日の本会議で討論・表決が行われる予定です。"
+    },
+    {
+      "id": "soka-2026-12-bill-76-normal",
+      "bill_id": "soka-2026-12-bill-76",
+      "difficulty_level": "normal",
+      "title": "監査委員に関する条例を改正",
+      "summary": "「監査委員に関する条例を改正」という内容の議案です。",
+      "content": "正式名称は「草加市監査委員に関する条例の一部を改正する条例の制定について」です。\n\n12月7日の議案質疑で、平野厚子議員がこの議案について質疑しました。\n\n2026年12月14日時点で審議中です。12月8日〜10日に各常任委員会で審査され、12月21日の本会議で討論・表決が行われる予定です。"
+    },
+    {
+      "id": "soka-2026-12-bill-77-normal",
+      "bill_id": "soka-2026-12-bill-77",
+      "difficulty_level": "normal",
+      "title": "市長等と議員の給与等に関する条例を改正",
+      "summary": "「市長等と議員の給与等に関する条例を改正」という内容の議案です。",
+      "content": "正式名称は「草加市市長等の給与等に関する条例及び議会の議員の議員報酬及び費用弁償等に関する条例の一部を改正する条例の制定について」です。\n\n2026年12月14日時点で審議中です。12月8日〜10日に各常任委員会で審査され、12月21日の本会議で討論・表決が行われる予定です。"
+    },
+    {
+      "id": "soka-2026-12-bill-78-normal",
+      "bill_id": "soka-2026-12-bill-78",
+      "difficulty_level": "normal",
+      "title": "職員の給与に関する条例等を改正",
+      "summary": "「職員の給与に関する条例等を改正」という内容の議案です。",
+      "content": "正式名称は「草加市職員の給与に関する条例等の一部を改正する条例の制定について」です。\n\n12月7日の議案質疑で、平野厚子議員がこの議案について質疑しました。\n\n2026年12月14日時点で審議中です。12月8日〜10日に各常任委員会で審査され、12月21日の本会議で討論・表決が行われる予定です。"
+    },
+    {
+      "id": "soka-2026-12-bill-79-normal",
+      "bill_id": "soka-2026-12-bill-79",
+      "difficulty_level": "normal",
+      "title": "会計年度任用職員の給与及び費用弁償に関する条例等を改正",
+      "summary": "「会計年度任用職員の給与及び費用弁償に関する条例等を改正」という内容の議案です。",
+      "content": "正式名称は「草加市会計年度任用職員の給与及び費用弁償に関する条例等の一部を改正する条例の制定について」です。\n\n12月7日の議案質疑で、平野厚子議員がこの議案について質疑しました。\n\n2026年12月14日時点で審議中です。12月8日〜10日に各常任委員会で審査され、12月21日の本会議で討論・表決が行われる予定です。"
+    },
+    {
+      "id": "soka-2026-12-bill-80-normal",
+      "bill_id": "soka-2026-12-bill-80",
+      "difficulty_level": "normal",
+      "title": "体育施設の設置及び管理条例を改正",
+      "summary": "「体育施設の設置及び管理条例を改正」という内容の議案です。",
+      "content": "正式名称は「草加市体育施設設置及び管理条例の一部を改正する条例の制定について」です。\n\n2026年12月14日時点で審議中です。12月8日〜10日に各常任委員会で審査され、12月21日の本会議で討論・表決が行われる予定です。"
+    },
+    {
+      "id": "soka-2026-12-bill-81-normal",
+      "bill_id": "soka-2026-12-bill-81",
+      "difficulty_level": "normal",
+      "title": "放課後児童健全育成事業の設備・運営の基準条例を改正",
+      "summary": "「放課後児童健全育成事業の設備・運営の基準条例を改正」という内容の議案です。",
+      "content": "正式名称は「草加市放課後児童健全育成事業の設備及び運営に関する基準を定める条例の一部を改正する条例の制定について」です。\n\n2026年12月14日時点で審議中です。12月8日〜10日に各常任委員会で審査され、12月21日の本会議で討論・表決が行われる予定です。"
+    },
+    {
+      "id": "soka-2026-12-bill-82-normal",
+      "bill_id": "soka-2026-12-bill-82",
+      "difficulty_level": "normal",
+      "title": "障害福祉サービス事業所の設置及び管理条例を改正",
+      "summary": "「障害福祉サービス事業所の設置及び管理条例を改正」という内容の議案です。",
+      "content": "正式名称は「草加市障害福祉サービス事業所設置及び管理条例の一部を改正する条例の制定について」です。\n\n2026年12月14日時点で審議中です。12月8日〜10日に各常任委員会で審査され、12月21日の本会議で討論・表決が行われる予定です。"
+    },
+    {
+      "id": "soka-2026-12-bill-83-normal",
+      "bill_id": "soka-2026-12-bill-83",
+      "difficulty_level": "normal",
+      "title": "道路占用料の徴収条例を改正",
+      "summary": "「道路占用料の徴収条例を改正」という内容の議案です。",
+      "content": "正式名称は「草加市道路占用料徴収条例の一部を改正する条例の制定について」です。\n\n2026年12月14日時点で審議中です。12月8日〜10日に各常任委員会で審査され、12月21日の本会議で討論・表決が行われる予定です。"
+    },
+    {
+      "id": "soka-2026-12-bill-84-normal",
+      "bill_id": "soka-2026-12-bill-84",
+      "difficulty_level": "normal",
+      "title": "下水道条例と水洗便所改造資金融資条例を改正",
+      "summary": "「下水道条例と水洗便所改造資金融資条例を改正」という内容の議案です。",
+      "content": "正式名称は「草加市下水道条例及び草加市水洗便所改造資金融資条例の一部を改正する条例の制定について」です。\n\n2026年12月14日時点で審議中です。12月8日〜10日に各常任委員会で審査され、12月21日の本会議で討論・表決が行われる予定です。"
+    },
+    {
+      "id": "soka-2026-12-bill-85-normal",
+      "bill_id": "soka-2026-12-bill-85",
+      "difficulty_level": "normal",
+      "title": "西町職員住宅の解体工事の契約を締結",
+      "summary": "「西町職員住宅の解体工事の契約を締結」という内容の議案です。",
+      "content": "正式名称は「西町職員住宅解体工事請負契約の締結について」です。\n\n2026年12月14日時点で審議中です。12月8日〜10日に各常任委員会で審査され、12月21日の本会議で討論・表決が行われる予定です。"
+    },
+    {
+      "id": "soka-2026-12-bill-86-normal",
+      "bill_id": "soka-2026-12-bill-86",
+      "difficulty_level": "normal",
+      "title": "新田駅東口交通広場の整備工事の契約を締結",
+      "summary": "「新田駅東口交通広場の整備工事の契約を締結」という内容の議案です。",
+      "content": "正式名称は「新田駅東口地区新田東口交通広場整備工事請負契約の締結について」です。\n\n2026年12月14日時点で審議中です。12月8日〜10日に各常任委員会で審査され、12月21日の本会議で討論・表決が行われる予定です。"
+    },
+    {
+      "id": "soka-2026-12-bill-87-normal",
+      "bill_id": "soka-2026-12-bill-87",
+      "difficulty_level": "normal",
+      "title": "財産の取得を変更",
+      "summary": "「財産の取得を変更」という内容の議案です。",
+      "content": "正式名称は「財産の取得の変更について」です。\n\n2026年12月14日時点で審議中です。12月8日〜10日に各常任委員会で審査され、12月21日の本会議で討論・表決が行われる予定です。"
+    },
+    {
+      "id": "soka-2026-12-bill-88-normal",
+      "bill_id": "soka-2026-12-bill-88",
+      "difficulty_level": "normal",
+      "title": "指定管理者を指定（施設名は議案一覧に記載なし）",
+      "summary": "「指定管理者を指定（施設名は議案一覧に記載なし）」という内容の議案です。",
+      "content": "正式名称は「指定管理者の指定について」です。\n\n第88号〜第98号の11件は、いずれも件名が「指定管理者の指定について」で、公式の議案一覧に施設名の記載はありません。\n\n2026年12月14日時点で審議中です。12月8日〜10日に各常任委員会で審査され、12月21日の本会議で討論・表決が行われる予定です。"
+    },
+    {
+      "id": "soka-2026-12-bill-89-normal",
+      "bill_id": "soka-2026-12-bill-89",
+      "difficulty_level": "normal",
+      "title": "指定管理者を指定（施設名は議案一覧に記載なし）",
+      "summary": "「指定管理者を指定（施設名は議案一覧に記載なし）」という内容の議案です。",
+      "content": "正式名称は「指定管理者の指定について」です。\n\n2026年12月14日時点で審議中です。12月8日〜10日に各常任委員会で審査され、12月21日の本会議で討論・表決が行われる予定です。"
+    },
+    {
+      "id": "soka-2026-12-bill-90-normal",
+      "bill_id": "soka-2026-12-bill-90",
+      "difficulty_level": "normal",
+      "title": "指定管理者を指定（施設名は議案一覧に記載なし）",
+      "summary": "「指定管理者を指定（施設名は議案一覧に記載なし）」という内容の議案です。",
+      "content": "正式名称は「指定管理者の指定について」です。\n\n2026年12月14日時点で審議中です。12月8日〜10日に各常任委員会で審査され、12月21日の本会議で討論・表決が行われる予定です。"
+    },
+    {
+      "id": "soka-2026-12-bill-91-normal",
+      "bill_id": "soka-2026-12-bill-91",
+      "difficulty_level": "normal",
+      "title": "指定管理者を指定（施設名は議案一覧に記載なし）",
+      "summary": "「指定管理者を指定（施設名は議案一覧に記載なし）」という内容の議案です。",
+      "content": "正式名称は「指定管理者の指定について」です。\n\n2026年12月14日時点で審議中です。12月8日〜10日に各常任委員会で審査され、12月21日の本会議で討論・表決が行われる予定です。"
+    },
+    {
+      "id": "soka-2026-12-bill-92-normal",
+      "bill_id": "soka-2026-12-bill-92",
+      "difficulty_level": "normal",
+      "title": "指定管理者を指定（施設名は議案一覧に記載なし）",
+      "summary": "「指定管理者を指定（施設名は議案一覧に記載なし）」という内容の議案です。",
+      "content": "正式名称は「指定管理者の指定について」です。\n\n2026年12月14日時点で審議中です。12月8日〜10日に各常任委員会で審査され、12月21日の本会議で討論・表決が行われる予定です。"
+    },
+    {
+      "id": "soka-2026-12-bill-93-normal",
+      "bill_id": "soka-2026-12-bill-93",
+      "difficulty_level": "normal",
+      "title": "指定管理者を指定（施設名は議案一覧に記載なし）",
+      "summary": "「指定管理者を指定（施設名は議案一覧に記載なし）」という内容の議案です。",
+      "content": "正式名称は「指定管理者の指定について」です。\n\n2026年12月14日時点で審議中です。12月8日〜10日に各常任委員会で審査され、12月21日の本会議で討論・表決が行われる予定です。"
+    },
+    {
+      "id": "soka-2026-12-bill-94-normal",
+      "bill_id": "soka-2026-12-bill-94",
+      "difficulty_level": "normal",
+      "title": "指定管理者を指定（施設名は議案一覧に記載なし）",
+      "summary": "「指定管理者を指定（施設名は議案一覧に記載なし）」という内容の議案です。",
+      "content": "正式名称は「指定管理者の指定について」です。\n\n2026年12月14日時点で審議中です。12月8日〜10日に各常任委員会で審査され、12月21日の本会議で討論・表決が行われる予定です。"
+    },
+    {
+      "id": "soka-2026-12-bill-95-normal",
+      "bill_id": "soka-2026-12-bill-95",
+      "difficulty_level": "normal",
+      "title": "指定管理者を指定（施設名は議案一覧に記載なし）",
+      "summary": "「指定管理者を指定（施設名は議案一覧に記載なし）」という内容の議案です。",
+      "content": "正式名称は「指定管理者の指定について」です。\n\n2026年12月14日時点で審議中です。12月8日〜10日に各常任委員会で審査され、12月21日の本会議で討論・表決が行われる予定です。"
+    },
+    {
+      "id": "soka-2026-12-bill-96-normal",
+      "bill_id": "soka-2026-12-bill-96",
+      "difficulty_level": "normal",
+      "title": "指定管理者を指定（施設名は議案一覧に記載なし）",
+      "summary": "「指定管理者を指定（施設名は議案一覧に記載なし）」という内容の議案です。",
+      "content": "正式名称は「指定管理者の指定について」です。\n\n2026年12月14日時点で審議中です。12月8日〜10日に各常任委員会で審査され、12月21日の本会議で討論・表決が行われる予定です。"
+    },
+    {
+      "id": "soka-2026-12-bill-97-normal",
+      "bill_id": "soka-2026-12-bill-97",
+      "difficulty_level": "normal",
+      "title": "指定管理者を指定（施設名は議案一覧に記載なし）",
+      "summary": "「指定管理者を指定（施設名は議案一覧に記載なし）」という内容の議案です。",
+      "content": "正式名称は「指定管理者の指定について」です。\n\n2026年12月14日時点で審議中です。12月8日〜10日に各常任委員会で審査され、12月21日の本会議で討論・表決が行われる予定です。"
+    },
+    {
+      "id": "soka-2026-12-bill-98-normal",
+      "bill_id": "soka-2026-12-bill-98",
+      "difficulty_level": "normal",
+      "title": "指定管理者を指定（施設名は議案一覧に記載なし）",
+      "summary": "「指定管理者を指定（施設名は議案一覧に記載なし）」という内容の議案です。",
+      "content": "正式名称は「指定管理者の指定について」です。\n\n2026年12月14日時点で審議中です。12月8日〜10日に各常任委員会で審査され、12月21日の本会議で討論・表決が行われる予定です。"
+    },
+    {
+      "id": "soka-2026-12-bill-99-normal",
+      "bill_id": "soka-2026-12-bill-99",
+      "difficulty_level": "normal",
+      "title": "埼玉県市町村総合事務組合の構成団体の減少と規約変更",
+      "summary": "「埼玉県市町村総合事務組合の構成団体の減少と規約変更」という内容の議案です。",
+      "content": "正式名称は「埼玉県市町村総合事務組合を組織する地方公共団体の数の減少及び同組合の規約の変更について」です。\n\n2026年12月14日時点で審議中です。12月8日〜10日に各常任委員会で審査され、12月21日の本会議で討論・表決が行われる予定です。"
+    },
+    {
+      "id": "soka-2026-12-bill-100-normal",
+      "bill_id": "soka-2026-12-bill-100",
+      "difficulty_level": "normal",
+      "title": "市道路線を廃止",
+      "summary": "「市道路線を廃止」という内容の議案です。",
+      "content": "正式名称は「市道路線の廃止について」です。\n\n2026年12月14日時点で審議中です。12月8日〜10日に各常任委員会で審査され、12月21日の本会議で討論・表決が行われる予定です。"
+    },
+    {
+      "id": "soka-2026-12-bill-101-normal",
+      "bill_id": "soka-2026-12-bill-101",
+      "difficulty_level": "normal",
+      "title": "市道路線を認定",
+      "summary": "「市道路線を認定」という内容の議案です。",
+      "content": "正式名称は「市道路線の認定について」です。\n\n2026年12月14日時点で審議中です。12月8日〜10日に各常任委員会で審査され、12月21日の本会議で討論・表決が行われる予定です。"
+    },
+    {
+      "id": "soka-2026-12-bill-102-normal",
+      "bill_id": "soka-2026-12-bill-102",
+      "difficulty_level": "normal",
+      "title": "教育委員会委員の任命に同意を求める",
+      "summary": "「教育委員会委員の任命に同意を求める」という内容の議案です。",
+      "content": "正式名称は「教育委員会委員の任命につき同意を求めることについて」です。\n\n2026年12月14日時点で審議中です。12月8日〜10日に各常任委員会で審査され、12月21日の本会議で討論・表決が行われる予定です。"
+    },
+    {
+      "id": "soka-2026-12-bill-103-normal",
+      "bill_id": "soka-2026-12-bill-103",
+      "difficulty_level": "normal",
+      "title": "人権擁護委員の推薦に意見を求める",
+      "summary": "「人権擁護委員の推薦に意見を求める」という内容の議案です。",
+      "content": "正式名称は「人権擁護委員の推薦につき意見を求めることについて」です。\n\n2026年12月14日時点で審議中です。12月8日〜10日に各常任委員会で審査され、12月21日の本会議で討論・表決が行われる予定です。"
+    },
+    {
+      "id": "soka-2026-09-bill-43-normal",
+      "bill_id": "soka-2026-09-bill-43",
+      "difficulty_level": "normal",
+      "title": "前年度（令和7年度）の市の決算を認定（一般会計）",
+      "summary": "「前年度（令和7年度）の市の決算を認定（一般会計）」という内容の議案です。",
+      "content": "正式名称は「令和7年度草加市一般会計歳入歳出決算の認定について」です。\n\n9月定例会の中心議案。実質収支は黒字に転じた一方、財政の硬直化が論点になり、賛成・反対双方の討論が行われました。川﨑久範議員は討論で、実質単年度収支が黒字となったこと、財政調整基金残高が標準財政規模の10％程度を確保できていることなどを評価して認定に賛成。賛否が分かれて認定されました（議会だよりNo.263）。\n\n議決結果は「認定」です（Liteの表示上は「可決」となります）。"
+    },
+    {
+      "id": "soka-2026-09-bill-44-normal",
+      "bill_id": "soka-2026-09-bill-44",
+      "difficulty_level": "normal",
+      "title": "新田西部の区画整理の前年度決算を認定",
+      "summary": "「新田西部の区画整理の前年度決算を認定」という内容の議案です。",
+      "content": "正式名称は「令和7年度草加都市計画新田西部土地区画整理事業特別会計歳入歳出決算の認定について」です。\n\n議決結果は「認定」です（Liteの表示上は「可決」となります）。"
+    },
+    {
+      "id": "soka-2026-09-bill-45-normal",
+      "bill_id": "soka-2026-09-bill-45",
+      "difficulty_level": "normal",
+      "title": "駐車場事業の前年度決算を認定",
+      "summary": "「駐車場事業の前年度決算を認定」という内容の議案です。",
+      "content": "正式名称は「令和7年度草加市駐車場事業特別会計歳入歳出決算の認定について」です。\n\n議決結果は「認定」です（Liteの表示上は「可決」となります）。"
+    },
+    {
+      "id": "soka-2026-09-bill-46-normal",
+      "bill_id": "soka-2026-09-bill-46",
+      "difficulty_level": "normal",
+      "title": "新田駅西口の区画整理の前年度決算を認定",
+      "summary": "「新田駅西口の区画整理の前年度決算を認定」という内容の議案です。",
+      "content": "正式名称は「令和7年度草加都市計画事業新田駅西口土地区画整理事業特別会計歳入歳出決算の認定について」です。\n\n議決結果は「認定」です（Liteの表示上は「可決」となります）。"
+    },
+    {
+      "id": "soka-2026-09-bill-47-normal",
+      "bill_id": "soka-2026-09-bill-47",
+      "difficulty_level": "normal",
+      "title": "国民健康保険の前年度決算を認定",
+      "summary": "「国民健康保険の前年度決算を認定」という内容の議案です。",
+      "content": "正式名称は「令和7年度草加市国民健康保険特別会計歳入歳出決算の認定について」です。\n\n議決結果は「認定」です（Liteの表示上は「可決」となります）。"
+    },
+    {
+      "id": "soka-2026-09-bill-48-normal",
+      "bill_id": "soka-2026-09-bill-48",
+      "difficulty_level": "normal",
+      "title": "介護保険の前年度決算を認定",
+      "summary": "「介護保険の前年度決算を認定」という内容の議案です。",
+      "content": "正式名称は「令和7年度草加市介護保険特別会計歳入歳出決算の認定について」です。\n\n議決結果は「認定」です（Liteの表示上は「可決」となります）。"
+    },
+    {
+      "id": "soka-2026-09-bill-49-normal",
+      "bill_id": "soka-2026-09-bill-49",
+      "difficulty_level": "normal",
+      "title": "後期高齢者医療の前年度決算を認定",
+      "summary": "「後期高齢者医療の前年度決算を認定」という内容の議案です。",
+      "content": "正式名称は「令和7年度草加市後期高齢者医療特別会計歳入歳出決算の認定について」です。\n\n議決結果は「認定」です（Liteの表示上は「可決」となります）。"
+    },
+    {
+      "id": "soka-2026-09-bill-50-normal",
+      "bill_id": "soka-2026-09-bill-50",
+      "difficulty_level": "normal",
+      "title": "水道事業の前年度決算を認定",
+      "summary": "「水道事業の前年度決算を認定」という内容の議案です。",
+      "content": "正式名称は「令和7年度草加市水道事業決算の認定について」です。\n\n川﨑久範議員は討論で、厳しい経営状況を認識しつつも、費用削減や施設・管路の更新、耐震化など必要な取組が進められていることを評価し、認定に賛成しました。全員賛成で認定。\n\n議決結果は「認定」です（Liteの表示上は「可決」となります）。"
+    },
+    {
+      "id": "soka-2026-09-bill-51-normal",
+      "bill_id": "soka-2026-09-bill-51",
+      "difficulty_level": "normal",
+      "title": "市立病院の前年度決算を認定",
+      "summary": "「市立病院の前年度決算を認定」という内容の議案です。",
+      "content": "正式名称は「令和7年度草加市立病院事業決算の認定について」です。\n\n議案質疑では、手術支援ロボット「ダビンチ」の導入により傷口が最小限で済み、術後の早期退院につながっているとの答弁がありました。全員賛成で認定。\n\n議決結果は「認定」です（Liteの表示上は「可決」となります）。"
+    },
+    {
+      "id": "soka-2026-09-bill-52-normal",
+      "bill_id": "soka-2026-09-bill-52",
+      "difficulty_level": "normal",
+      "title": "公共下水道事業の前年度決算を認定",
+      "summary": "「公共下水道事業の前年度決算を認定」という内容の議案です。",
+      "content": "正式名称は「令和7年度草加市公共下水道事業決算の認定について」です。\n\n川﨑議員は討論で、財政状態の改善や必要な維持管理・更新への取組を評価して認定に賛成。全員賛成で認定されました。\n\n議決結果は「認定」です（Liteの表示上は「可決」となります）。"
+    },
+    {
+      "id": "soka-2026-09-bill-53-normal",
+      "bill_id": "soka-2026-09-bill-53",
+      "difficulty_level": "normal",
+      "title": "今年度の予算を組み替え（一般会計補正・第3号）",
+      "summary": "「今年度の予算を組み替え（一般会計補正・第3号）」という内容の議案です。",
+      "content": "正式名称は「令和8年度草加市一般会計補正予算（第3号）」です。\n\n議会だよりNo.263の「注目の議案」に取り上げられた補正予算。一般質問では、長年使用している財政課のシステムについて、コスト面も含めた見直しのためプロポーザルを実施する補正が出されていることが紹介されました。全員賛成で可決。"
+    },
+    {
+      "id": "soka-2026-09-bill-54-normal",
+      "bill_id": "soka-2026-09-bill-54",
+      "difficulty_level": "normal",
+      "title": "新田西部の区画整理の予算を組み替え",
+      "summary": "「新田西部の区画整理の予算を組み替え」という内容の議案です。",
+      "content": "正式名称は「令和8年度草加都市計画新田西部土地区画整理事業特別会計補正予算（第1号）」です。"
+    },
+    {
+      "id": "soka-2026-09-bill-55-normal",
+      "bill_id": "soka-2026-09-bill-55",
+      "difficulty_level": "normal",
+      "title": "新田駅西口の区画整理の予算を組み替え",
+      "summary": "「新田駅西口の区画整理の予算を組み替え」という内容の議案です。",
+      "content": "正式名称は「令和8年度草加都市計画事業新田駅西口土地区画整理事業特別会計補正予算（第1号）」です。"
+    },
+    {
+      "id": "soka-2026-09-bill-56-normal",
+      "bill_id": "soka-2026-09-bill-56",
+      "difficulty_level": "normal",
+      "title": "国民健康保険の予算を組み替え",
+      "summary": "「国民健康保険の予算を組み替え」という内容の議案です。",
+      "content": "正式名称は「令和8年度草加市国民健康保険特別会計補正予算（第1号）」です。"
+    },
+    {
+      "id": "soka-2026-09-bill-57-normal",
+      "bill_id": "soka-2026-09-bill-57",
+      "difficulty_level": "normal",
+      "title": "介護保険の予算を組み替え",
+      "summary": "「介護保険の予算を組み替え」という内容の議案です。",
+      "content": "正式名称は「令和8年度草加市介護保険特別会計補正予算（第1号）」です。"
+    },
+    {
+      "id": "soka-2026-09-bill-58-normal",
+      "bill_id": "soka-2026-09-bill-58",
+      "difficulty_level": "normal",
+      "title": "後期高齢者医療の予算を組み替え",
+      "summary": "「後期高齢者医療の予算を組み替え」という内容の議案です。",
+      "content": "正式名称は「令和8年度草加市後期高齢者医療特別会計補正予算（第1号）」です。"
+    },
+    {
+      "id": "soka-2026-09-bill-59-normal",
+      "bill_id": "soka-2026-09-bill-59",
+      "difficulty_level": "normal",
+      "title": "市立病院の予算を組み替え",
+      "summary": "「市立病院の予算を組み替え」という内容の議案です。",
+      "content": "正式名称は「令和8年度草加市立病院事業会計補正予算（第1号）」です。"
+    },
+    {
+      "id": "soka-2026-09-bill-60-normal",
+      "bill_id": "soka-2026-09-bill-60",
+      "difficulty_level": "normal",
+      "title": "地方自治法の改正に合わせて関係条例を整理",
+      "summary": "「地方自治法の改正に合わせて関係条例を整理」という内容の議案です。",
+      "content": "正式名称は「地方自治法の一部を改正する法律の施行に伴う関係条例の整理に関する条例の制定について」です。"
+    },
+    {
+      "id": "soka-2026-09-bill-61-normal",
+      "bill_id": "soka-2026-09-bill-61",
+      "difficulty_level": "normal",
+      "title": "認可地縁団体の印鑑のルールを改正",
+      "summary": "「認可地縁団体の印鑑のルールを改正」という内容の議案です。",
+      "content": "正式名称は「草加市認可地縁団体印鑑条例の一部を改正する条例の制定について」です。"
+    },
+    {
+      "id": "soka-2026-09-bill-62-normal",
+      "bill_id": "soka-2026-09-bill-62",
+      "difficulty_level": "normal",
+      "title": "景観条例を改正",
+      "summary": "「景観条例を改正」という内容の議案です。",
+      "content": "正式名称は「草加市景観条例の一部を改正する条例の制定について」です。"
+    },
+    {
+      "id": "soka-2026-09-bill-63-normal",
+      "bill_id": "soka-2026-09-bill-63",
+      "difficulty_level": "normal",
+      "title": "新田駅西口の調整池の工事契約を締結（約8.5億円）",
+      "summary": "「新田駅西口の調整池の工事契約を締結（約8.5億円）」という内容の議案です。",
+      "content": "正式名称は「新田駅西口地区調整池本体整備工事請負契約の締結について」です。\n\n契約金額854,047,700円、相手方は長栄・雅特定建設工事共同企業体。議会だよりNo.263の「注目の議案」にも取り上げられました。新田駅西口の治水対策の要となる調整池の本体工事です。全員賛成で可決。"
+    },
+    {
+      "id": "soka-2026-09-bill-64-normal",
+      "bill_id": "soka-2026-09-bill-64",
+      "difficulty_level": "normal",
+      "title": "財産を取得（LED照明器具）",
+      "summary": "「財産を取得（LED照明器具）」という内容の議案です。",
+      "content": "正式名称は「財産の取得について」です。\n\nLED照明器具の取得です。取得価格29,529,654円、相手方は株式会社サクノ電気。全員賛成で可決されました。"
+    },
+    {
+      "id": "soka-2026-09-bill-65-normal",
+      "bill_id": "soka-2026-09-bill-65",
+      "difficulty_level": "normal",
+      "title": "公平委員会委員の選任に同意（関昌央氏）",
+      "summary": "「公平委員会委員の選任に同意（関昌央氏）」という内容の議案です。",
+      "content": "正式名称は「公平委員会委員の選任につき同意を求めることについて」です。\n\n公平委員会委員に関昌央氏（継続）を選任することに同意。全員賛成でした。\n\n議決結果は「同意」です（Liteの表示上は「可決」となります）。"
+    },
+    {
+      "id": "soka-2026-02-bill-3-normal",
+      "bill_id": "soka-2026-02-bill-3",
+      "difficulty_level": "normal",
+      "title": "昨年度の予算を組み替え（一般会計補正・第11号）",
+      "summary": "「昨年度の予算を組み替え（一般会計補正・第11号）」という内容の議案です。",
+      "content": "正式名称は「令和7年度草加市一般会計補正予算（第11号）」です。\n\n補正後の一般会計は960億5,604万4千円（3億7,959万4千円の減額）。年度末の調整を行う補正で、全員賛成で可決されました。"
+    },
+    {
+      "id": "soka-2026-02-bill-4-normal",
+      "bill_id": "soka-2026-02-bill-4",
+      "difficulty_level": "normal",
+      "title": "新田駅西口の区画整理の予算を組み替え",
+      "summary": "「新田駅西口の区画整理の予算を組み替え」という内容の議案です。",
+      "content": "正式名称は「令和7年度草加都市計画事業新田駅西口土地区画整理事業特別会計補正予算（第2号）」です。"
+    },
+    {
+      "id": "soka-2026-02-bill-5-normal",
+      "bill_id": "soka-2026-02-bill-5",
+      "difficulty_level": "normal",
+      "title": "国民健康保険の予算を組み替え",
+      "summary": "「国民健康保険の予算を組み替え」という内容の議案です。",
+      "content": "正式名称は「令和7年度草加市国民健康保険特別会計補正予算（第3号）」です。"
+    },
+    {
+      "id": "soka-2026-02-bill-6-normal",
+      "bill_id": "soka-2026-02-bill-6",
+      "difficulty_level": "normal",
+      "title": "介護保険の予算を組み替え",
+      "summary": "「介護保険の予算を組み替え」という内容の議案です。",
+      "content": "正式名称は「令和7年度草加市介護保険特別会計補正予算（第3号）」です。"
+    },
+    {
+      "id": "soka-2026-02-bill-7-normal",
+      "bill_id": "soka-2026-02-bill-7",
+      "difficulty_level": "normal",
+      "title": "新年度の市の予算を決定（一般会計971.6億円・過去最大）",
+      "summary": "「新年度の市の予算を決定（一般会計971.6億円・過去最大）」という内容の議案です。",
+      "content": "正式名称は「令和8年度草加市一般会計予算」です。\n\n総額971億6,300万円（前年度比＋54億8,700万円、＋6.0％）で過去最大。歳入は市税が増えた一方で、繰入金44億5,979万円と基金の取り崩しに頼る構図で、代表質問では単年度赤字の原因が問われました（上の「議事で読む」参照）。款ごとの金額・割合は「予算の内訳」タブで年度比較できます。議会だよりの賛否表では反対1名（平野厚子議員と判読）とされ、賛成多数で原案可決されました。増額の要因として新田駅東西口のまちづくり、草加消防署新庁舎、市立病院への繰出金、学校タブレット更新、流域治水が挙げられています。"
+    },
+    {
+      "id": "soka-2026-02-bill-8-normal",
+      "bill_id": "soka-2026-02-bill-8",
+      "difficulty_level": "normal",
+      "title": "新田西部の区画整理の新年度予算",
+      "summary": "「新田西部の区画整理の新年度予算」という内容の議案です。",
+      "content": "正式名称は「令和8年度草加都市計画新田西部土地区画整理事業特別会計予算」です。"
+    },
+    {
+      "id": "soka-2026-02-bill-9-normal",
+      "bill_id": "soka-2026-02-bill-9",
+      "difficulty_level": "normal",
+      "title": "駐車場事業の新年度予算",
+      "summary": "「駐車場事業の新年度予算」という内容の議案です。",
+      "content": "正式名称は「令和8年度草加市駐車場事業特別会計予算」です。"
+    },
+    {
+      "id": "soka-2026-02-bill-10-normal",
+      "bill_id": "soka-2026-02-bill-10",
+      "difficulty_level": "normal",
+      "title": "新田駅西口の区画整理の新年度予算",
+      "summary": "「新田駅西口の区画整理の新年度予算」という内容の議案です。",
+      "content": "正式名称は「令和8年度草加都市計画事業新田駅西口土地区画整理事業特別会計予算」です。"
+    },
+    {
+      "id": "soka-2026-02-bill-11-normal",
+      "bill_id": "soka-2026-02-bill-11",
+      "difficulty_level": "normal",
+      "title": "国民健康保険の新年度予算",
+      "summary": "「国民健康保険の新年度予算」という内容の議案です。",
+      "content": "正式名称は「令和8年度草加市国民健康保険特別会計予算」です。\n\n議会だよりの賛否表では、市民共同の2名と平野厚子議員が反対と判読されます。第22号の国保税引き上げと一体で審議されました。"
+    },
+    {
+      "id": "soka-2026-02-bill-12-normal",
+      "bill_id": "soka-2026-02-bill-12",
+      "difficulty_level": "normal",
+      "title": "介護保険の新年度予算",
+      "summary": "「介護保険の新年度予算」という内容の議案です。",
+      "content": "正式名称は「令和8年度草加市介護保険特別会計予算」です。\n\n議会だよりの賛否表では、平野厚子・吉沢哲夫両議員が反対と判読されます。"
+    },
+    {
+      "id": "soka-2026-02-bill-13-normal",
+      "bill_id": "soka-2026-02-bill-13",
+      "difficulty_level": "normal",
+      "title": "後期高齢者医療の新年度予算",
+      "summary": "「後期高齢者医療の新年度予算」という内容の議案です。",
+      "content": "正式名称は「令和8年度草加市後期高齢者医療特別会計予算」です。\n\n後期高齢者医療の保険料も改定され、均等割は合計5万3,700円、賦課限度額は87万1,000円に。議会だよりの賛否表では平野・吉沢両議員が反対と判読されます。"
+    },
+    {
+      "id": "soka-2026-02-bill-14-normal",
+      "bill_id": "soka-2026-02-bill-14",
+      "difficulty_level": "normal",
+      "title": "水道事業の新年度予算",
+      "summary": "「水道事業の新年度予算」という内容の議案です。",
+      "content": "正式名称は「令和8年度草加市水道事業会計予算」です。\n\n全員賛成で可決。一方で代表質問では、平成4年以来改定されていない水道料金の見直しが大きな論点になりました。"
+    },
+    {
+      "id": "soka-2026-02-bill-15-normal",
+      "bill_id": "soka-2026-02-bill-15",
+      "difficulty_level": "normal",
+      "title": "市立病院の新年度予算",
+      "summary": "「市立病院の新年度予算」という内容の議案です。",
+      "content": "正式名称は「令和8年度草加市立病院事業会計予算」です。\n\n市立病院への繰出金は財政論議でも取り上げられました。議会だよりの賛否表では反対1名（吉沢哲夫議員と判読）とされます。"
+    },
+    {
+      "id": "soka-2026-02-bill-16-normal",
+      "bill_id": "soka-2026-02-bill-16",
+      "difficulty_level": "normal",
+      "title": "公共下水道事業の新年度予算",
+      "summary": "「公共下水道事業の新年度予算」という内容の議案です。",
+      "content": "正式名称は「令和8年度草加市公共下水道事業会計予算」です。"
+    },
+    {
+      "id": "soka-2026-02-bill-17-normal",
+      "bill_id": "soka-2026-02-bill-17",
+      "difficulty_level": "normal",
+      "title": "行政手続のルールを改正（聴聞などの公示方法を見直し）",
+      "summary": "「行政手続のルールを改正（聴聞などの公示方法を見直し）」という内容の議案です。",
+      "content": "正式名称は「草加市行政手続条例の一部を改正する条例の制定について」です。\n\n行政手続法の改正に伴い、聴聞等の通知の公示方法を見直すもの（令和8年5月21日施行）。議会だよりの賛否表では反対1名とされます。"
+    },
+    {
+      "id": "soka-2026-02-bill-18-normal",
+      "bill_id": "soka-2026-02-bill-18",
+      "difficulty_level": "normal",
+      "title": "職員の育児休業などのルールを整備",
+      "summary": "「職員の育児休業などのルールを整備」という内容の議案です。",
+      "content": "正式名称は「職員の育児休業等に関する条例等の一部を改正する条例の制定について」です。"
+    },
+    {
+      "id": "soka-2026-02-bill-19-normal",
+      "bill_id": "soka-2026-02-bill-19",
+      "difficulty_level": "normal",
+      "title": "市長の給料を10％減額（任期中の特例）",
+      "summary": "「市長の給料を10％減額（任期中の特例）」という内容の議案です。",
+      "content": "正式名称は「市長の給与の特例に関する条例の制定について」です。\n\n市の財政状況等に鑑み、市長の給料を月額93万6,000円とする特例を、令和8年4月1日から10月28日まで設けるもの。全員賛成で可決されました。12月定例会の第92号（市長等の給与等の改正）とは別の議案です。"
+    },
+    {
+      "id": "soka-2026-02-bill-20-normal",
+      "bill_id": "soka-2026-02-bill-20",
+      "difficulty_level": "normal",
+      "title": "開発・建築関係の手数料のルールを改正",
+      "summary": "「開発・建築関係の手数料のルールを改正」という内容の議案です。",
+      "content": "正式名称は「草加市開発・建築関係手数料徴収条例の一部を改正する条例の制定について」です。"
+    },
+    {
+      "id": "soka-2026-02-bill-21-normal",
+      "bill_id": "soka-2026-02-bill-21",
+      "difficulty_level": "normal",
+      "title": "やはた保育園分園を廃止",
+      "summary": "「やはた保育園分園を廃止」という内容の議案です。",
+      "content": "正式名称は「草加市保育園設置及び管理条例の一部を改正する条例の制定について」です。\n\n市立やはた保育園分園を廃止する改正。議会だよりの賛否表では反対1名とされ、保育の受け皿をめぐる論点になりました。"
+    },
+    {
+      "id": "soka-2026-02-bill-22-normal",
+      "bill_id": "soka-2026-02-bill-22",
+      "difficulty_level": "normal",
+      "title": "国保税を引き上げ、子ども・子育て支援金分を新設",
+      "summary": "「国保税を引き上げ、子ども・子育て支援金分を新設」という内容の議案です。",
+      "content": "正式名称は「草加市国民健康保険税条例の一部を改正する条例の制定について」です。\n\n合計で所得割12.73％→14.51％、均等割6万2,100円→7万8,500円、賦課限度額106万円→112万円。子ども・子育て支援金分（所得割0.3％・均等割1,900円・限度額3万円）を新設し、埼玉県の標準保険税率に向けた段階的見直しと説明されました。議会だよりの賛否表では市民共同の2名と平野厚子議員が反対と判読され、賛否が分かれて原案可決されました。"
+    },
+    {
+      "id": "soka-2026-02-bill-23-normal",
+      "bill_id": "soka-2026-02-bill-23",
+      "difficulty_level": "normal",
+      "title": "下水道のルールを改正（災害時の工事の制限を緩和）",
+      "summary": "「下水道のルールを改正（災害時の工事の制限を緩和）」という内容の議案です。",
+      "content": "正式名称は「草加市下水道条例の一部を改正する条例の制定について」です。"
+    },
+    {
+      "id": "soka-2026-02-bill-24-normal",
+      "bill_id": "soka-2026-02-bill-24",
+      "difficulty_level": "normal",
+      "title": "水道給水のルールを改正（災害時の工事の制限を緩和）",
+      "summary": "「水道給水のルールを改正（災害時の工事の制限を緩和）」という内容の議案です。",
+      "content": "正式名称は「草加市水道事業給水条例の一部を改正する条例の制定について」です。"
+    },
+    {
+      "id": "soka-2026-02-bill-25-normal",
+      "bill_id": "soka-2026-02-bill-25",
+      "difficulty_level": "normal",
+      "title": "教育委員会委員の任命に同意（堀井章子氏）",
+      "summary": "「教育委員会委員の任命に同意（堀井章子氏）」という内容の議案です。",
+      "content": "正式名称は「教育委員会委員の任命につき同意を求めることについて」です。\n\n議会だよりの賛否表では反対1名（吉沢哲夫議員と判読）とされます。\n\n議決結果は「同意」です（Liteの表示上は「可決」となります）。"
+    },
+    {
+      "id": "soka-2025-12-bill-82-normal",
+      "bill_id": "soka-2025-12-bill-82",
+      "difficulty_level": "normal",
+      "title": "一般会計の予算を組み替え（補正・第7号）",
+      "summary": "「一般会計の予算を組み替え（補正・第7号）」という内容の議案です。",
+      "content": "正式名称は「令和7年度草加市一般会計補正予算（第7号）」です。"
+    },
+    {
+      "id": "soka-2025-12-bill-83-normal",
+      "bill_id": "soka-2025-12-bill-83",
+      "difficulty_level": "normal",
+      "title": "新田西部の区画整理の予算を組み替え",
+      "summary": "「新田西部の区画整理の予算を組み替え」という内容の議案です。",
+      "content": "正式名称は「令和7年度草加都市計画新田西部土地区画整理事業特別会計補正予算（第2号）」です。"
+    },
+    {
+      "id": "soka-2025-12-bill-84-normal",
+      "bill_id": "soka-2025-12-bill-84",
+      "difficulty_level": "normal",
+      "title": "駐車場事業の予算を組み替え",
+      "summary": "「駐車場事業の予算を組み替え」という内容の議案です。",
+      "content": "正式名称は「令和7年度草加市駐車場事業特別会計補正予算（第1号）」です。"
+    },
+    {
+      "id": "soka-2025-12-bill-85-normal",
+      "bill_id": "soka-2025-12-bill-85",
+      "difficulty_level": "normal",
+      "title": "国民健康保険の予算を組み替え",
+      "summary": "「国民健康保険の予算を組み替え」という内容の議案です。",
+      "content": "正式名称は「令和7年度草加市国民健康保険特別会計補正予算（第2号）」です。"
+    },
+    {
+      "id": "soka-2025-12-bill-86-normal",
+      "bill_id": "soka-2025-12-bill-86",
+      "difficulty_level": "normal",
+      "title": "介護保険の予算を組み替え",
+      "summary": "「介護保険の予算を組み替え」という内容の議案です。",
+      "content": "正式名称は「令和7年度草加市介護保険特別会計補正予算（第2号）」です。\n\n平野厚子・吉沢哲夫の両議員（無所属）が反対し、賛否が分かれて原案可決されました（議会だよりNo.260の賛否表の判読）。詳しくは上の「議事で読む」をご覧ください。"
+    },
+    {
+      "id": "soka-2025-12-bill-87-normal",
+      "bill_id": "soka-2025-12-bill-87",
+      "difficulty_level": "normal",
+      "title": "後期高齢者医療の予算を組み替え",
+      "summary": "「後期高齢者医療の予算を組み替え」という内容の議案です。",
+      "content": "正式名称は「令和7年度草加市後期高齢者医療特別会計補正予算（第2号）」です。"
+    },
+    {
+      "id": "soka-2025-12-bill-88-normal",
+      "bill_id": "soka-2025-12-bill-88",
+      "difficulty_level": "normal",
+      "title": "水道事業の予算を組み替え",
+      "summary": "「水道事業の予算を組み替え」という内容の議案です。",
+      "content": "正式名称は「令和7年度草加市水道事業会計補正予算（第1号）」です。"
+    },
+    {
+      "id": "soka-2025-12-bill-89-normal",
+      "bill_id": "soka-2025-12-bill-89",
+      "difficulty_level": "normal",
+      "title": "市立病院の予算を組み替え",
+      "summary": "「市立病院の予算を組み替え」という内容の議案です。",
+      "content": "正式名称は「令和7年度草加市立病院事業会計補正予算（第2号）」です。"
+    },
+    {
+      "id": "soka-2025-12-bill-90-normal",
+      "bill_id": "soka-2025-12-bill-90",
+      "difficulty_level": "normal",
+      "title": "公共下水道の予算を組み替え",
+      "summary": "「公共下水道の予算を組み替え」という内容の議案です。",
+      "content": "正式名称は「令和7年度草加市公共下水道事業会計補正予算（第1号）」です。"
+    },
+    {
+      "id": "soka-2025-12-bill-91-normal",
+      "bill_id": "soka-2025-12-bill-91",
+      "difficulty_level": "normal",
+      "title": "選挙公営のルールを改正",
+      "summary": "「選挙公営のルールを改正」という内容の議案です。",
+      "content": "正式名称は「草加市の選挙公営に関する条例の一部を改正する条例の制定について」です。"
+    },
+    {
+      "id": "soka-2025-12-bill-92-normal",
+      "bill_id": "soka-2025-12-bill-92",
+      "difficulty_level": "normal",
+      "title": "市長等の給与等のルールを改正",
+      "summary": "「市長等の給与等のルールを改正」という内容の議案です。",
+      "content": "正式名称は「市長等の給与等に関する条例等の一部を改正する条例の制定について」です。\n\n無所属の平野厚子・川﨑久範・吉沢哲夫の3人全員が反対し、他の会派は全員賛成。賛成多数で原案可決されました（議会だよりNo.260の賛否表の判読）。"
+    },
+    {
+      "id": "soka-2025-12-bill-93-normal",
+      "bill_id": "soka-2025-12-bill-93",
+      "difficulty_level": "normal",
+      "title": "実費弁償のルールを改正",
+      "summary": "「実費弁償のルールを改正」という内容の議案です。",
+      "content": "正式名称は「実費弁償に関する条例の一部を改正する条例の制定について」です。"
+    },
+    {
+      "id": "soka-2025-12-bill-94-normal",
+      "bill_id": "soka-2025-12-bill-94",
+      "difficulty_level": "normal",
+      "title": "職員の給与のルールを改正",
+      "summary": "「職員の給与のルールを改正」という内容の議案です。",
+      "content": "正式名称は「職員の給与に関する条例等の一部を改正する条例の制定について」です。"
+    },
+    {
+      "id": "soka-2025-12-bill-95-normal",
+      "bill_id": "soka-2025-12-bill-95",
+      "difficulty_level": "normal",
+      "title": "職員の旅費の条例を新たに制定",
+      "summary": "「職員の旅費の条例を新たに制定」という内容の議案です。",
+      "content": "正式名称は「草加市職員の旅費に関する条例の制定について」です。"
+    },
+    {
+      "id": "soka-2025-12-bill-96-normal",
+      "bill_id": "soka-2025-12-bill-96",
+      "difficulty_level": "normal",
+      "title": "地域型保育事業の基準を改正",
+      "summary": "「地域型保育事業の基準を改正」という内容の議案です。",
+      "content": "正式名称は「草加市地域型保育事業の設備及び運営に関する基準を定める条例の一部を改正する条例の制定について」です。"
+    },
+    {
+      "id": "soka-2025-12-bill-97-normal",
+      "bill_id": "soka-2025-12-bill-97",
+      "difficulty_level": "normal",
+      "title": "「こども誰でも通園」の設備・運営の基準を定める",
+      "summary": "「「こども誰でも通園」の設備・運営の基準を定める」という内容の議案です。",
+      "content": "正式名称は「草加市乳児等通園支援事業の設備及び運営に関する基準を定める条例の制定について」です。\n\n国の「こども誰でも通園制度」の実施に向けた基準づくり。翌2月定例会で事業費4,333万円が予算化されました。"
+    },
+    {
+      "id": "soka-2025-12-bill-98-normal",
+      "bill_id": "soka-2025-12-bill-98",
+      "difficulty_level": "normal",
+      "title": "特定乳児等通園支援事業の運営基準を定める",
+      "summary": "「特定乳児等通園支援事業の運営基準を定める」という内容の議案です。",
+      "content": "正式名称は「草加市特定乳児等通園支援事業の運営に関する基準を定める条例の制定について」です。"
+    },
+    {
+      "id": "soka-2025-12-bill-99-normal",
+      "bill_id": "soka-2025-12-bill-99",
+      "difficulty_level": "normal",
+      "title": "ペット霊園の設置・管理のルールを改正",
+      "summary": "「ペット霊園の設置・管理のルールを改正」という内容の議案です。",
+      "content": "正式名称は「草加市ペット霊園等の設置及び管理に関する条例の一部を改正する条例の制定について」です。"
+    },
+    {
+      "id": "soka-2025-12-bill-100-normal",
+      "bill_id": "soka-2025-12-bill-100",
+      "difficulty_level": "normal",
+      "title": "印鑑条例を改正",
+      "summary": "「印鑑条例を改正」という内容の議案です。",
+      "content": "正式名称は「草加市印鑑条例の一部を改正する条例の制定について」です。"
+    },
+    {
+      "id": "soka-2025-12-bill-101-normal",
+      "bill_id": "soka-2025-12-bill-101",
+      "difficulty_level": "normal",
+      "title": "指定管理者を指定（きくの里）",
+      "summary": "「指定管理者を指定（きくの里）」という内容の議案です。",
+      "content": "正式名称は「指定管理者の指定について」です。"
+    },
+    {
+      "id": "soka-2025-12-bill-102-normal",
+      "bill_id": "soka-2025-12-bill-102",
+      "difficulty_level": "normal",
+      "title": "指定管理者を指定（児童クラブ）",
+      "summary": "「指定管理者を指定（児童クラブ）」という内容の議案です。",
+      "content": "正式名称は「指定管理者の指定について」です。"
+    },
+    {
+      "id": "soka-2025-12-bill-103-normal",
+      "bill_id": "soka-2025-12-bill-103",
+      "difficulty_level": "normal",
+      "title": "市道6路線を廃止",
+      "summary": "「市道6路線を廃止」という内容の議案です。",
+      "content": "正式名称は「市道路線の廃止について」です。"
+    },
+    {
+      "id": "soka-2025-12-bill-104-normal",
+      "bill_id": "soka-2025-12-bill-104",
+      "difficulty_level": "normal",
+      "title": "市道32路線を認定",
+      "summary": "「市道32路線を認定」という内容の議案です。",
+      "content": "正式名称は「市道路線の認定について」です。"
+    },
+    {
+      "id": "soka-2025-12-bill-105-normal",
+      "bill_id": "soka-2025-12-bill-105",
+      "difficulty_level": "normal",
+      "title": "人権擁護委員の推薦に同意（山本達夫氏）",
+      "summary": "「人権擁護委員の推薦に同意（山本達夫氏）」という内容の議案です。",
+      "content": "正式名称は「人権擁護委員の推薦につき意見を求めることについて」です。\n\n議決結果は「同意」です（Liteの表示上は「可決」となります）。"
+    },
+    {
+      "id": "soka-2025-12-bill-106-normal",
+      "bill_id": "soka-2025-12-bill-106",
+      "difficulty_level": "normal",
+      "title": "一般会計の予算を組み替え（補正・第8号）",
+      "summary": "「一般会計の予算を組み替え（補正・第8号）」という内容の議案です。",
+      "content": "正式名称は「令和7年度草加市一般会計補正予算（第8号）」です。"
+    },
+    {
+      "id": "soka-2025-12-gi-9-normal",
+      "bill_id": "soka-2025-12-gi-9",
+      "difficulty_level": "normal",
+      "title": "介護保険料への財政措置を求める意見書",
+      "summary": "「介護保険料への財政措置を求める意見書」という内容の議案です。",
+      "content": "正式名称は「介護保険料の標準段階に係る基準について、令和7年度税制改正に伴う影響への対応及び介護保険料収入への適切な財政措置を求める意見書」です。\n\n賛成は市民共同・立憲民主党・無所属の一部にとどまり、否決されました。介護保険料の負担軽減を国に求めるかどうかで意見が分かれた議案です。"
+    },
+    {
+      "id": "soka-2025-09-bill-58-normal",
+      "bill_id": "soka-2025-09-bill-58",
+      "difficulty_level": "normal",
+      "title": "前年度（令和6年度）の市の決算を認定（一般会計）",
+      "summary": "「前年度（令和6年度）の市の決算を認定（一般会計）」という内容の議案です。",
+      "content": "正式名称は「令和6年度草加市一般会計歳入歳出決算の認定について」です。\n\n9月定例会の中心議案。令和6年度の歳入は958億3,943万円。一般会計決算特別委員会を設置し、3日間にわたり集中的に審査しました。本会議では賛否が分かれて認定されました（議会だよりNo.259）。\n\n議決結果は「認定」です（Liteの表示上は「可決」となります）。"
+    },
+    {
+      "id": "soka-2025-09-bill-59-normal",
+      "bill_id": "soka-2025-09-bill-59",
+      "difficulty_level": "normal",
+      "title": "新田西部の区画整理の前年度決算を認定",
+      "summary": "「新田西部の区画整理の前年度決算を認定」という内容の議案です。",
+      "content": "正式名称は「令和6年度草加都市計画新田西部土地区画整理事業特別会計歳入歳出決算の認定について」です。\n\n議決結果は「認定」です（Liteの表示上は「可決」となります）。"
+    },
+    {
+      "id": "soka-2025-09-bill-60-normal",
+      "bill_id": "soka-2025-09-bill-60",
+      "difficulty_level": "normal",
+      "title": "駐車場事業の前年度決算を認定",
+      "summary": "「駐車場事業の前年度決算を認定」という内容の議案です。",
+      "content": "正式名称は「令和6年度草加市駐車場事業特別会計歳入歳出決算の認定について」です。\n\n議決結果は「認定」です（Liteの表示上は「可決」となります）。"
+    },
+    {
+      "id": "soka-2025-09-bill-61-normal",
+      "bill_id": "soka-2025-09-bill-61",
+      "difficulty_level": "normal",
+      "title": "新田駅西口の区画整理の前年度決算を認定",
+      "summary": "「新田駅西口の区画整理の前年度決算を認定」という内容の議案です。",
+      "content": "正式名称は「令和6年度草加都市計画事業新田駅西口土地区画整理事業特別会計歳入歳出決算の認定について」です。\n\n議決結果は「認定」です（Liteの表示上は「可決」となります）。"
+    },
+    {
+      "id": "soka-2025-09-bill-62-normal",
+      "bill_id": "soka-2025-09-bill-62",
+      "difficulty_level": "normal",
+      "title": "国民健康保険の前年度決算を認定",
+      "summary": "「国民健康保険の前年度決算を認定」という内容の議案です。",
+      "content": "正式名称は「令和6年度草加市国民健康保険特別会計歳入歳出決算の認定について」です。\n\n議決結果は「認定」です（Liteの表示上は「可決」となります）。"
+    },
+    {
+      "id": "soka-2025-09-bill-63-normal",
+      "bill_id": "soka-2025-09-bill-63",
+      "difficulty_level": "normal",
+      "title": "介護保険の前年度決算を認定",
+      "summary": "「介護保険の前年度決算を認定」という内容の議案です。",
+      "content": "正式名称は「令和6年度草加市介護保険特別会計歳入歳出決算の認定について」です。\n\n議決結果は「認定」です（Liteの表示上は「可決」となります）。"
+    },
+    {
+      "id": "soka-2025-09-bill-64-normal",
+      "bill_id": "soka-2025-09-bill-64",
+      "difficulty_level": "normal",
+      "title": "後期高齢者医療の前年度決算を認定",
+      "summary": "「後期高齢者医療の前年度決算を認定」という内容の議案です。",
+      "content": "正式名称は「令和6年度草加市後期高齢者医療特別会計歳入歳出決算の認定について」です。\n\n議決結果は「認定」です（Liteの表示上は「可決」となります）。"
+    },
+    {
+      "id": "soka-2025-09-bill-65-normal",
+      "bill_id": "soka-2025-09-bill-65",
+      "difficulty_level": "normal",
+      "title": "水道事業の前年度決算を認定",
+      "summary": "「水道事業の前年度決算を認定」という内容の議案です。",
+      "content": "正式名称は「令和6年度草加市水道事業決算の認定について」です。\n\n議決結果は「認定」です（Liteの表示上は「可決」となります）。"
+    },
+    {
+      "id": "soka-2025-09-bill-66-normal",
+      "bill_id": "soka-2025-09-bill-66",
+      "difficulty_level": "normal",
+      "title": "市立病院の前年度決算を認定",
+      "summary": "「市立病院の前年度決算を認定」という内容の議案です。",
+      "content": "正式名称は「令和6年度草加市立病院事業決算の認定について」です。\n\n議決結果は「認定」です（Liteの表示上は「可決」となります）。"
+    },
+    {
+      "id": "soka-2025-09-bill-67-normal",
+      "bill_id": "soka-2025-09-bill-67",
+      "difficulty_level": "normal",
+      "title": "公共下水道事業の前年度決算を認定",
+      "summary": "「公共下水道事業の前年度決算を認定」という内容の議案です。",
+      "content": "正式名称は「令和6年度草加市公共下水道事業決算の認定について」です。\n\n議決結果は「認定」です（Liteの表示上は「可決」となります）。"
+    },
+    {
+      "id": "soka-2025-09-bill-68-normal",
+      "bill_id": "soka-2025-09-bill-68",
+      "difficulty_level": "normal",
+      "title": "今年度の予算を組み替え（一般会計補正・第6号）",
+      "summary": "「今年度の予算を組み替え（一般会計補正・第6号）」という内容の議案です。",
+      "content": "正式名称は「令和7年度草加市一般会計補正予算（第6号）」です。\n\n議会だよりNo.259が取り上げた補正では、ひとり親家庭等支援事業に850万5,000円、商店街元気倍増事業に4,878万3,000円の増額などが盛り込まれました。委員会では所管ごとに審査され、本会議では賛否が分かれて可決されました。"
+    },
+    {
+      "id": "soka-2025-09-bill-69-normal",
+      "bill_id": "soka-2025-09-bill-69",
+      "difficulty_level": "normal",
+      "title": "新田西部の区画整理の予算を組み替え",
+      "summary": "「新田西部の区画整理の予算を組み替え」という内容の議案です。",
+      "content": "正式名称は「令和7年度草加都市計画新田西部土地区画整理事業特別会計補正予算（第1号）」です。"
+    },
+    {
+      "id": "soka-2025-09-bill-70-normal",
+      "bill_id": "soka-2025-09-bill-70",
+      "difficulty_level": "normal",
+      "title": "新田駅西口の区画整理の予算を組み替え",
+      "summary": "「新田駅西口の区画整理の予算を組み替え」という内容の議案です。",
+      "content": "正式名称は「令和7年度草加都市計画事業新田駅西口土地区画整理事業特別会計補正予算（第1号）」です。"
+    },
+    {
+      "id": "soka-2025-09-bill-71-normal",
+      "bill_id": "soka-2025-09-bill-71",
+      "difficulty_level": "normal",
+      "title": "国民健康保険の予算を組み替え",
+      "summary": "「国民健康保険の予算を組み替え」という内容の議案です。",
+      "content": "正式名称は「令和7年度草加市国民健康保険特別会計補正予算（第1号）」です。"
+    },
+    {
+      "id": "soka-2025-09-bill-72-normal",
+      "bill_id": "soka-2025-09-bill-72",
+      "difficulty_level": "normal",
+      "title": "介護保険の予算を組み替え",
+      "summary": "「介護保険の予算を組み替え」という内容の議案です。",
+      "content": "正式名称は「令和7年度草加市介護保険特別会計補正予算（第1号）」です。"
+    },
+    {
+      "id": "soka-2025-09-bill-73-normal",
+      "bill_id": "soka-2025-09-bill-73",
+      "difficulty_level": "normal",
+      "title": "後期高齢者医療の予算を組み替え",
+      "summary": "「後期高齢者医療の予算を組み替え」という内容の議案です。",
+      "content": "正式名称は「令和7年度草加市後期高齢者医療特別会計補正予算（第1号）」です。"
+    },
+    {
+      "id": "soka-2025-09-bill-74-normal",
+      "bill_id": "soka-2025-09-bill-74",
+      "difficulty_level": "normal",
+      "title": "市立病院の予算を組み替え",
+      "summary": "「市立病院の予算を組み替え」という内容の議案です。",
+      "content": "正式名称は「令和7年度草加市立病院事業会計補正予算（第1号）」です。"
+    },
+    {
+      "id": "soka-2025-09-bill-75-normal",
+      "bill_id": "soka-2025-09-bill-75",
+      "difficulty_level": "normal",
+      "title": "職員の育児休業などのルールを改正",
+      "summary": "「職員の育児休業などのルールを改正」という内容の議案です。",
+      "content": "正式名称は「職員の育児休業等に関する条例等の一部を改正する条例の制定について」です。"
+    },
+    {
+      "id": "soka-2025-09-bill-76-normal",
+      "bill_id": "soka-2025-09-bill-76",
+      "difficulty_level": "normal",
+      "title": "重度心身障害者医療費の支給ルールを改正",
+      "summary": "「重度心身障害者医療費の支給ルールを改正」という内容の議案です。",
+      "content": "正式名称は「草加市重度心身障害者医療費支給に関する条例の一部を改正する条例の制定について」です。"
+    },
+    {
+      "id": "soka-2025-09-bill-77-normal",
+      "bill_id": "soka-2025-09-bill-77",
+      "difficulty_level": "normal",
+      "title": "しんえい保育園の耐震補強工事の契約を締結",
+      "summary": "「しんえい保育園の耐震補強工事の契約を締結」という内容の議案です。",
+      "content": "正式名称は「しんえい保育園耐震補強等工事請負契約の締結について」です。"
+    },
+    {
+      "id": "soka-2025-09-bill-78-normal",
+      "bill_id": "soka-2025-09-bill-78",
+      "difficulty_level": "normal",
+      "title": "固定資産評価審査委員会委員の選任に同意",
+      "summary": "「固定資産評価審査委員会委員の選任に同意」という内容の議案です。",
+      "content": "正式名称は「固定資産評価審査委員会委員の選任につき同意を求めることについて」です。\n\n議決結果は「同意」です（Liteの表示上は「可決」となります）。"
+    },
+    {
+      "id": "soka-2025-09-bill-79-normal",
+      "bill_id": "soka-2025-09-bill-79",
+      "difficulty_level": "normal",
+      "title": "地域型保育事業などの基準条例を整備（追加提出）",
+      "summary": "「地域型保育事業などの基準条例を整備（追加提出）」という内容の議案です。",
+      "content": "正式名称は「草加市地域型保育事業の設備及び運営に関する基準を定める条例等の一部を改正する条例の制定について」です。\n\n会期中に市長が追加提出した議案（9月19日提出）。家庭的保育事業等の国の基準改正に伴い、関係条例の条文を整備するもので、委員会付託は省略され、最終日に当初議案とあわせて採決されました。"
+    },
+    {
+      "id": "soka-2025-02-bill-1-normal",
+      "bill_id": "soka-2025-02-bill-1",
+      "difficulty_level": "normal",
+      "title": "昨年度の予算を組み替え（一般会計補正・第10号）",
+      "summary": "「昨年度の予算を組み替え（一般会計補正・第10号）」という内容の議案です。",
+      "content": "正式名称は「令和6年度草加市一般会計補正予算（第10号）」です。"
+    },
+    {
+      "id": "soka-2025-02-bill-9-normal",
+      "bill_id": "soka-2025-02-bill-9",
+      "difficulty_level": "normal",
+      "title": "新年度の市の予算を決定（一般会計916.8億円）",
+      "summary": "「新年度の市の予算を決定（一般会計916.8億円）」という内容の議案です。",
+      "content": "正式名称は「令和7年度草加市一般会計予算」です。\n\n総額916億7,600万円（前年度比＋21億1,100万円、＋2.4％）。歳出では民生費468億1,967万円が最大で、総務費108億2,435万円、土木費95億772万円、教育費59億49万円と続きます（款別の年度比較は「予算の内訳」タブで見られます）。"
+    },
+    {
+      "id": "soka-2025-02-bill-38-normal",
+      "bill_id": "soka-2025-02-bill-38",
+      "difficulty_level": "normal",
+      "title": "給食費支援などの追加補正（令和7年度補正・第1号）",
+      "summary": "「給食費支援などの追加補正（令和7年度補正・第1号）」という内容の議案です。",
+      "content": "正式名称は「令和7年度草加市一般会計補正予算（第1号）」です。\n\n追加提出。学校給食管理運営事業に1億3,492万6,000円、特色ある学校経営推進事業に2,735万8,000円を増額しました。"
+    },
+    {
+      "id": "soka-2024-12-bill-88-normal",
+      "bill_id": "soka-2024-12-bill-88",
+      "difficulty_level": "normal",
+      "title": "一般会計の予算を組み替え（補正・第7号）",
+      "summary": "「一般会計の予算を組み替え（補正・第7号）」という内容の議案です。",
+      "content": "正式名称は「令和6年度草加市一般会計補正予算（第7号）」です。\n\n議会だよりNo.256には、この補正予算に関する附帯決議の記載があります。"
+    },
+    {
+      "id": "soka-2024-12-bill-89-normal",
+      "bill_id": "soka-2024-12-bill-89",
+      "difficulty_level": "normal",
+      "title": "一般会計の予算を組み替え（補正・第8号）",
+      "summary": "「一般会計の予算を組み替え（補正・第8号）」という内容の議案です。",
+      "content": "正式名称は「令和6年度草加市一般会計補正予算（第8号）」です。"
+    },
+    {
+      "id": "soka-2024-12-bill-94-normal",
+      "bill_id": "soka-2024-12-bill-94",
+      "difficulty_level": "normal",
+      "title": "こども基金の条例を新たに制定",
+      "summary": "「こども基金の条例を新たに制定」という内容の議案です。",
+      "content": "正式名称は「草加市こども基金条例の制定について」です。"
+    },
+    {
+      "id": "soka-2024-12-bill-96-normal",
+      "bill_id": "soka-2024-12-bill-96",
+      "difficulty_level": "normal",
+      "title": "子どもの権利条例の検討委員会を置く条例を制定",
+      "summary": "「子どもの権利条例の検討委員会を置く条例を制定」という内容の議案です。",
+      "content": "正式名称は「（仮称）草加市こどもの権利に関する条例検討委員会設置条例の制定について」です。"
+    },
+    {
+      "id": "soka-2024-12-bill-97-normal",
+      "bill_id": "soka-2024-12-bill-97",
+      "difficulty_level": "normal",
+      "title": "国民健康保険税のルールを改正",
+      "summary": "「国民健康保険税のルールを改正」という内容の議案です。",
+      "content": "正式名称は「草加市国民健康保険税条例の一部を改正する条例の制定について」です。"
+    },
+    {
+      "id": "soka-2024-12-bill-99-normal",
+      "bill_id": "soka-2024-12-bill-99",
+      "difficulty_level": "normal",
+      "title": "廃棄物・リサイクルのルールを改正",
+      "summary": "「廃棄物・リサイクルのルールを改正」という内容の議案です。",
+      "content": "正式名称は「草加市廃棄物の処理及び再利用に関する条例の一部を改正する条例の制定について」です。"
+    },
+    {
+      "id": "soka-2024-12-bill-101-normal",
+      "bill_id": "soka-2024-12-bill-101",
+      "difficulty_level": "normal",
+      "title": "下水道のルールを改正",
+      "summary": "「下水道のルールを改正」という内容の議案です。",
+      "content": "正式名称は「草加市下水道条例の一部を改正する条例の制定について」です。"
+    },
+    {
+      "id": "soka-2024-12-bill-103-normal",
+      "bill_id": "soka-2024-12-bill-103",
+      "difficulty_level": "normal",
+      "title": "新田駅東口地区の調整池工事の変更契約",
+      "summary": "「新田駅東口地区の調整池工事の変更契約」という内容の議案です。",
+      "content": "正式名称は「新田駅東口地区調整池築造工事請負契約の変更契約の締結について」です。"
+    },
+    {
+      "id": "soka-2024-06-bill-38-normal",
+      "bill_id": "soka-2024-06-bill-38",
+      "difficulty_level": "normal",
+      "title": "低所得者世帯への支援給付金などの補正（一般会計補正・第1号）",
+      "summary": "「低所得者世帯への支援給付金などの補正（一般会計補正・第1号）」という内容の議案です。",
+      "content": "正式名称は「令和6年度草加市一般会計補正予算（第1号）」です。\n\n給付金を早期に届けるため、開会日（6月6日）に先議して可決されました。"
+    },
+    {
+      "id": "soka-2023-02-bill-6-normal",
+      "bill_id": "soka-2023-02-bill-6",
+      "difficulty_level": "normal",
+      "title": "新年度の市の予算を決定（一般会計884.3億円）",
+      "summary": "「新年度の市の予算を決定（一般会計884.3億円）」という内容の議案です。",
+      "content": "正式名称は「令和5年度草加市一般会計予算」です。\n\n総額884億2,600万円（前年度比△1.1％）。全会計の総額は1,690億2,522万円でした。国保・市立病院の各予算とともに、賛否が分かれて原案可決されました。"
+    },
+    {
+      "id": "soka-2023-02-bill-22-normal",
+      "bill_id": "soka-2023-02-bill-22",
+      "difficulty_level": "normal",
+      "title": "児童発達支援センターのルールを改正（指定管理者制度の導入・定員増）",
+      "summary": "「児童発達支援センターのルールを改正（指定管理者制度の導入・定員増）」という内容の議案です。",
+      "content": "正式名称は「草加市児童発達支援センター設置及び管理条例の一部を改正する条例の制定について」です。"
+    }
+  ],
+  "general_questions": [],
+  "committee_meetings": [
+    {
+      "id": "soka-2026-12-fukushi-kodomo-2026-12-09",
+      "committee_slug": "fukushi-kodomo",
+      "committee_name": "福祉子ども委員会",
+      "meeting_date": "2026-12-09",
+      "title": "令和8年12月定例会 福祉子ども委員会（付託議案13件の審査）",
+      "summary": "付託議案13件（第67号・第70号・第71号・第72号・第74号・第81号・第82号・第92号・第93号・第94号・第95号・第96号・第97号）を審査しました。録画から起こし直した確定版の要旨は、既存の『みえるみらい＠草加市』速報ページに掲載しています。",
+      "source_url": "https://smart.discussvision.net/smart/tenant/soka/WebView/rd/speech.html?year=2026&council_id=102&schedule_id=4&playlist_id=1&speaker_id=0",
+      "publish_status": "published"
+    },
+    {
+      "id": "soka-2026-12-somu-bunkyo-2026-12-08",
+      "committee_slug": "somu-bunkyo",
+      "committee_name": "総務文教委員会",
+      "meeting_date": "2026-12-08",
+      "title": "令和8年12月定例会 総務文教委員会（付託議案12件の審査）",
+      "summary": "付託議案12件（第67号・第76号・第77号・第78号・第79号・第80号・第85号・第88号・第89号・第90号・第91号・第99号）を審査しました。録画から起こし直した確定版の要旨は、既存の『みえるみらい＠草加市』速報ページに掲載しています。",
+      "source_url": "https://smart.discussvision.net/smart/tenant/soka/WebView/rd/speech.html?year=2026&council_id=102&schedule_id=3&playlist_id=1&speaker_id=0",
+      "publish_status": "published"
+    }
+  ],
+  "committee_meeting_topics": [
+    {
+      "id": "soka-2026-12-fukushi-kodomo-2026-12-09-topic-67",
+      "meeting_id": "soka-2026-12-fukushi-kodomo-2026-12-09",
+      "title": "議案第67号 令和8年度一般会計補正予算（第4号）",
+      "topic_order": 1
+    },
+    {
+      "id": "soka-2026-12-fukushi-kodomo-2026-12-09-topic-70",
+      "meeting_id": "soka-2026-12-fukushi-kodomo-2026-12-09",
+      "title": "議案第70号 令和8年度草加市国民健康保険特別会計補正予算（第2号）",
+      "topic_order": 2
+    },
+    {
+      "id": "soka-2026-12-fukushi-kodomo-2026-12-09-topic-71",
+      "meeting_id": "soka-2026-12-fukushi-kodomo-2026-12-09",
+      "title": "議案第71号 令和8年度草加市介護保険特別会計補正予算（第2号）",
+      "topic_order": 3
+    },
+    {
+      "id": "soka-2026-12-fukushi-kodomo-2026-12-09-topic-72",
+      "meeting_id": "soka-2026-12-fukushi-kodomo-2026-12-09",
+      "title": "議案第72号 令和8年度草加市後期高齢者医療特別会計補正予算（第2号）",
+      "topic_order": 4
+    },
+    {
+      "id": "soka-2026-12-fukushi-kodomo-2026-12-09-topic-74",
+      "meeting_id": "soka-2026-12-fukushi-kodomo-2026-12-09",
+      "title": "議案第74号 令和8年度草加市立病院事業会計補正予算（第2号）",
+      "topic_order": 5
+    },
+    {
+      "id": "soka-2026-12-fukushi-kodomo-2026-12-09-topic-81",
+      "meeting_id": "soka-2026-12-fukushi-kodomo-2026-12-09",
+      "title": "議案第81号 草加市放課後児童健全育成事業の設備及び運営に関する基準を定める条例の一部を改正する条例の制定について",
+      "topic_order": 6
+    },
+    {
+      "id": "soka-2026-12-fukushi-kodomo-2026-12-09-topic-82",
+      "meeting_id": "soka-2026-12-fukushi-kodomo-2026-12-09",
+      "title": "議案第82号 草加市障害福祉サービス事業所設置及び管理条例の一部を改正する条例の制定について",
+      "topic_order": 7
+    },
+    {
+      "id": "soka-2026-12-fukushi-kodomo-2026-12-09-topic-92",
+      "meeting_id": "soka-2026-12-fukushi-kodomo-2026-12-09",
+      "title": "議案第92号 指定管理者の指定について",
+      "topic_order": 8
+    },
+    {
+      "id": "soka-2026-12-fukushi-kodomo-2026-12-09-topic-93",
+      "meeting_id": "soka-2026-12-fukushi-kodomo-2026-12-09",
+      "title": "議案第93号 指定管理者の指定について",
+      "topic_order": 9
+    },
+    {
+      "id": "soka-2026-12-fukushi-kodomo-2026-12-09-topic-94",
+      "meeting_id": "soka-2026-12-fukushi-kodomo-2026-12-09",
+      "title": "議案第94号 指定管理者の指定について",
+      "topic_order": 10
+    },
+    {
+      "id": "soka-2026-12-fukushi-kodomo-2026-12-09-topic-95",
+      "meeting_id": "soka-2026-12-fukushi-kodomo-2026-12-09",
+      "title": "議案第95号 指定管理者の指定について",
+      "topic_order": 11
+    },
+    {
+      "id": "soka-2026-12-fukushi-kodomo-2026-12-09-topic-96",
+      "meeting_id": "soka-2026-12-fukushi-kodomo-2026-12-09",
+      "title": "議案第96号 指定管理者の指定について",
+      "topic_order": 12
+    },
+    {
+      "id": "soka-2026-12-fukushi-kodomo-2026-12-09-topic-97",
+      "meeting_id": "soka-2026-12-fukushi-kodomo-2026-12-09",
+      "title": "議案第97号 指定管理者の指定について",
+      "topic_order": 13
+    },
+    {
+      "id": "soka-2026-12-somu-bunkyo-2026-12-08-topic-67",
+      "meeting_id": "soka-2026-12-somu-bunkyo-2026-12-08",
+      "title": "議案第67号 令和8年度一般会計補正予算（第4号）",
+      "topic_order": 1
+    },
+    {
+      "id": "soka-2026-12-somu-bunkyo-2026-12-08-topic-76",
+      "meeting_id": "soka-2026-12-somu-bunkyo-2026-12-08",
+      "title": "議案第76号 草加市監査委員に関する条例の一部を改正する条例の制定について",
+      "topic_order": 2
+    },
+    {
+      "id": "soka-2026-12-somu-bunkyo-2026-12-08-topic-77",
+      "meeting_id": "soka-2026-12-somu-bunkyo-2026-12-08",
+      "title": "議案第77号 草加市市長等の給与等に関する条例及び議会の議員の議員報酬及び費用弁償等に関する条例の一部を改正する条例の制定について",
+      "topic_order": 3
+    },
+    {
+      "id": "soka-2026-12-somu-bunkyo-2026-12-08-topic-78",
+      "meeting_id": "soka-2026-12-somu-bunkyo-2026-12-08",
+      "title": "議案第78号 草加市職員の給与に関する条例等の一部を改正する条例の制定について",
+      "topic_order": 4
+    },
+    {
+      "id": "soka-2026-12-somu-bunkyo-2026-12-08-topic-79",
+      "meeting_id": "soka-2026-12-somu-bunkyo-2026-12-08",
+      "title": "議案第79号 草加市会計年度任用職員の給与及び費用弁償に関する条例等の一部を改正する条例の制定について",
+      "topic_order": 5
+    },
+    {
+      "id": "soka-2026-12-somu-bunkyo-2026-12-08-topic-80",
+      "meeting_id": "soka-2026-12-somu-bunkyo-2026-12-08",
+      "title": "議案第80号 草加市体育施設設置及び管理条例の一部を改正する条例の制定について",
+      "topic_order": 6
+    },
+    {
+      "id": "soka-2026-12-somu-bunkyo-2026-12-08-topic-85",
+      "meeting_id": "soka-2026-12-somu-bunkyo-2026-12-08",
+      "title": "議案第85号 西町職員住宅解体工事請負契約の締結について",
+      "topic_order": 7
+    },
+    {
+      "id": "soka-2026-12-somu-bunkyo-2026-12-08-topic-88",
+      "meeting_id": "soka-2026-12-somu-bunkyo-2026-12-08",
+      "title": "議案第88号 指定管理者の指定について",
+      "topic_order": 8
+    },
+    {
+      "id": "soka-2026-12-somu-bunkyo-2026-12-08-topic-89",
+      "meeting_id": "soka-2026-12-somu-bunkyo-2026-12-08",
+      "title": "議案第89号 指定管理者の指定について",
+      "topic_order": 9
+    },
+    {
+      "id": "soka-2026-12-somu-bunkyo-2026-12-08-topic-90",
+      "meeting_id": "soka-2026-12-somu-bunkyo-2026-12-08",
+      "title": "議案第90号 指定管理者の指定について",
+      "topic_order": 10
+    },
+    {
+      "id": "soka-2026-12-somu-bunkyo-2026-12-08-topic-91",
+      "meeting_id": "soka-2026-12-somu-bunkyo-2026-12-08",
+      "title": "議案第91号 指定管理者の指定について",
+      "topic_order": 11
+    },
+    {
+      "id": "soka-2026-12-somu-bunkyo-2026-12-08-topic-99",
+      "meeting_id": "soka-2026-12-somu-bunkyo-2026-12-08",
+      "title": "議案第99号 埼玉県市町村総合事務組合を組織する地方公共団体の数の減少及び同組合の規約の変更について",
+      "topic_order": 12
+    }
+  ],
+  "factions": [
+    {
+      "id": "mirai-soka-shimin",
+      "display_name": "みらい草加市民の会"
+    },
+    {
+      "id": "jimin-mushozoku",
+      "display_name": "自民党・無所属の会"
+    },
+    {
+      "id": "komeito-soka",
+      "display_name": "公明党草加市議会議員団"
+    },
+    {
+      "id": "kokumin-minshu-club",
+      "display_name": "国民民主クラブ"
+    },
+    {
+      "id": "kyosanto-soka",
+      "display_name": "日本共産党草加市議会議員団"
+    }
+  ],
+  "council_members": [
+    {
+      "id": "member-a7e8c1eadf7f",
+      "name": "鈴木由和",
+      "is_active": true,
+      "faction_id": "mirai-soka-shimin"
+    },
+    {
+      "id": "member-eca592ffe447",
+      "name": "佐藤利器",
+      "is_active": true,
+      "faction_id": "mirai-soka-shimin"
+    },
+    {
+      "id": "member-79845cb1e117",
+      "name": "佐藤憲和",
+      "is_active": true,
+      "faction_id": "mirai-soka-shimin"
+    },
+    {
+      "id": "member-ff96f1767afa",
+      "name": "関一幸",
+      "is_active": true,
+      "faction_id": "mirai-soka-shimin"
+    },
+    {
+      "id": "member-dd73bd93bab7",
+      "name": "田川浩司",
+      "is_active": true,
+      "faction_id": "mirai-soka-shimin"
+    },
+    {
+      "id": "member-0dc62c3b549d",
+      "name": "並木正成",
+      "is_active": true,
+      "faction_id": "mirai-soka-shimin"
+    },
+    {
+      "id": "member-aa119b2b1a03",
+      "name": "平山杏香",
+      "is_active": true,
+      "faction_id": "mirai-soka-shimin"
+    },
+    {
+      "id": "member-13a7afaa650f",
+      "name": "松井優美子",
+      "is_active": true,
+      "faction_id": "mirai-soka-shimin"
+    },
+    {
+      "id": "member-ec184a81e0f0",
+      "name": "浅古経一",
+      "is_active": true,
+      "faction_id": "jimin-mushozoku"
+    },
+    {
+      "id": "member-4c91c41979f1",
+      "name": "木村忠義",
+      "is_active": true,
+      "faction_id": "jimin-mushozoku"
+    },
+    {
+      "id": "member-bf0c6c07404f",
+      "name": "芝野勝利",
+      "is_active": true,
+      "faction_id": "jimin-mushozoku"
+    },
+    {
+      "id": "member-f504bf66ce34",
+      "name": "白石孝雄",
+      "is_active": true,
+      "faction_id": "jimin-mushozoku"
+    },
+    {
+      "id": "member-2d6df4fcafdb",
+      "name": "田中宣光",
+      "is_active": true,
+      "faction_id": "jimin-mushozoku"
+    },
+    {
+      "id": "member-609b77e052df",
+      "name": "中村梨香",
+      "is_active": true,
+      "faction_id": "jimin-mushozoku"
+    },
+    {
+      "id": "member-dbaad2b7c84c",
+      "name": "矢部正平",
+      "is_active": true,
+      "faction_id": "jimin-mushozoku"
+    },
+    {
+      "id": "member-fc9fafdf25fb",
+      "name": "石川祐一",
+      "is_active": true,
+      "faction_id": "komeito-soka"
+    },
+    {
+      "id": "member-00387a0bf156",
+      "name": "大越宏子",
+      "is_active": true,
+      "faction_id": "komeito-soka"
+    },
+    {
+      "id": "member-e297b632a18a",
+      "name": "金井俊治",
+      "is_active": true,
+      "faction_id": "komeito-soka"
+    },
+    {
+      "id": "member-6afca6291f8d",
+      "name": "藤原みどり",
+      "is_active": true,
+      "faction_id": "komeito-soka"
+    },
+    {
+      "id": "member-0471b043d417",
+      "name": "森覚",
+      "is_active": true,
+      "faction_id": "komeito-soka"
+    },
+    {
+      "id": "member-d4f4f5697f8f",
+      "name": "菊地慶太",
+      "is_active": true,
+      "faction_id": "kokumin-minshu-club"
+    },
+    {
+      "id": "member-9d24bf7ffa60",
+      "name": "岸大輔",
+      "is_active": true,
+      "faction_id": "kokumin-minshu-club"
+    },
+    {
+      "id": "member-df6a059377c3",
+      "name": "豊田高史",
+      "is_active": true,
+      "faction_id": "kokumin-minshu-club"
+    },
+    {
+      "id": "member-a05de25b08f9",
+      "name": "佐藤敬治",
+      "is_active": true,
+      "faction_id": "kyosanto-soka"
+    },
+    {
+      "id": "member-dcff7d3c5778",
+      "name": "平野厚子",
+      "is_active": true,
+      "faction_id": "kyosanto-soka"
+    },
+    {
+      "id": "member-4c5b4720807b",
+      "name": "河口美穂",
+      "is_active": true
+    },
+    {
+      "id": "member-417b950197c5",
+      "name": "川﨑久範",
+      "is_active": true
+    },
+    {
+      "id": "member-df96165f11a3",
+      "name": "吉沢哲夫",
+      "is_active": true
+    }
+  ],
+  "faction_stances": [],
+  "bill_member_stances": []
 }
