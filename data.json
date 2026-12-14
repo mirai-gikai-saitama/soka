@@ -7,7 +7,7 @@
     "contactUrl": "https://github.com/mirai-gikai-saitama/soka/issues",
     "operator": "mirai-gikai-saitama",
     "updated": "2026-12-15",
-    "sourceCodeUrl": "https://github.com/mirai-gikai-lite/local-mirai-gikai/tree/07ed4acdb4cc28bcdc5aab1daa94e406763f52a5"
+    "sourceCodeUrl": "https://github.com/mirai-gikai-lite/local-mirai-gikai/tree/6ef1c04bc338867c56f3f21a8788df4fbfb5e804"
   },
   "council_sessions": [
     {
@@ -548,6 +548,105 @@
       "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg623_R0812_gian.pdf"
     },
     {
+      "id": "soka-2026-11-rinji2-bill-66",
+      "council_session_id": "soka-2026-11-rinji2",
+      "bill_number": "議案第66号",
+      "name": "監査委員の選任につき同意を求めることについて",
+      "status": "consented",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg608_R081102gian.pdf"
+    },
+    {
+      "id": "soka-2026-09-bill-43",
+      "council_session_id": "soka-2026-09",
+      "bill_number": "議案第43号",
+      "name": "令和7年度草加市一般会計歳入歳出決算の認定について",
+      "status": "certified",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg602_R0809_43-49.pdf"
+    },
+    {
+      "id": "soka-2026-09-bill-44",
+      "council_session_id": "soka-2026-09",
+      "bill_number": "議案第44号",
+      "name": "令和7年度草加都市計画新田西部土地区画整理事業特別会計歳入歳出決算の認定について",
+      "status": "certified",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg602_R0809_43-49.pdf"
+    },
+    {
+      "id": "soka-2026-09-bill-45",
+      "council_session_id": "soka-2026-09",
+      "bill_number": "議案第45号",
+      "name": "令和7年度草加市駐車場事業特別会計歳入歳出決算の認定について",
+      "status": "certified",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg602_R0809_43-49.pdf"
+    },
+    {
+      "id": "soka-2026-09-bill-46",
+      "council_session_id": "soka-2026-09",
+      "bill_number": "議案第46号",
+      "name": "令和7年度草加都市計画事業新田駅西口土地区画整理事業特別会計歳入歳出決算の認定について",
+      "status": "certified",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg602_R0809_43-49.pdf"
+    },
+    {
+      "id": "soka-2026-09-bill-47",
+      "council_session_id": "soka-2026-09",
+      "bill_number": "議案第47号",
+      "name": "令和7年度草加市国民健康保険特別会計歳入歳出決算の認定について",
+      "status": "certified",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg602_R0809_43-49.pdf"
+    },
+    {
+      "id": "soka-2026-09-bill-48",
+      "council_session_id": "soka-2026-09",
+      "bill_number": "議案第48号",
+      "name": "令和7年度草加市介護保険特別会計歳入歳出決算の認定について",
+      "status": "certified",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg602_R0809_43-49.pdf"
+    },
+    {
+      "id": "soka-2026-09-bill-49",
+      "council_session_id": "soka-2026-09",
+      "bill_number": "議案第49号",
+      "name": "令和7年度草加市後期高齢者医療特別会計歳入歳出決算の認定について",
+      "status": "certified",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg602_R0809_43-49.pdf"
+    },
+    {
+      "id": "soka-2026-09-bill-50",
+      "council_session_id": "soka-2026-09",
+      "bill_number": "議案第50号",
+      "name": "令和7年度草加市水道事業決算の認定について",
+      "status": "certified",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg584_R0809_50.pdf"
+    },
+    {
+      "id": "soka-2026-09-bill-51",
+      "council_session_id": "soka-2026-09",
+      "bill_number": "議案第51号",
+      "name": "令和7年度草加市立病院事業決算の認定について",
+      "status": "certified",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg585_R0809_51.pdf"
+    },
+    {
+      "id": "soka-2026-09-bill-52",
+      "council_session_id": "soka-2026-09",
+      "bill_number": "議案第52号",
+      "name": "令和7年度草加市公共下水道事業決算の認定について",
+      "status": "certified",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg586_R0809_52.pdf"
+    },
+    {
       "id": "soka-2026-09-bill-53",
       "council_session_id": "soka-2026-09",
       "bill_number": "議案第53号",
@@ -656,6 +755,15 @@
       "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg582_R0809_gian.pdf"
     },
     {
+      "id": "soka-2026-09-bill-65",
+      "council_session_id": "soka-2026-09",
+      "bill_number": "議案第65号",
+      "name": "公平委員会委員の選任につき同意を求めることについて",
+      "status": "consented",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg582_R0809_gian.pdf"
+    },
+    {
       "id": "soka-2026-09-gi-7",
       "council_session_id": "soka-2026-09",
       "bill_number": "議第7号",
@@ -755,6 +863,24 @@
       "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg598_R0809_26houkoku.pdf"
     },
     {
+      "id": "soka-2026-06-bill-28",
+      "council_session_id": "soka-2026-06",
+      "bill_number": "議案第28号",
+      "name": "専決処分の承認を求めることについて［草加市税条例の一部を改正する条例］",
+      "status": "ratified",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg578_R0806_gian.pdf"
+    },
+    {
+      "id": "soka-2026-06-bill-29",
+      "council_session_id": "soka-2026-06",
+      "bill_number": "議案第29号",
+      "name": "専決処分の承認を求めることについて［草加市国民健康保険税条例の一部を改正する条例］",
+      "status": "ratified",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg578_R0806_gian.pdf"
+    },
+    {
       "id": "soka-2026-06-bill-30",
       "council_session_id": "soka-2026-06",
       "bill_number": "議案第30号",
@@ -841,6 +967,33 @@
       "bill_number": "議案第39号",
       "name": "債権の放棄について",
       "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg578_R0806_gian.pdf"
+    },
+    {
+      "id": "soka-2026-06-bill-40",
+      "council_session_id": "soka-2026-06",
+      "bill_number": "議案第40号",
+      "name": "監査委員の選任につき同意を求めることについて",
+      "status": "consented",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg578_R0806_gian.pdf"
+    },
+    {
+      "id": "soka-2026-06-bill-41",
+      "council_session_id": "soka-2026-06",
+      "bill_number": "議案第41号",
+      "name": "人権擁護委員の推薦につき意見を求めることについて",
+      "status": "consented",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg578_R0806_gian.pdf"
+    },
+    {
+      "id": "soka-2026-06-bill-42",
+      "council_session_id": "soka-2026-06",
+      "bill_number": "議案第42号",
+      "name": "人権擁護委員の推薦につき意見を求めることについて",
+      "status": "consented",
       "publish_status": "published",
       "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg578_R0806_gian.pdf"
     },
@@ -1214,6 +1367,15 @@
       "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg550_gian.pdf"
     },
     {
+      "id": "soka-2026-02-bill-25",
+      "council_session_id": "soka-2026-02",
+      "bill_number": "議案第25号",
+      "name": "教育委員会委員の任命につき同意を求めることについて",
+      "status": "consented",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg550_gian.pdf"
+    },
+    {
       "id": "soka-2026-02-bill-26",
       "council_session_id": "soka-2026-02",
       "bill_number": "議案第26号",
@@ -1259,6 +1421,15 @@
       "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg570_giintei.pdf"
     },
     {
+      "id": "soka-2026-02-shimon-1",
+      "council_session_id": "soka-2026-02",
+      "bill_number": "諮問第1号",
+      "name": "手数料の徴収に関する処分についての審査請求に係る諮問について",
+      "status": "advisory_response",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg550_gian.pdf"
+    },
+    {
       "id": "soka-2026-02-hokoku-1",
       "council_session_id": "soka-2026-02",
       "bill_number": "第1号報告",
@@ -1284,6 +1455,15 @@
       "status": "reported",
       "publish_status": "published",
       "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg563_hokoku3.pdf"
+    },
+    {
+      "id": "soka-2026-02-rinji1-bill-1",
+      "council_session_id": "soka-2026-02-rinji1",
+      "bill_number": "議案第1号",
+      "name": "専決処分の承認を求めることについて［令和7年度草加市一般会計補正予算（第9号）］",
+      "status": "ratified",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg545_01gian.pdf"
     },
     {
       "id": "soka-2026-02-rinji1-bill-2",
@@ -1502,6 +1682,15 @@
       "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg523_R0712_gian.pdf"
     },
     {
+      "id": "soka-2025-12-bill-105",
+      "council_session_id": "soka-2025-12",
+      "bill_number": "議案第105号",
+      "name": "人権擁護委員の推薦につき意見を求めることについて",
+      "status": "consented",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg523_R0712_gian.pdf"
+    },
+    {
       "id": "soka-2025-12-bill-106",
       "council_session_id": "soka-2025-12",
       "bill_number": "議案第106号",
@@ -1554,6 +1743,105 @@
       "status": "approved",
       "publish_status": "published",
       "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg519_gian.pdf"
+    },
+    {
+      "id": "soka-2025-10-rinji2-bill-81",
+      "council_session_id": "soka-2025-10-rinji2",
+      "bill_number": "議案第81号",
+      "name": "監査委員の選任につき同意を求めることについて",
+      "status": "consented",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg520_kannsa.pdf"
+    },
+    {
+      "id": "soka-2025-09-bill-58",
+      "council_session_id": "soka-2025-09",
+      "bill_number": "議案第58号",
+      "name": "令和6年度草加市一般会計歳入歳出決算の認定について",
+      "status": "certified",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg495_kessan.pdf"
+    },
+    {
+      "id": "soka-2025-09-bill-59",
+      "council_session_id": "soka-2025-09",
+      "bill_number": "議案第59号",
+      "name": "令和6年度草加都市計画新田西部土地区画整理事業特別会計歳入歳出決算の認定について",
+      "status": "certified",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg495_kessan.pdf"
+    },
+    {
+      "id": "soka-2025-09-bill-60",
+      "council_session_id": "soka-2025-09",
+      "bill_number": "議案第60号",
+      "name": "令和6年度草加市駐車場事業特別会計歳入歳出決算の認定について",
+      "status": "certified",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg495_kessan.pdf"
+    },
+    {
+      "id": "soka-2025-09-bill-61",
+      "council_session_id": "soka-2025-09",
+      "bill_number": "議案第61号",
+      "name": "令和6年度草加都市計画事業新田駅西口土地区画整理事業特別会計歳入歳出決算の認定について",
+      "status": "certified",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg495_kessan.pdf"
+    },
+    {
+      "id": "soka-2025-09-bill-62",
+      "council_session_id": "soka-2025-09",
+      "bill_number": "議案第62号",
+      "name": "令和6年度草加市国民健康保険特別会計歳入歳出決算の認定について",
+      "status": "certified",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg495_kessan.pdf"
+    },
+    {
+      "id": "soka-2025-09-bill-63",
+      "council_session_id": "soka-2025-09",
+      "bill_number": "議案第63号",
+      "name": "令和6年度草加市介護保険特別会計歳入歳出決算の認定について",
+      "status": "certified",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg495_kessan.pdf"
+    },
+    {
+      "id": "soka-2025-09-bill-64",
+      "council_session_id": "soka-2025-09",
+      "bill_number": "議案第64号",
+      "name": "令和6年度草加市後期高齢者医療特別会計歳入歳出決算の認定について",
+      "status": "certified",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg495_kessan.pdf"
+    },
+    {
+      "id": "soka-2025-09-bill-65",
+      "council_session_id": "soka-2025-09",
+      "bill_number": "議案第65号",
+      "name": "令和6年度草加市水道事業決算の認定について",
+      "status": "certified",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg496_65gian.pdf"
+    },
+    {
+      "id": "soka-2025-09-bill-66",
+      "council_session_id": "soka-2025-09",
+      "bill_number": "議案第66号",
+      "name": "令和6年度草加市立病院事業決算の認定について",
+      "status": "certified",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg497_66giann.pdf"
+    },
+    {
+      "id": "soka-2025-09-bill-67",
+      "council_session_id": "soka-2025-09",
+      "bill_number": "議案第67号",
+      "name": "令和6年度草加市公共下水道事業決算の認定について",
+      "status": "certified",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg498_67gian.pdf"
     },
     {
       "id": "soka-2025-09-bill-68",
@@ -1644,6 +1932,15 @@
       "status": "approved",
       "publish_status": "published",
       "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg506_77gian.pdf"
+    },
+    {
+      "id": "soka-2025-09-bill-78",
+      "council_session_id": "soka-2025-09",
+      "bill_number": "議案第78号",
+      "name": "固定資産評価審査委員会委員の選任につき同意を求めることについて",
+      "status": "consented",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg494_gianhokoku.pdf"
     },
     {
       "id": "soka-2025-09-bill-79",
@@ -1813,6 +2110,33 @@
       "bill_number": "議案第51号",
       "name": "損害賠償の額を定めることについて",
       "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg485_gian.pdf"
+    },
+    {
+      "id": "soka-2025-06-bill-52",
+      "council_session_id": "soka-2025-06",
+      "bill_number": "議案第52号",
+      "name": "不当要求行為等・公益通報委員会委員の委嘱につき同意を求めることについて",
+      "status": "consented",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg485_gian.pdf"
+    },
+    {
+      "id": "soka-2025-06-bill-53",
+      "council_session_id": "soka-2025-06",
+      "bill_number": "議案第53号",
+      "name": "不当要求行為等・公益通報委員会委員の委嘱につき同意を求めることについて",
+      "status": "consented",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg485_gian.pdf"
+    },
+    {
+      "id": "soka-2025-06-bill-54",
+      "council_session_id": "soka-2025-06",
+      "bill_number": "議案第54号",
+      "name": "不当要求行為等・公益通報委員会委員の委嘱につき同意を求めることについて",
+      "status": "consented",
       "publish_status": "published",
       "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg485_gian.pdf"
     },
@@ -2015,6 +2339,24 @@
       "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg484_18houkoku.pdf"
     },
     {
+      "id": "soka-2025-04-rinji1-bill-40",
+      "council_session_id": "soka-2025-04-rinji1",
+      "bill_number": "議案第40号",
+      "name": "専決処分の承認を求めることについて［草加市税条例の一部を改正する条例］",
+      "status": "ratified",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg477_gian.pdf"
+    },
+    {
+      "id": "soka-2025-04-rinji1-bill-41",
+      "council_session_id": "soka-2025-04-rinji1",
+      "bill_number": "議案第41号",
+      "name": "専決処分の承認を求めることについて［草加市国民健康保険税条例の一部を改正する条例］",
+      "status": "ratified",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg477_gian.pdf"
+    },
+    {
       "id": "soka-2025-04-rinji1-bill-42",
       "council_session_id": "soka-2025-04-rinji1",
       "bill_number": "議案第42号",
@@ -2022,6 +2364,15 @@
       "status": "approved",
       "publish_status": "published",
       "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg478_42_2gou.pdf"
+    },
+    {
+      "id": "soka-2025-04-rinji1-bill-43",
+      "council_session_id": "soka-2025-04-rinji1",
+      "bill_number": "議案第43号",
+      "name": "固定資産評価員の選任につき同意を求めることについて",
+      "status": "consented",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg477_gian.pdf"
     },
     {
       "id": "soka-2025-02-bill-1",
@@ -2330,6 +2681,24 @@
       "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg450_gian.pdf"
     },
     {
+      "id": "soka-2025-02-bill-36",
+      "council_session_id": "soka-2025-02",
+      "bill_number": "議案第36号",
+      "name": "公平委員会委員の選任につき同意を求めることについて",
+      "status": "consented",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg450_gian.pdf"
+    },
+    {
+      "id": "soka-2025-02-bill-37",
+      "council_session_id": "soka-2025-02",
+      "bill_number": "議案第37号",
+      "name": "固定資産評価審査委員会委員の選任につき同意を求めることについて",
+      "status": "consented",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg450_gian.pdf"
+    },
+    {
       "id": "soka-2025-02-bill-38",
       "council_session_id": "soka-2025-02",
       "bill_number": "議案第38号",
@@ -2337,6 +2706,15 @@
       "status": "approved",
       "publish_status": "published",
       "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg473_dai38.pdf"
+    },
+    {
+      "id": "soka-2025-02-bill-39",
+      "council_session_id": "soka-2025-02",
+      "bill_number": "議案第39号",
+      "name": "副市長の選任につき同意を求めることについて",
+      "status": "consented",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg472_tuikagian.pdf"
     },
     {
       "id": "soka-2025-02-gi-1",
@@ -2565,6 +2943,15 @@
       "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg440_Kg428_R612sityoteisyutugiann.pdf"
     },
     {
+      "id": "soka-2024-12-bill-108",
+      "council_session_id": "soka-2024-12",
+      "bill_number": "議案第108号",
+      "name": "人権擁護委員の推薦につき意見を求めることについて",
+      "status": "consented",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg440_Kg428_R612sityoteisyutugiann.pdf"
+    },
+    {
       "id": "soka-2024-12-bill-109",
       "council_session_id": "soka-2024-12",
       "bill_number": "議案第109号",
@@ -2628,6 +3015,15 @@
       "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg440_Kg428_R612sityoteisyutugiann.pdf"
     },
     {
+      "id": "soka-2024-11-rinji1-bill-85",
+      "council_session_id": "soka-2024-11-rinji1",
+      "bill_number": "議案第85号",
+      "name": "専決処分の承認を求めることについて［令和6年度草加市一般会計補正予算（第5号）］",
+      "status": "ratified",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg422_kg85.pdf"
+    },
+    {
       "id": "soka-2024-11-rinji1-bill-86",
       "council_session_id": "soka-2024-11-rinji1",
       "bill_number": "議案第86号",
@@ -2637,6 +3033,15 @@
       "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg423_kg86.pdf"
     },
     {
+      "id": "soka-2024-11-rinji1-bill-87",
+      "council_session_id": "soka-2024-11-rinji1",
+      "bill_number": "議案第87号",
+      "name": "監査委員の選任につき同意を求めることについて",
+      "status": "consented",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg427_kg424_kg87.pdf"
+    },
+    {
       "id": "soka-2024-11-rinji1-iinkai-5",
       "council_session_id": "soka-2024-11-rinji1",
       "bill_number": "委第5号議案",
@@ -2644,6 +3049,96 @@
       "status": "approved",
       "publish_status": "published",
       "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg426_Kg426_iinkai5.pdf"
+    },
+    {
+      "id": "soka-2024-09-bill-61",
+      "council_session_id": "soka-2024-09",
+      "bill_number": "議案第61号",
+      "name": "令和5年度草加市一般会計歳入歳出決算の認定について",
+      "status": "certified",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg412_61.67.pdf"
+    },
+    {
+      "id": "soka-2024-09-bill-62",
+      "council_session_id": "soka-2024-09",
+      "bill_number": "議案第62号",
+      "name": "令和5年度草加都市計画新田西部土地区画整理事業特別会計歳入歳出決算の認定について",
+      "status": "certified",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg412_61.67.pdf"
+    },
+    {
+      "id": "soka-2024-09-bill-63",
+      "council_session_id": "soka-2024-09",
+      "bill_number": "議案第63号",
+      "name": "令和5年度草加市駐車場事業特別会計歳入歳出決算の認定について",
+      "status": "certified",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg412_61.67.pdf"
+    },
+    {
+      "id": "soka-2024-09-bill-64",
+      "council_session_id": "soka-2024-09",
+      "bill_number": "議案第64号",
+      "name": "令和5年度草加都市計画事業新田駅西口土地区画整理事業特別会計歳入歳出決算の認定について",
+      "status": "certified",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg412_61.67.pdf"
+    },
+    {
+      "id": "soka-2024-09-bill-65",
+      "council_session_id": "soka-2024-09",
+      "bill_number": "議案第65号",
+      "name": "令和5年度草加市国民健康保険特別会計歳入歳出決算の認定について",
+      "status": "certified",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg412_61.67.pdf"
+    },
+    {
+      "id": "soka-2024-09-bill-66",
+      "council_session_id": "soka-2024-09",
+      "bill_number": "議案第66号",
+      "name": "令和5年度草加市介護保険特別会計歳入歳出決算の認定について",
+      "status": "certified",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg412_61.67.pdf"
+    },
+    {
+      "id": "soka-2024-09-bill-67",
+      "council_session_id": "soka-2024-09",
+      "bill_number": "議案第67号",
+      "name": "令和5年度草加市後期高齢者医療特別会計歳入歳出決算の認定について",
+      "status": "certified",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg412_61.67.pdf"
+    },
+    {
+      "id": "soka-2024-09-bill-68",
+      "council_session_id": "soka-2024-09",
+      "bill_number": "議案第68号",
+      "name": "令和5年度草加市水道事業決算の認定について",
+      "status": "certified",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg413_68.pdf"
+    },
+    {
+      "id": "soka-2024-09-bill-69",
+      "council_session_id": "soka-2024-09",
+      "bill_number": "議案第69号",
+      "name": "令和5年度草加市立病院事業決算の認定について",
+      "status": "certified",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg414_69.pdf"
+    },
+    {
+      "id": "soka-2024-09-bill-70",
+      "council_session_id": "soka-2024-09",
+      "bill_number": "議案第70号",
+      "name": "令和5年度草加市公共下水道事業決算の認定について",
+      "status": "certified",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg415_70.pdf"
     },
     {
       "id": "soka-2024-09-bill-71",
@@ -2734,6 +3229,42 @@
       "status": "approved",
       "publish_status": "published",
       "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg401_gian.pdf"
+    },
+    {
+      "id": "soka-2024-09-bill-81",
+      "council_session_id": "soka-2024-09",
+      "bill_number": "議案第81号",
+      "name": "固定資産評価審査委員会委員の選任につき同意を求めることについて",
+      "status": "consented",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg401_gian.pdf"
+    },
+    {
+      "id": "soka-2024-09-bill-82",
+      "council_session_id": "soka-2024-09",
+      "bill_number": "議案第82号",
+      "name": "人権擁護委員の推薦につき意見を求めることについて",
+      "status": "consented",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg401_gian.pdf"
+    },
+    {
+      "id": "soka-2024-09-bill-83",
+      "council_session_id": "soka-2024-09",
+      "bill_number": "議案第83号",
+      "name": "教育委員会委員の任命につき同意を求めることについて",
+      "status": "consented",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg417_kg409_tuika1.pdf"
+    },
+    {
+      "id": "soka-2024-09-bill-84",
+      "council_session_id": "soka-2024-09",
+      "bill_number": "議案第84号",
+      "name": "教育委員会委員の任命につき同意を求めることについて",
+      "status": "consented",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg417_kg409_tuika1.pdf"
     },
     {
       "id": "soka-2024-09-iinkai-4",
@@ -2835,6 +3366,24 @@
       "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg401_gian.pdf"
     },
     {
+      "id": "soka-2024-06-bill-36",
+      "council_session_id": "soka-2024-06",
+      "bill_number": "議案第36号",
+      "name": "専決処分の承認を求めることについて［草加市税条例の一部を改正する条例］",
+      "status": "ratified",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg392_giann%20%20houkoku.pdf"
+    },
+    {
+      "id": "soka-2024-06-bill-37",
+      "council_session_id": "soka-2024-06",
+      "bill_number": "議案第37号",
+      "name": "専決処分の承認を求めることについて［草加市国民健康保険税条例の一部を改正する条例］",
+      "status": "ratified",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg392_giann%20%20houkoku.pdf"
+    },
+    {
       "id": "soka-2024-06-bill-38",
       "council_session_id": "soka-2024-06",
       "bill_number": "議案第38号",
@@ -2894,6 +3443,150 @@
       "bill_number": "議案第44号",
       "name": "草加市国民健康保険条例の一部を改正する条例の制定について",
       "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg392_giann%20%20houkoku.pdf"
+    },
+    {
+      "id": "soka-2024-06-bill-45",
+      "council_session_id": "soka-2024-06",
+      "bill_number": "議案第45号",
+      "name": "農業委員会委員の任命につき同意を求めることについて",
+      "status": "consented",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg392_giann%20%20houkoku.pdf"
+    },
+    {
+      "id": "soka-2024-06-bill-46",
+      "council_session_id": "soka-2024-06",
+      "bill_number": "議案第46号",
+      "name": "農業委員会委員の任命につき同意を求めることについて",
+      "status": "consented",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg392_giann%20%20houkoku.pdf"
+    },
+    {
+      "id": "soka-2024-06-bill-47",
+      "council_session_id": "soka-2024-06",
+      "bill_number": "議案第47号",
+      "name": "農業委員会委員の任命につき同意を求めることについて",
+      "status": "consented",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg392_giann%20%20houkoku.pdf"
+    },
+    {
+      "id": "soka-2024-06-bill-48",
+      "council_session_id": "soka-2024-06",
+      "bill_number": "議案第48号",
+      "name": "農業委員会委員の任命につき同意を求めることについて",
+      "status": "consented",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg392_giann%20%20houkoku.pdf"
+    },
+    {
+      "id": "soka-2024-06-bill-49",
+      "council_session_id": "soka-2024-06",
+      "bill_number": "議案第49号",
+      "name": "農業委員会委員の任命につき同意を求めることについて",
+      "status": "consented",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg392_giann%20%20houkoku.pdf"
+    },
+    {
+      "id": "soka-2024-06-bill-50",
+      "council_session_id": "soka-2024-06",
+      "bill_number": "議案第50号",
+      "name": "農業委員会委員の任命につき同意を求めることについて",
+      "status": "consented",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg392_giann%20%20houkoku.pdf"
+    },
+    {
+      "id": "soka-2024-06-bill-51",
+      "council_session_id": "soka-2024-06",
+      "bill_number": "議案第51号",
+      "name": "農業委員会委員の任命につき同意を求めることについて",
+      "status": "consented",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg392_giann%20%20houkoku.pdf"
+    },
+    {
+      "id": "soka-2024-06-bill-52",
+      "council_session_id": "soka-2024-06",
+      "bill_number": "議案第52号",
+      "name": "農業委員会委員の任命につき同意を求めることについて",
+      "status": "consented",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg392_giann%20%20houkoku.pdf"
+    },
+    {
+      "id": "soka-2024-06-bill-53",
+      "council_session_id": "soka-2024-06",
+      "bill_number": "議案第53号",
+      "name": "農業委員会委員の任命につき同意を求めることについて",
+      "status": "consented",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg392_giann%20%20houkoku.pdf"
+    },
+    {
+      "id": "soka-2024-06-bill-54",
+      "council_session_id": "soka-2024-06",
+      "bill_number": "議案第54号",
+      "name": "農業委員会委員の任命につき同意を求めることについて",
+      "status": "consented",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg392_giann%20%20houkoku.pdf"
+    },
+    {
+      "id": "soka-2024-06-bill-55",
+      "council_session_id": "soka-2024-06",
+      "bill_number": "議案第55号",
+      "name": "農業委員会委員の任命につき同意を求めることについて",
+      "status": "consented",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg392_giann%20%20houkoku.pdf"
+    },
+    {
+      "id": "soka-2024-06-bill-56",
+      "council_session_id": "soka-2024-06",
+      "bill_number": "議案第56号",
+      "name": "農業委員会委員の任命につき同意を求めることについて",
+      "status": "consented",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg392_giann%20%20houkoku.pdf"
+    },
+    {
+      "id": "soka-2024-06-bill-57",
+      "council_session_id": "soka-2024-06",
+      "bill_number": "議案第57号",
+      "name": "農業委員会委員の任命につき同意を求めることについて",
+      "status": "consented",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg392_giann%20%20houkoku.pdf"
+    },
+    {
+      "id": "soka-2024-06-bill-58",
+      "council_session_id": "soka-2024-06",
+      "bill_number": "議案第58号",
+      "name": "農業委員会委員の任命につき同意を求めることについて",
+      "status": "consented",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg392_giann%20%20houkoku.pdf"
+    },
+    {
+      "id": "soka-2024-06-bill-59",
+      "council_session_id": "soka-2024-06",
+      "bill_number": "議案第59号",
+      "name": "人権擁護委員の推薦につき意見を求めることについて",
+      "status": "consented",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg392_giann%20%20houkoku.pdf"
+    },
+    {
+      "id": "soka-2024-06-bill-60",
+      "council_session_id": "soka-2024-06",
+      "bill_number": "議案第60号",
+      "name": "人権擁護委員の推薦につき意見を求めることについて",
+      "status": "consented",
       "publish_status": "published",
       "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg392_giann%20%20houkoku.pdf"
     },
@@ -3357,6 +4050,15 @@
       "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg365_00giannsyo.pdf"
     },
     {
+      "id": "soka-2024-02-bill-32",
+      "council_session_id": "soka-2024-02",
+      "bill_number": "第32号議案",
+      "name": "教育委員会教育長の任命につき同意を求めることについて",
+      "status": "consented",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg365_00giannsyo.pdf"
+    },
+    {
       "id": "soka-2024-02-bill-33",
       "council_session_id": "soka-2024-02",
       "bill_number": "第33号議案",
@@ -3699,6 +4401,33 @@
       "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg360_gaiyou.pdf"
     },
     {
+      "id": "soka-2023-12-bill-102",
+      "council_session_id": "soka-2023-12",
+      "bill_number": "議案第102号",
+      "name": "教育委員会委員の任命につき同意を求めることについて",
+      "status": "consented",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg360_gaiyou.pdf"
+    },
+    {
+      "id": "soka-2023-12-bill-103",
+      "council_session_id": "soka-2023-12",
+      "bill_number": "議案第103号",
+      "name": "公平委員会委員の選任につき同意を求めることについて",
+      "status": "consented",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg360_gaiyou.pdf"
+    },
+    {
+      "id": "soka-2023-12-bill-104",
+      "council_session_id": "soka-2023-12",
+      "bill_number": "議案第104号",
+      "name": "人権擁護委員の推薦につき意見を求めることについて",
+      "status": "consented",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg360_gaiyou.pdf"
+    },
+    {
       "id": "soka-2023-12-bill-105",
       "council_session_id": "soka-2023-12",
       "bill_number": "議案第105号",
@@ -3791,6 +4520,106 @@
       "status": "reported",
       "publish_status": "published",
       "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg360_gaiyou.pdf"
+    },
+    {
+      "id": "soka-2023-11-rinji3-bill-79",
+      "council_session_id": "soka-2023-11-rinji3",
+      "bill_number": "議案第79号",
+      "name": "監査委員の選任につき同意を求めることについて",
+      "status": "consented",
+      "publish_status": "published",
+      "discussion_summary": "質疑・討論の発言通告はなく、委員会付託を省略して直ちに採決されました。",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg359_singi1101.pdf"
+    },
+    {
+      "id": "soka-2023-09-bill-51",
+      "council_session_id": "soka-2023-09",
+      "bill_number": "議案第51号",
+      "name": "令和４年度草加市一般会計歳入歳出決算の認定について",
+      "status": "certified",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg355_gian.pdf"
+    },
+    {
+      "id": "soka-2023-09-bill-52",
+      "council_session_id": "soka-2023-09",
+      "bill_number": "議案第52号",
+      "name": "令和４年度草加都市計画新田西部土地区画整理事業特別会計歳入歳出決算の認定について",
+      "status": "certified",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg355_gian.pdf"
+    },
+    {
+      "id": "soka-2023-09-bill-53",
+      "council_session_id": "soka-2023-09",
+      "bill_number": "議案第53号",
+      "name": "令和４年度草加市駐車場事業特別会計歳入歳出決算の認定について",
+      "status": "certified",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg355_gian.pdf"
+    },
+    {
+      "id": "soka-2023-09-bill-54",
+      "council_session_id": "soka-2023-09",
+      "bill_number": "議案第54号",
+      "name": "令和４年度草加都市計画事業新田駅西口土地区画整理事業特別会計歳入歳出決算の認定について",
+      "status": "certified",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg355_gian.pdf"
+    },
+    {
+      "id": "soka-2023-09-bill-55",
+      "council_session_id": "soka-2023-09",
+      "bill_number": "議案第55号",
+      "name": "令和４年度草加市国民健康保険特別会計歳入歳出決算の認定について",
+      "status": "certified",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg355_gian.pdf"
+    },
+    {
+      "id": "soka-2023-09-bill-56",
+      "council_session_id": "soka-2023-09",
+      "bill_number": "議案第56号",
+      "name": "令和４年度草加市介護保険特別会計歳入歳出決算の認定について",
+      "status": "certified",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg355_gian.pdf"
+    },
+    {
+      "id": "soka-2023-09-bill-57",
+      "council_session_id": "soka-2023-09",
+      "bill_number": "議案第57号",
+      "name": "令和４年度草加市後期高齢者医療特別会計歳入歳出決算の認定について",
+      "status": "certified",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg355_gian.pdf"
+    },
+    {
+      "id": "soka-2023-09-bill-58",
+      "council_session_id": "soka-2023-09",
+      "bill_number": "議案第58号",
+      "name": "令和４年度草加市水道事業決算の認定について",
+      "status": "certified",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg355_gian.pdf"
+    },
+    {
+      "id": "soka-2023-09-bill-59",
+      "council_session_id": "soka-2023-09",
+      "bill_number": "議案第59号",
+      "name": "令和４年度草加市立病院事業決算の認定について",
+      "status": "certified",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg355_gian.pdf"
+    },
+    {
+      "id": "soka-2023-09-bill-60",
+      "council_session_id": "soka-2023-09",
+      "bill_number": "議案第60号",
+      "name": "令和４年度草加市公共下水道事業決算の認定について",
+      "status": "certified",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg355_gian.pdf"
     },
     {
       "id": "soka-2023-09-bill-62",
@@ -4162,6 +4991,51 @@
       "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg351_gian.pdf"
     },
     {
+      "id": "soka-2023-06-bill-43",
+      "council_session_id": "soka-2023-06",
+      "bill_number": "議案第43号",
+      "name": "不当要求行為等・公益通報委員会委員の委嘱につき同意を求めることについて",
+      "status": "consented",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg351_gian.pdf"
+    },
+    {
+      "id": "soka-2023-06-bill-44",
+      "council_session_id": "soka-2023-06",
+      "bill_number": "議案第44号",
+      "name": "不当要求行為等・公益通報委員会委員の委嘱につき同意を求めることについて",
+      "status": "consented",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg351_gian.pdf"
+    },
+    {
+      "id": "soka-2023-06-bill-45",
+      "council_session_id": "soka-2023-06",
+      "bill_number": "議案第45号",
+      "name": "不当要求行為等・公益通報委員会委員の委嘱につき同意を求めることについて",
+      "status": "consented",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg351_gian.pdf"
+    },
+    {
+      "id": "soka-2023-06-bill-46",
+      "council_session_id": "soka-2023-06",
+      "bill_number": "議案第46号",
+      "name": "人権擁護委員の推薦につき意見を求めることについて",
+      "status": "consented",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg351_gian.pdf"
+    },
+    {
+      "id": "soka-2023-06-bill-47",
+      "council_session_id": "soka-2023-06",
+      "bill_number": "議案第47号",
+      "name": "人権擁護委員の推薦につき意見を求めることについて",
+      "status": "consented",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg351_gian.pdf"
+    },
+    {
       "id": "soka-2023-06-bill-48",
       "council_session_id": "soka-2023-06",
       "bill_number": "議案第48号",
@@ -4363,6 +5237,24 @@
       "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg351_gian.pdf"
     },
     {
+      "id": "soka-2023-04-rinji2-bill-31",
+      "council_session_id": "soka-2023-04-rinji2",
+      "bill_number": "議案第31号",
+      "name": "専決処分の承認を求めることについて[草加市税条例の一部を改正する条例]",
+      "status": "ratified",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg349_R0504_gian.pdf"
+    },
+    {
+      "id": "soka-2023-04-rinji2-bill-32",
+      "council_session_id": "soka-2023-04-rinji2",
+      "bill_number": "議案第32号",
+      "name": "専決処分の承認を求めることについて[草加市国民健康保険税条例の一部を改正する条例]",
+      "status": "ratified",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg349_R0504_gian.pdf"
+    },
+    {
       "id": "soka-2023-04-rinji2-bill-33",
       "council_session_id": "soka-2023-04-rinji2",
       "bill_number": "議案第33号",
@@ -4377,6 +5269,15 @@
       "bill_number": "議案第34号",
       "name": "草加市西棟改修工事（電気設備工事）請負契約の締結について",
       "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg349_R0504_gian.pdf"
+    },
+    {
+      "id": "soka-2023-04-rinji2-bill-35",
+      "council_session_id": "soka-2023-04-rinji2",
+      "bill_number": "議案第35号",
+      "name": "固定資産評価員の選任につき同意を求めることについて",
+      "status": "consented",
       "publish_status": "published",
       "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg349_R0504_gian.pdf"
     },
@@ -4629,6 +5530,15 @@
       "bill_number": "議案第29号",
       "name": "草加市新庁舎建設工事（建築工事）請負契約の変更契約の締結について",
       "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg347_tuika0323.pdf"
+    },
+    {
+      "id": "soka-2023-02-bill-30",
+      "council_session_id": "soka-2023-02",
+      "bill_number": "議案第30号",
+      "name": "副市長の選任につき同意を求めることについて",
+      "status": "consented",
       "publish_status": "published",
       "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg347_tuika0323.pdf"
     },
@@ -5064,6 +5974,94 @@
       "content": "令和8年9月18日、栄小学校の校庭から出たボールが自動車に当たり、車体が損傷しました。市の管理瑕疵による事故として、損害賠償額153,494円を令和8年11月13日に専決処分し、保険で全額が補填されます。"
     },
     {
+      "id": "soka-2026-11-rinji2-bill-66-normal",
+      "bill_id": "soka-2026-11-rinji2-bill-66",
+      "difficulty_level": "normal",
+      "title": "欠員の監査委員に並木正成議員を選任、同意",
+      "summary": "現在欠員となっている監査委員について、議員のうちから並木正成氏を選任することに同意を求めるものです。地方自治法第196条第1項に基づき、令和8年11月2日の第2回臨時会で同意されました。",
+      "content": "現在欠員となっている監査委員について、議員のうちから並木正成氏を選任したく、地方自治法第196条第1項の規定により議会の同意を求めるものです。令和8年11月2日提出、同日の第2回臨時会で同意されました。\n\n監査委員の選任に関する議案のため、当事者である並木議員は表決に加わっていません（除斥）。"
+    },
+    {
+      "id": "soka-2026-09-bill-43-normal",
+      "bill_id": "soka-2026-09-bill-43",
+      "difficulty_level": "normal",
+      "title": "一般会計決算、歳入945億円・歳出896億円で差引49億円",
+      "summary": "令和7年度の一般会計は歳入94,518,756,436円、歳出89,598,898,965円で、歳入歳出差引残額は4,919,857,471円でした。",
+      "content": "決算総括表によると、予算現額97,758,167,801円に対し収入済額は94,518,756,436円（96.7％）、支出済額は89,598,898,965円（91.7％）で、差引残額は4,919,857,471円です。翌年度繰越額は3,573,118,220円ありました。\n\n歳出の主なものは民生費47,416,136千円（構成比52.9％）、総務費10,261,207千円、土木費7,228,973千円、公債費6,710,048千円、教育費5,988,762千円です。歳入では市税41,995,664千円（44.4％）が最大で、国庫支出金19,753,464千円が続きます。\n\n議会は監査委員の意見を付けて提出されたこの決算を認定しました。"
+    },
+    {
+      "id": "soka-2026-09-bill-44-normal",
+      "bill_id": "soka-2026-09-bill-44",
+      "difficulty_level": "normal",
+      "title": "新田西部区画整理の決算、差引残額1,336万円",
+      "summary": "歳入33,189,047円、歳出19,828,326円で、差引残額13,360,721円の決算です。",
+      "content": "予算現額32,489,000円に対し収入済額33,189,047円、支出済額19,828,326円で、歳入歳出差引残額は13,360,721円でした。歳入の中心は繰越金15,819,961円です。\n\nこの残額は、令和8年度補正予算（第54号議案）で繰越金13,360千円として計上され、一般会計へ繰り出されることになりました。議会は決算を認定しました。"
+    },
+    {
+      "id": "soka-2026-09-bill-45-normal",
+      "bill_id": "soka-2026-09-bill-45",
+      "difficulty_level": "normal",
+      "title": "駐車場事業決算、歳入2億6,166万円・差引3,663万円",
+      "summary": "歳入261,660,565円、歳出225,031,829円で、差引残額は36,628,736円でした。",
+      "content": "予算現額256,069,000円に対し収入済額261,660,565円、支出済額225,031,829円、歳入歳出差引残額36,628,736円の決算です。歳入の主なものは諸収入139,681,006円と繰越金98,680,866円で、基金繰入金は予算計上10,322,000円に対して収入はありませんでした。\n\n議会は監査委員の意見を付けて提出された決算を認定しました。"
+    },
+    {
+      "id": "soka-2026-09-bill-46-normal",
+      "bill_id": "soka-2026-09-bill-46",
+      "difficulty_level": "normal",
+      "title": "新田駅西口区画整理の決算、差引残額4億6,962万円",
+      "summary": "歳入1,256,397,702円、歳出786,773,981円で、差引残額469,623,721円でした。翌年度繰越額379,501,232円を含みます。",
+      "content": "予算現額1,488,738,000円に対し収入済額1,256,397,702円、支出済額786,773,981円、歳入歳出差引残額469,623,721円の決算です。歳出では翌年度繰越額379,501,232円があり、事業の進捗に応じて支出が翌年度へ送られています。\n\n歳入の主なものは繰越金577,958,705円と他会計繰入金397,619,000円、国庫補助金37,650,000円です。議会は決算を認定しました。"
+    },
+    {
+      "id": "soka-2026-09-bill-47-normal",
+      "bill_id": "soka-2026-09-bill-47",
+      "difficulty_level": "normal",
+      "title": "国民健康保険決算、歳入・歳出とも約206億円",
+      "summary": "歳入20,580,577,991円、歳出20,555,422,955円で、差引残額は25,155,036円でした。",
+      "content": "予算現額22,963,027,000円に対し収入済額20,580,577,991円、支出済額20,555,422,955円、歳入歳出差引残額25,155,036円の決算です。\n\n歳出の主なものは保険給付費13,641,795,603円（うち療養諸費11,716,381,441円、高額療養費1,847,937,946円）と、県への国民健康保険事業費納付金6,396,512,853円です。議会は決算を認定しました。"
+    },
+    {
+      "id": "soka-2026-09-bill-48-normal",
+      "bill_id": "soka-2026-09-bill-48",
+      "difficulty_level": "normal",
+      "title": "介護保険決算、差引残額3億8,328万円",
+      "summary": "歳入20,458,731,948円、歳出20,075,448,329円で、差引残額383,283,619円でした。",
+      "content": "予算現額20,613,184,000円に対し収入済額20,458,731,948円、支出済額20,075,448,329円、歳入歳出差引残額383,283,619円の決算です。\n\nこの残額は令和8年度補正予算（第57号議案）で繰越金383,282千円として計上され、国・県等への償還金306,551千円などに充てられることになりました。議会は決算を認定しました。"
+    },
+    {
+      "id": "soka-2026-09-bill-49-normal",
+      "bill_id": "soka-2026-09-bill-49",
+      "difficulty_level": "normal",
+      "title": "後期高齢者医療決算、差引残額2,048万円",
+      "summary": "歳入3,897,302,437円、歳出3,876,821,646円で、差引残額20,480,791円でした。",
+      "content": "予算現額3,998,291,000円に対し収入済額3,897,302,437円、支出済額3,876,821,646円、歳入歳出差引残額20,480,791円の決算です。歳入の中心は後期高齢者医療保険料3,206,324,240円で、一般会計繰入金665,495,000円が続きます。\n\n議会は監査委員の意見を付けて提出された決算を認定しました。"
+    },
+    {
+      "id": "soka-2026-09-bill-50-normal",
+      "bill_id": "soka-2026-09-bill-50",
+      "difficulty_level": "normal",
+      "title": "水道事業決算、純利益5,531万円",
+      "summary": "水道事業収益4,227,881,245円、費用4,172,574,035円で、当年度純利益は55,307,210円でした。",
+      "content": "営業収益は3,920,201,705円で、うち給水収益3,534,782,097円が中心です。営業外収益303,585,509円、特別利益4,094,031円を加えた事業収益合計は4,227,881,245円、事業費用合計は4,172,574,035円で、当年度純利益55,307,210円を計上しました。\n\n有収率は93.99％（前年度95.18％）、導・送・配水管布設延長は570,592mでした。議会は決算を認定しました。"
+    },
+    {
+      "id": "soka-2026-09-bill-51-normal",
+      "bill_id": "soka-2026-09-bill-51",
+      "difficulty_level": "normal",
+      "title": "市立病院決算、純損失2億375万円・経常収支比率98.6％",
+      "summary": "総事業収益14,155,049千円、総事業費用14,358,798千円で、当年度純損失は203,749千円でした。",
+      "content": "入院延患者数105,656人（前年度比6,565人増）、外来延患者数187,003人（同3,109人減）でした。総事業収益は入院収益の増加や国の医療・介護等支援パッケージ等の補助金により前年度比1,611,801千円増の14,155,049千円、総事業費用は材料費・給与費・経費の増加で同646,751千円増の14,358,798千円となり、当年度純損失203,749千円となりました。\n\n経常収支比率は98.6％（前年度比7.2ポイント増）、病床利用率は76.2％（同4.8ポイント増）です。資本的支出は病院改築工事費173,657千円、固定資産購入費495,228千円、企業債償還金463,096千円などでした。議会は決算を認定しました。"
+    },
+    {
+      "id": "soka-2026-09-bill-52-normal",
+      "bill_id": "soka-2026-09-bill-52",
+      "difficulty_level": "normal",
+      "title": "公共下水道決算、純損失1億7,990万円",
+      "summary": "当年度純損失は179,897,103円でした。営業収益2,847,586,968円に対し営業費用は5,044,670,007円で、他会計繰入金2,421,272,000円で補っています。",
+      "content": "公共汚水事業と公共雨水事業を合わせた営業収益は2,847,586,968円、営業費用は5,044,670,007円で営業損失2,197,083,039円でした。減価償却費3,357,059,459円が費用の大きな部分を占め、他会計繰入金2,421,272,000円（汚水1,650,000,000円、雨水771,272,000円）などを加えた結果、当年度純損失は179,897,103円となりました。\n\n議会は監査委員の意見を付けて提出された決算を認定しました。"
+    },
+    {
       "id": "soka-2026-09-bill-53-normal",
       "bill_id": "soka-2026-09-bill-53",
       "difficulty_level": "normal",
@@ -5160,6 +6158,14 @@
       "content": "市内の公園、広場等で使用するLED照明器具を取得するもので、取得価格は29,529,654円、相手方は株式会社サクノ電気（草加市青柳八丁目）です。取得の目的は二酸化炭素排出量の削減とされています。\n\n議会は原案どおり可決しました。"
     },
     {
+      "id": "soka-2026-09-bill-65-normal",
+      "bill_id": "soka-2026-09-bill-65",
+      "difficulty_level": "normal",
+      "title": "公平委員会委員に関昌央氏を継続選任",
+      "summary": "令和8年11月3日に任期満了となる公平委員会委員の後任として、関昌央氏を継続して選任することに同意しました。",
+      "content": "公平委員会委員の任期が令和8年11月3日で満了となるため、後任委員の選任について議会の同意を求めるものです。候補者は関昌央氏で、継続（再任）です。\n\n議会は同意しました。"
+    },
+    {
       "id": "soka-2026-09-gi-7-normal",
       "bill_id": "soka-2026-09-gi-7",
       "difficulty_level": "normal",
@@ -5248,6 +6254,22 @@
       "content": "市が出資するアコス株式会社の第36期事業報告書の提出です。総売上高は1,242百万円で前年比104.3％、当期純利益は32,171,910円（前年比126.6％）でした。1株当たり当期純利益は13,377円10銭です。"
     },
     {
+      "id": "soka-2026-06-bill-28-normal",
+      "bill_id": "soka-2026-06-bill-28",
+      "difficulty_level": "normal",
+      "title": "軽自動車税の環境性能割廃止を専決処分、事後承認",
+      "summary": "地方税法改正（令和8年法律第2号）の4月1日施行に合わせ、市長が3月31日に専決処分した市税条例改正の承認を求めるものです。中心は軽自動車税の環境性能割の廃止です。",
+      "content": "地方税法等の一部を改正する法律が令和8年3月31日に公布され一部が4月1日に施行されたため、議会を招集する時間的余裕がないとして地方自治法第179条第1項により専決処分されました。\n\n改正内容は軽自動車税の環境性能割の廃止その他、地方税法改正に伴う条文の整備です。令和8年4月1日から施行され、経過措置があります。6月定例会で報告し承認を求め、承認されました。"
+    },
+    {
+      "id": "soka-2026-06-bill-29-normal",
+      "bill_id": "soka-2026-06-bill-29",
+      "difficulty_level": "normal",
+      "title": "国保税に子ども・子育て支援納付金、限度額3万円を専決",
+      "summary": "政令改正に伴い3月31日に専決処分した国民健康保険税条例改正の承認を求めるものです。子ども・子育て支援納付金課税額の賦課限度額を3万円とし、低所得世帯の軽減判定所得も引き上げます。",
+      "content": "地方税法施行令等の一部を改正する政令（令和8年政令第83号）が令和8年3月31日に公布され一部が4月1日施行となったため、専決処分されました。\n\n主な内容は、(1)子ども・子育て支援納付金課税額の賦課限度額を3万円とすること、(2)低所得者の軽減判定で被保険者数に乗ずる金額を5割軽減で30.5万円から31万円、2割軽減で56万円から57万円へ引き上げること、(3)18歳以上の均等割に低所得者・産前産後期間の減額を適用すること、(4)18歳未満の均等割を減額後の額と同額減額することです。令和8年4月1日施行（経過措置あり）で、6月定例会で承認されました。"
+    },
+    {
       "id": "soka-2026-06-bill-30-normal",
       "bill_id": "soka-2026-06-bill-30",
       "difficulty_level": "normal",
@@ -5326,6 +6348,30 @@
       "title": "破産した債務者の診療報酬返還金1,191万1,095円を放棄",
       "summary": "平成28年6月から令和2年1月までの診療報酬に係る不当利得返還金11,911,095円について、債務者の破産・免責確定により回収見込みがないため債権を放棄します。",
       "content": "債権の内容は平成28年6月から令和2年1月までの診療報酬に係る不当利得返還金で、債権額は11,911,095円（不当利得返還金請求金額から配当金額を除いた額）です。\n\n放棄の理由は、破産法第252条第1項による債務者の免責許可の決定が確定し、債権を回収する見込みがないことです。地方自治法第96条第1項第10号により議会の議決を求めました。債務者名は議案書で伏せられています。"
+    },
+    {
+      "id": "soka-2026-06-bill-40-normal",
+      "bill_id": "soka-2026-06-bill-40",
+      "difficulty_level": "normal",
+      "title": "監査委員に佐山章洋氏を新規選任（7月8日任期満了の後任）",
+      "summary": "令和8年7月8日で任期満了となる監査委員の後任として、佐山章洋氏を新たに選任することに同意を求めるものです。地方自治法第196条第1項に基づく人事案件です。",
+      "content": "令和8年7月8日をもって任期満了となる監査委員の後任として、新たに佐山章洋氏を選任するため、地方自治法第196条第1項の規定により議会の同意を求めるものです。議案の概要では「新規」とされています。"
+    },
+    {
+      "id": "soka-2026-06-bill-41-normal",
+      "bill_id": "soka-2026-06-bill-41",
+      "difficulty_level": "normal",
+      "title": "人権擁護委員に加藤由美子氏を再推薦（9月30日任期満了）",
+      "summary": "令和8年9月30日で任期満了となる人権擁護委員加藤由美子氏を引き続き推薦することについて、人権擁護委員法第6条第3項により議会の意見を求めるものです。",
+      "content": "人権擁護委員加藤由美子氏は令和8年9月30日をもって任期満了となるため、引き続き同氏を人権擁護委員に推薦したく、人権擁護委員法第6条第3項の規定により議会の意見を求めるものです。議案の概要では「継続」とされています。"
+    },
+    {
+      "id": "soka-2026-06-bill-42-normal",
+      "bill_id": "soka-2026-06-bill-42",
+      "difficulty_level": "normal",
+      "title": "人権擁護委員に舩戸姿子氏を再推薦（9月30日任期満了）",
+      "summary": "令和8年9月30日で任期満了となる人権擁護委員舩戸姿子氏を引き続き推薦することについて、人権擁護委員法第6条第3項により議会の意見を求めるものです。",
+      "content": "人権擁護委員舩戸姿子氏は令和8年9月30日をもって任期満了となるため、引き続き同氏を人権擁護委員に推薦したく、人権擁護委員法第6条第3項の規定により議会の意見を求めるものです。議案の概要では「継続」とされています。"
     },
     {
       "id": "soka-2026-06-gi-3-normal",
@@ -5656,6 +6702,14 @@
       "content": "災害その他非常の場合における給水装置工事を円滑に実施するため、工事施行者の制限を緩和します。\n\n市長が必要と認めるときは、他の水道事業者又はその指定を受けた者が工事を行うことができるようになります。施行は公布の日からです。"
     },
     {
+      "id": "soka-2026-02-bill-25-normal",
+      "bill_id": "soka-2026-02-bill-25",
+      "difficulty_level": "normal",
+      "title": "教育委員会委員に堀井章子氏を新規任命",
+      "summary": "令和8年3月31日で任期満了となる教育委員会委員の後任として、堀井章子氏を新規に任命することへの同意を求めるものです。",
+      "content": "令和8年3月31日をもって任期満了となる教育委員会委員の後任委員の任命につき、議会の同意を求める議案です。\n\n候補者は堀井章子氏で、新規任命です。議決結果は「同意」でした。"
+    },
+    {
       "id": "soka-2026-02-bill-26-normal",
       "bill_id": "soka-2026-02-bill-26",
       "difficulty_level": "normal",
@@ -5696,6 +6750,14 @@
       "content": "斉藤雄二議員ほか4名の賛成者により令和8年3月18日に提出され、同日原案可決されました。地方自治法第99条に基づき埼玉県知事へ提出する意見書です。\n\n草加市は八潮・三郷・吉川の各市とともに東部（南）保健医療圏（推計人口556,072人、令和5年8月1日時点）に位置づけられ、草加市立病院は圏域唯一の災害拠点病院です。物価・人件費の上昇に診療報酬が追いつかず、一般会計から市立病院への繰出金は令和8年度予算で臨時的措置を含め約23億6,000万円に達しています。\n\n意見書は、災害拠点・救急医療の維持を一自治体の負担に委ねる限界を指摘し、埼玉県の責任において各医療機関の役割及び規模に応じた財政支援策を構築するよう求めています。"
     },
     {
+      "id": "soka-2026-02-shimon-1-normal",
+      "bill_id": "soka-2026-02-shimon-1",
+      "difficulty_level": "normal",
+      "title": "公文書公開の手数料処分への審査請求、議会は「適当」と答申",
+      "summary": "公文書公開決定における公開実施手数料の納付を命じた部分の取消しを求める審査請求について、地方自治法第229条第2項に基づき議会へ諮問されたものです。議会は3月4日に「適当である旨」答申しました。",
+      "content": "手数料の徴収に関する処分についての審査請求に対する裁決をするため、地方自治法第229条第2項の規定により議会に諮問された案件です。\n\n審査請求の趣旨は、審査請求人に対する公文書公開決定における手数料の賦課決定処分のうち、公開実施手数料の納付を命じた部分を取り消す裁決を求めるものです。\n\n議会は令和8年3月4日の本会議で「適当である旨答申」と議決しました。"
+    },
+    {
       "id": "soka-2026-02-hokoku-1-normal",
       "bill_id": "soka-2026-02-hokoku-1",
       "difficulty_level": "normal",
@@ -5718,6 +6780,14 @@
       "title": "文化協会の令和8年度事業計画を報告",
       "summary": "芸術文化振興事業と文化会館の指定管理業務を柱とする計画で、収支予算もあわせて示されています。",
       "content": "令和8年度公益財団法人草加市文化協会事業計画書が議会へ提出・報告されました。議決を要しない報告案件です。\n\n計画は芸術文化振興事業と文化会館管理・運営事業（指定管理業務）を柱とし、重点項目や収支予算、資金調達及び設備投資の見込みが示されています。"
+    },
+    {
+      "id": "soka-2026-02-rinji1-bill-1-normal",
+      "bill_id": "soka-2026-02-rinji1-bill-1",
+      "difficulty_level": "normal",
+      "title": "衆議院議員総選挙の執行経費1億2,694万3千円を専決処分、承認を求める",
+      "summary": "議会を招集する時間的余裕がないとして令和8年1月19日に専決処分した一般会計補正予算（第9号）の承認を求めるものです。衆議院議員総選挙の執行経費1億2,694万3千円を計上し、補正後の総額は957億2,378万7千円になります。",
+      "content": "地方自治法第179条第1項の規定により、議会を招集する時間的余裕がないことが明らかであるとして、令和8年1月19日に専決処分した令和7年度草加市一般会計補正予算（第9号）について、同条第3項により議会に報告し承認を求めるものです。\n\n補正額は1億2,263万1千円で、補正後の歳入・歳出総額は957億2,378万7千円です。歳出は衆議院議員総選挙執行経費1億2,694万3千円の追加と財政調整基金積立金431万2千円の減額で、歳入は衆議院議員選挙費委託金1億2,263万1千円（国庫支出金）です。"
     },
     {
       "id": "soka-2026-02-rinji1-bill-2-normal",
@@ -5912,6 +6982,14 @@
       "content": "市道路線32路線を認定します。市道9019号線ほか26路線は寄附を受けたため、市道11147号線ほか4路線は路線を延長するためです。道路法第8条第2項の規定により議会の議決を求めるものです。"
     },
     {
+      "id": "soka-2025-12-bill-105-normal",
+      "bill_id": "soka-2025-12-bill-105",
+      "difficulty_level": "normal",
+      "title": "人権擁護委員に山本達夫氏を継続推薦",
+      "summary": "令和8年3月31日で任期満了となる人権擁護委員の後任として、山本達夫氏を継続して推薦することについて議会の意見を求め、同意されました。",
+      "content": "令和8年3月31日をもって任期満了となる人権擁護委員の後任として、山本達夫氏を継続して推薦したいので、人権擁護委員法第6条第3項の規定により議会の意見を求めるものです。議決結果は「同意」でした。"
+    },
+    {
       "id": "soka-2025-12-bill-106-normal",
       "bill_id": "soka-2025-12-bill-106",
       "difficulty_level": "normal",
@@ -5958,6 +7036,94 @@
       "title": "公共施設LED照明の取得価格を1,472万円増額",
       "summary": "令和7年6月23日に議決済みのLED照明器具の取得価格を105,747,874円から120,472,151円へ、14,724,277円増額する変更です。公共施設の調査で追加購入が必要になったためで、相手方は株式会社進誠草加営業所のままです。",
       "content": "公共施設照明の一括LED化推進事業で取得するLED照明器具について、公共施設の調査を実施したところ追加で購入する必要が生じたため、令和7年6月23日に議決を得た財産の取得を変更するものです。\n\n取得価格は変更前105,747,874円（うち消費税等9,613,443円）から変更後120,472,151円（うち消費税等10,952,013円）となり、増額は14,724,277円です。契約の相手方は株式会社進誠草加営業所（所長・坂田将大氏）です。参考資料の見積結果表では、令和7年10月2日見積りの事業全体の見積金額294,180,050円のうち、取得財産に係る額は109,520,138円とされています。\n\n令和7年10月31日の第2回臨時会で原案可決されました。"
+    },
+    {
+      "id": "soka-2025-10-rinji2-bill-81-normal",
+      "bill_id": "soka-2025-10-rinji2-bill-81",
+      "difficulty_level": "normal",
+      "title": "監査委員に松井優美子氏を選任",
+      "summary": "監査委員を退職した齋藤雄二氏の後任として、松井優美子氏を監査委員に選任することへの同意を求める人事案件です。地方自治法第196条第1項に基づき、令和7年10月31日に提出されました。",
+      "content": "監査委員の齋藤雄二氏が退職したため、新たに松井優美子氏を監査委員に選任することについて、地方自治法第196条第1項の規定により議会の同意を求めるものです。\n\n議決結果一覧では、当事者である議員は除斥され、表決に加わっていません。令和7年10月31日の第2回臨時会で同意されました。"
+    },
+    {
+      "id": "soka-2025-09-bill-58-normal",
+      "bill_id": "soka-2025-09-bill-58",
+      "difficulty_level": "normal",
+      "title": "令和6年度一般会計決算を認定",
+      "summary": "令和6年度一般会計の歳入決算額は95,839,426,883円、歳出決算額は91,249,119,481円で、差引残額は4,590,307,402円でした。監査委員の意見を付けて議会の認定に付され、認定されました。",
+      "content": "地方自治法第233条第3項の規定により、令和6年度一般会計の歳入歳出決算を監査委員の意見を付けて議会の認定に付するものです。\n\n決算総括表では、歳入の収入済額95,839,426,883円、歳出の支出済額91,249,119,481円、収入済額と支出済額の差は4,590,307,402円です。\n\n令和7年9月定例会（9月4日〜30日）で認定されました。"
+    },
+    {
+      "id": "soka-2025-09-bill-59-normal",
+      "bill_id": "soka-2025-09-bill-59",
+      "difficulty_level": "normal",
+      "title": "令和6年度新田西部土地区画整理事業特別会計決算を認定",
+      "summary": "令和6年度新田西部土地区画整理事業特別会計の歳入決算額は51,253,866円、歳出決算額は35,433,905円で、差引残額は15,819,961円でした。監査委員の意見を付けて議会の認定に付され、認定されました。",
+      "content": "地方自治法第233条第3項の規定により、令和6年度新田西部土地区画整理事業特別会計の歳入歳出決算を監査委員の意見を付けて議会の認定に付するものです。\n\n決算総括表では、歳入の収入済額51,253,866円、歳出の支出済額35,433,905円、収入済額と支出済額の差は15,819,961円です。\n\n令和7年9月定例会（9月4日〜30日）で認定されました。"
+    },
+    {
+      "id": "soka-2025-09-bill-60-normal",
+      "bill_id": "soka-2025-09-bill-60",
+      "difficulty_level": "normal",
+      "title": "令和6年度駐車場事業特別会計決算を認定",
+      "summary": "令和6年度駐車場事業特別会計の歳入決算額は361,829,954円、歳出決算額は263,149,088円で、差引残額は98,680,866円でした。監査委員の意見を付けて議会の認定に付され、認定されました。",
+      "content": "地方自治法第233条第3項の規定により、令和6年度駐車場事業特別会計の歳入歳出決算を監査委員の意見を付けて議会の認定に付するものです。\n\n決算総括表では、歳入の収入済額361,829,954円、歳出の支出済額263,149,088円、収入済額と支出済額の差は98,680,866円です。\n\n令和7年9月定例会（9月4日〜30日）で認定されました。"
+    },
+    {
+      "id": "soka-2025-09-bill-61-normal",
+      "bill_id": "soka-2025-09-bill-61",
+      "difficulty_level": "normal",
+      "title": "令和6年度新田駅西口土地区画整理事業特別会計決算を認定",
+      "summary": "令和6年度新田駅西口土地区画整理事業特別会計の歳入決算額は1,674,889,202円、歳出決算額は1,096,930,497円で、差引残額は577,958,705円でした。監査委員の意見を付けて議会の認定に付され、認定されました。",
+      "content": "地方自治法第233条第3項の規定により、令和6年度新田駅西口土地区画整理事業特別会計の歳入歳出決算を監査委員の意見を付けて議会の認定に付するものです。\n\n決算総括表では、歳入の収入済額1,674,889,202円、歳出の支出済額1,096,930,497円、収入済額と支出済額の差は577,958,705円です。\n\n令和7年9月定例会（9月4日〜30日）で認定されました。"
+    },
+    {
+      "id": "soka-2025-09-bill-62-normal",
+      "bill_id": "soka-2025-09-bill-62",
+      "difficulty_level": "normal",
+      "title": "令和6年度国民健康保険特別会計決算を認定",
+      "summary": "令和6年度国民健康保険特別会計の歳入決算額は20,936,177,299円、歳出決算額は20,915,503,045円で、差引残額は20,674,254円でした。監査委員の意見を付けて議会の認定に付され、認定されました。",
+      "content": "地方自治法第233条第3項の規定により、令和6年度国民健康保険特別会計の歳入歳出決算を監査委員の意見を付けて議会の認定に付するものです。\n\n決算総括表では、歳入の収入済額20,936,177,299円、歳出の支出済額20,915,503,045円、収入済額と支出済額の差は20,674,254円です。\n\n令和7年9月定例会（9月4日〜30日）で認定されました。"
+    },
+    {
+      "id": "soka-2025-09-bill-63-normal",
+      "bill_id": "soka-2025-09-bill-63",
+      "difficulty_level": "normal",
+      "title": "令和6年度介護保険特別会計決算を認定",
+      "summary": "令和6年度介護保険特別会計の歳入決算額は19,489,720,651円、歳出決算額は19,271,429,928円で、差引残額は218,290,723円でした。監査委員の意見を付けて議会の認定に付され、認定されました。",
+      "content": "地方自治法第233条第3項の規定により、令和6年度介護保険特別会計の歳入歳出決算を監査委員の意見を付けて議会の認定に付するものです。\n\n決算総括表では、歳入の収入済額19,489,720,651円、歳出の支出済額19,271,429,928円、収入済額と支出済額の差は218,290,723円です。\n\n令和7年9月定例会（9月4日〜30日）で認定されました。"
+    },
+    {
+      "id": "soka-2025-09-bill-64-normal",
+      "bill_id": "soka-2025-09-bill-64",
+      "difficulty_level": "normal",
+      "title": "令和6年度後期高齢者医療特別会計決算を認定",
+      "summary": "令和6年度後期高齢者医療特別会計の歳入決算額は3,672,877,506円、歳出決算額は3,656,685,888円で、差引残額は16,191,618円でした。監査委員の意見を付けて議会の認定に付され、認定されました。",
+      "content": "地方自治法第233条第3項の規定により、令和6年度後期高齢者医療特別会計の歳入歳出決算を監査委員の意見を付けて議会の認定に付するものです。\n\n決算総括表では、歳入の収入済額3,672,877,506円、歳出の支出済額3,656,685,888円、収入済額と支出済額の差は16,191,618円です。\n\n令和7年9月定例会（9月4日〜30日）で認定されました。"
+    },
+    {
+      "id": "soka-2025-09-bill-65-normal",
+      "bill_id": "soka-2025-09-bill-65",
+      "difficulty_level": "normal",
+      "title": "令和6年度水道事業決算、純利益9,280万円",
+      "summary": "令和6年度の水道事業は総事業収益41億9,724万5,989円、総事業費用41億444万9,510円で、9,279万6,479円の純利益を計上しました。給水人口は25万2,163人、総配水量は2,536万1,417㎥でした。",
+      "content": "令和6年度草加市水道事業決算の認定を求めるものです。年度末の給水人口は25万2,163人（前年度比642人増）、給水戸数は12万9,749戸、総配水量は2,536万1,417㎥（前年度比1.2％減）でした。\n\n経営面では、給水収益35億4,238万9,450円（前年度比1.2％減）、総事業収益41億9,724万5,989円、総事業費用41億444万9,510円で、純利益は9,279万6,479円です。経常収支比率は102.28％と100％を上回りましたが、料金回収率は93.38％で100％を下回りました。建設改良では浄配水場施設更新や中根浄水場配水ポンプ棟等の耐震化、配水管の布設替えを進めています。\n\n令和7年9月定例会で認定されました。"
+    },
+    {
+      "id": "soka-2025-09-bill-66-normal",
+      "bill_id": "soka-2025-09-bill-66",
+      "difficulty_level": "normal",
+      "title": "令和6年度市立病院決算、純損失11億6,880万円",
+      "summary": "令和6年度の市立病院事業は総事業収益125億4,324万8千円、総事業費用137億1,204万7千円で、当年度純損失は11億6,879万9千円でした。入院延患者数は99,091人、外来延患者数は190,112人です。",
+      "content": "令和6年度草加市立病院事業決算の認定を求めるものです。業務面では入院延患者数99,091人（前年度比5,445人増）、外来延患者数190,112人（同11,430人減）、病床利用率は71.4％でした。\n\n経営面では、新型コロナウイルス感染症対応などの補助金が前年度比2億6,313万9千円（95.5％）減少したことなどから総事業収益は125億4,324万8千円、給与費や経費の増加で総事業費用は137億1,204万7千円となり、当年度純損失は11億6,879万9千円でした。経常収支比率は91.4％、修正医業収支比率は82.5％です。資本的支出は病院改築工事費2億6,706万9千円、固定資産購入費4億6,336万9千円、企業債償還金4億6,437万2千円などでした。\n\n令和7年9月定例会で認定されました。"
+    },
+    {
+      "id": "soka-2025-09-bill-67-normal",
+      "bill_id": "soka-2025-09-bill-67",
+      "difficulty_level": "normal",
+      "title": "令和6年度公共下水道事業決算、純利益1億5,921万円",
+      "summary": "令和6年度の公共下水道事業は収益的収入の決算額57億5,788万160円、収益的支出55億4,508万1,891円で、当年度純利益は1億5,920万7,976円でした。",
+      "content": "令和6年度草加市公共下水道事業決算の認定を求めるものです。収益的収支の決算額は収入57億5,788万160円（営業収益32億9,612万4,235円、営業外収益24億6,175万5,925円）、支出55億4,508万1,891円で、当年度純利益は1億5,920万7,976円、未処分利益剰余金は7億2,130万6,337円です。\n\n資本的収支では、収入が支出に不足する額について過年度分・当年度分損益勘定留保資金などで補填し、同意済企業債の未発行分3億8,630万円は翌年度に措置するとされています。\n\n令和7年9月定例会で認定されました。"
     },
     {
       "id": "soka-2025-09-bill-68-normal",
@@ -6038,6 +7204,14 @@
       "title": "しんえい保育園耐震補強等工事、2億2,894万円で契約",
       "summary": "市立しんえい保育園（新栄四丁目、延床面積534.49㎡）の耐震補強・施設改修・外構・設備改修工事を、一般競争入札により富士建設工業株式会社と228,937,500円（税込）で契約するものです。工期は契約締結日から令和8年7月31日までです。",
       "content": "草加市立しんえい保育園の保育環境の改善を図るため、園舎の耐震補強等工事の請負契約を締結するものです。契約方法は一般競争入札、契約金額は228,937,500円（うち消費税等20,812,500円）、相手方は富士建設工業株式会社（代表取締役・並木守氏）です。\n\n工事場所は草加市新栄四丁目813番地32、建物は鉄骨造・地上1階建、延床面積534.49㎡で、工事内容は耐震補強工事、施設改修工事、外構工事（門扉等）、設備機器の改修（照明LED化等）です。入札は令和7年6月6日に開札され、3者が参加して富士建設工業株式会社が208,125,000円（税抜）で落札しました。工期は本契約締結日から令和8年7月31日までです。\n\n令和7年9月定例会で原案可決されました。"
+    },
+    {
+      "id": "soka-2025-09-bill-78-normal",
+      "bill_id": "soka-2025-09-bill-78",
+      "difficulty_level": "normal",
+      "title": "固定資産評価審査委員会委員に村上昌巳氏を再任",
+      "summary": "令和7年9月30日で任期満了となる固定資産評価審査委員会委員について、現委員の村上昌巳氏を引き続き選任することへの同意を求める人事案件です。地方税法第423条第3項に基づきます。",
+      "content": "固定資産評価審査委員会委員の村上昌巳氏が令和7年9月30日をもって任期満了となるため、引き続き同氏を選任することについて、地方税法第423条第3項の規定により議会の同意を求めるものです。経歴資料では、村上氏は不動産会社の代表取締役で、令和4年10月から同委員会委員を務めています。\n\n令和7年9月定例会で同意されました。"
     },
     {
       "id": "soka-2025-09-bill-79-normal",
@@ -6190,6 +7364,30 @@
       "title": "市道の集水桝段差で車両損傷、損害賠償120万円",
       "summary": "令和7年2月8日に八幡町の市道20354号線で、舗装沈下により段差が生じていた集水桝に接触し車両を損傷した事故について、損害賠償額1,200,000円を定めます。全額が道路賠償責任保険で補填されます。",
       "content": "令和7年2月8日午前11時25分頃、相手方が草加市八幡町629番10地先の市道20354号線を自動車で走行中、歩行者を避けるため車道の路肩に車両を寄せたところ、舗装の沈下により段差が生じていた集水桝に接触し、車両を損傷しました。道路の管理瑕疵に起因する事故として損害賠償の額を1,200,000円と定めるもので、物件損害賠償として道路賠償責任保険により全額補填されます。"
+    },
+    {
+      "id": "soka-2025-06-bill-52-normal",
+      "bill_id": "soka-2025-06-bill-52",
+      "difficulty_level": "normal",
+      "title": "不当要求行為等・公益通報委員会委員に冨永大右氏を委嘱（継続（再任））",
+      "summary": "令和7年6月30日で任期満了となる不当要求行為等・公益通報委員会委員の後任として、冨永大右氏（継続（再任））の委嘱に議会の同意を求めます。",
+      "content": "不当要求行為等・公益通報委員会委員3名が令和7年6月30日をもって任期満了となるため、その後任として冨永大右氏を委嘱するものです。弁護士（東埼玉法律事務所）、令和5年7月から同委員です。草加市政における公正な職務執行の確保に関する条例第3条第3項の規定により、議会の同意を求めました。"
+    },
+    {
+      "id": "soka-2025-06-bill-53-normal",
+      "bill_id": "soka-2025-06-bill-53",
+      "difficulty_level": "normal",
+      "title": "不当要求行為等・公益通報委員会委員に内田一郎氏を委嘱（新規）",
+      "summary": "令和7年6月30日で任期満了となる不当要求行為等・公益通報委員会委員の後任として、内田一郎氏（新規）の委嘱に議会の同意を求めます。",
+      "content": "不当要求行為等・公益通報委員会委員3名が令和7年6月30日をもって任期満了となるため、その後任として内田一郎氏を委嘱するものです。弁護士（さいたま草加法律事務所）、さいたま家庭裁判所調停委員です。草加市政における公正な職務執行の確保に関する条例第3条第3項の規定により、議会の同意を求めました。"
+    },
+    {
+      "id": "soka-2025-06-bill-54-normal",
+      "bill_id": "soka-2025-06-bill-54",
+      "difficulty_level": "normal",
+      "title": "不当要求行為等・公益通報委員会委員に土屋文博氏を委嘱（新規）",
+      "summary": "令和7年6月30日で任期満了となる不当要求行為等・公益通報委員会委員の後任として、土屋文博氏（新規）の委嘱に議会の同意を求めます。",
+      "content": "不当要求行為等・公益通報委員会委員3名が令和7年6月30日をもって任期満了となるため、その後任として土屋文博氏を委嘱するものです。弁護士（ユアライト総合法律事務所）、草加市消費生活審議会委員です。草加市政における公正な職務執行の確保に関する条例第3条第3項の規定により、議会の同意を求めました。"
     },
     {
       "id": "soka-2025-06-bill-55-normal",
@@ -6368,12 +7566,36 @@
       "content": "地方自治法第243条の3第2項の規定により提出された事業報告書及び決算書です。当協会は草加市文化会館の指定管理者として令和4年度から5年間の指定を受け、令和6年度は指定管理期間の3年目でした。草加市文化芸術振興条例制定10周年を迎え、「国際ハープフェスティバル2024－草加市」をはじめ芸術文化振興の主催8事業・共催7事業、市民参加型舞台公演「ドリーム・Dream～夢博物館へようこそ～」をはじめ市民の自主的文化活動支援の主催7事業・共催13事業を実施しました。決算は経常収益262,378,792円、経常費用253,106,142円、正味財産期末残高56,529,105円で、前年度比8,570,929円の増加です。"
     },
     {
+      "id": "soka-2025-04-rinji1-bill-40-normal",
+      "bill_id": "soka-2025-04-rinji1-bill-40",
+      "difficulty_level": "normal",
+      "title": "市税条例改正を専決処分、事後承認：125cc以下・出力4.0kW以下の二輪車の税率を年2,000円に",
+      "summary": "地方税法等改正法（令和7年法律第7号）の4月1日施行に合わせ市長が専決処分した市税条例改正の承認を求めるものです。総排気量125cc以下かつ最高出力4.0kW以下（50cc相当）の原動機付自転車に係る軽自動車税種別割を年額2,000円とします。",
+      "content": "地方税法及び地方税法等の一部を改正する法律の一部を改正する法律（令和7年法律第7号）が令和7年3月31日に公布され、その一部が令和7年4月1日に施行されたことに伴い、草加市税条例の一部を改正する条例の制定について地方自治法第179条第1項の規定により専決処分を行ったため、議会に報告し承認を求めるものです。\n\n主な改正内容は、(1)原動機付自転車のうち総排気量125cc以下かつ最高出力が4.0kW以下（50cc相当）のものに係る軽自動車税種別割の税率を年額2,000円（50cc原付と同額）とする二輪車の車両区分の見直し、(2)長寿命化に資する大規模修繕工事を行ったマンションに係る固定資産税の減額措置について、マンション管理組合の管理者等から必要書類の提出があり要件に該当すると認められる場合、区分所有者からの申告書提出がなくても減額措置を適用する申告手続の見直し、(3)法改正に伴う引用条文等の整備です。令和7年4月1日から施行し、経過措置があります。"
+    },
+    {
+      "id": "soka-2025-04-rinji1-bill-41-normal",
+      "bill_id": "soka-2025-04-rinji1-bill-41",
+      "difficulty_level": "normal",
+      "title": "国保税条例改正を専決処分、事後承認：低所得世帯の軽減判定所得を引き上げ",
+      "summary": "政令改正（令和7年政令第119号）の4月1日施行に合わせ市長が専決処分した国民健康保険税条例改正の承認を求めるものです。5割・2割軽減の判定所得で被保険者数に乗ずる金額を、5割軽減は29.5万円から30.5万円、2割軽減は54.5万円から56万円に引き上げます。",
+      "content": "地方税法施行令及び国有資産等所在市町村交付金法施行令の一部を改正する政令（令和7年政令第119号）が令和7年3月31日に公布され、その一部が令和7年4月1日から施行されることに伴い、草加市国民健康保険税条例の一部を改正する条例の制定について地方自治法第179条第1項の規定により専決処分を行ったため、議会に報告し承認を求めるものです。\n\n改正内容は、低所得者の国民健康保険税の軽減措置について、5割軽減及び2割軽減の対象となる世帯の軽減判定所得の算定において被保険者数に乗ずる金額を、5割軽減は30.5万円（現行29.5万円）に、2割軽減は56万円（現行54.5万円）に引き上げるものです。令和7年4月1日から施行し、令和7年度以後の年度分の国民健康保険税について適用します。"
+    },
+    {
       "id": "soka-2025-04-rinji1-bill-42-normal",
       "bill_id": "soka-2025-04-rinji1-bill-42",
       "difficulty_level": "normal",
       "title": "補正予算（第2号）784,962千円、定額減税補足給付金給付事業を新設",
       "summary": "歳入歳出を784,962千円増やし総額92,606,281千円とする補正です。全額が国の重点支援地方交付金を財源とする定額減税補足給付金給付事業で、臨時給付費を新たに計上します。",
       "content": "補正前の91,821,319千円に784,962千円を追加し、補正後は92,606,281千円です。歳入は国庫支出金の重点支援地方交付金784,962千円、歳出は民生費・社会福祉費の臨時給付費784,962千円で、定額減税補足給付金給付事業（福祉政策課）に充てられます。事業費の主な内訳には定額減税補足給付金処理事務委託料62,607千円を含む委託料68,717千円などがあります。"
+    },
+    {
+      "id": "soka-2025-04-rinji1-bill-43-normal",
+      "bill_id": "soka-2025-04-rinji1-bill-43",
+      "difficulty_level": "normal",
+      "title": "固定資産評価員に秋田容孝氏（資産税課長）を選任",
+      "summary": "令和7年4月7日付けで辞任の申出があった飯野光政固定資産評価員の後任として、資産税課長の職にある秋田容孝氏の選任に議会の同意を求めます。",
+      "content": "飯野光政固定資産評価員から令和7年4月7日付けで辞任の申出があったため、新たに資産税課長の職にある秋田容孝氏を固定資産評価員に選任するものです。地方税法第404条第2項の規定により、議会の同意を求めました。"
     },
     {
       "id": "soka-2025-02-bill-1-normal",
@@ -6648,12 +7870,36 @@
       "content": "令和7年度の中学校用教科書の採択に伴い、中学校教師用指導書・デジタル教科書等を取得するため、議会の議決を求める案件です。\n\n取得価格は32,723,823円、契約の相手方は有限会社大坂屋書店（草加市住吉一丁目11番65号）です。参考資料の見積結果表では、令和7年2月4日の見積金額29,779,123円（税抜）が示されています。"
     },
     {
+      "id": "soka-2025-02-bill-36-normal",
+      "bill_id": "soka-2025-02-bill-36",
+      "difficulty_level": "normal",
+      "title": "公平委員会委員に斎藤知秀氏を選任（同意）",
+      "summary": "令和7年5月5日に任期満了となる公平委員会委員の後任として、司法書士の斎藤知秀氏を新たに選任することへの同意を求める人事案件です。",
+      "content": "令和7年5月5日をもって任期満了となる公平委員会委員の後任として、斎藤知秀氏を新たに選任するため、地方公務員法第9条の2第2項の規定により議会の同意を求める人事案件です。\n\n斎藤氏は明治大学法学部を卒業し、平成15年に司法書士登録をしています。議決結果は「同意」でした。"
+    },
+    {
+      "id": "soka-2025-02-bill-37-normal",
+      "bill_id": "soka-2025-02-bill-37",
+      "difficulty_level": "normal",
+      "title": "固定資産評価審査委員会委員に浅古和則氏を選任（同意）",
+      "summary": "令和7年5月31日に任期満了となる固定資産評価審査委員会委員の後任として、公認会計士の浅古和則氏を新たに選任することへの同意を求める人事案件です。",
+      "content": "令和7年5月31日をもって任期満了となる固定資産評価審査委員会委員の後任として、浅古和則氏を新たに選任するため、地方税法第423条第3項の規定により議会の同意を求める人事案件です。\n\n浅古氏は早稲田大学商学部を卒業し、平成28年に公認会計士登録をしています。議決結果は「同意」でした。"
+    },
+    {
       "id": "soka-2025-02-bill-38-normal",
       "bill_id": "soka-2025-02-bill-38",
       "difficulty_level": "normal",
       "title": "学校給食食材費補助金1億3,492万6千円などで1億4,531万9千円増",
       "summary": "追加提出の補正予算で、歳入・歳出を145,319千円増やし総額91,821,319千円とします。学校給食食材費補助金134,926千円が中心で、財源は財政調整基金繰入金です。",
       "content": "追加提出議案として提出された令和7年度一般会計補正予算（第1号）で、歳入・歳出を145,319千円増やし、補正後の総額は91,821,319千円です。\n\n歳出は全て教育費で、学校給食管理運営事業の学校給食食材費補助金134,926千円、特色ある学校経営推進事業（小学校16,516千円・中学校10,842千円）の増額の一方、学校就学援助事業は小・中学校あわせて16,965千円減額されます。財源は財政調整基金繰入金145,319千円です。"
+    },
+    {
+      "id": "soka-2025-02-bill-39-normal",
+      "bill_id": "soka-2025-02-bill-39",
+      "difficulty_level": "normal",
+      "title": "副市長に山本好志氏を選任（同意）",
+      "summary": "埼玉県議会事務局長などを歴任した山本好志氏を副市長に選任することへの同意を求める追加提出の人事案件です。",
+      "content": "新たに副市長として山本好志氏を選任するため、地方自治法第162条の規定により議会の同意を求める追加提出の人事案件です。令和7年3月18日に提出されました。\n\n山本氏は早稲田大学法学部を卒業後、埼玉県に採用され、財政課や交通政策課、埼玉高速鉄道株式会社総務部長、県議会事務局副事務局長などを経て、令和5年4月から県労働委員会事務局長を務めています。議決結果は「同意」でした。"
     },
     {
       "id": "soka-2025-02-gi-1-normal",
@@ -6856,6 +8102,14 @@
       "content": "道路法第8条第2項の規定により、市道路線の認定について議会の議決を求めるものです。\n\n認定する路線は合計33路線で、寄附を受けたため市道9017号線ほか24路線、路線延長のため市道11156号線ほか7路線です。路線延長に伴う8路線は、第106号議案でいったん廃止したうえで認定し直すものです。認定路線位置図・網図は別途PDFで掲載されています。"
     },
     {
+      "id": "soka-2024-12-bill-108-normal",
+      "bill_id": "soka-2024-12-bill-108",
+      "difficulty_level": "normal",
+      "title": "人権擁護委員に竹村圭司氏を再推薦、令和7年3月31日の任期満了に伴う継続",
+      "summary": "令和7年3月31日をもって任期満了となる人権擁護委員について、引き続き竹村圭司氏を推薦するため、人権擁護委員法第6条第3項の規定により議会の意見を求めるものです。",
+      "content": "人権擁護委員竹村圭司氏が令和7年3月31日をもって任期満了となるため、引き続き同氏を人権擁護委員に推薦しようとするものです。推薦には人権擁護委員法第6条第3項の規定により議会の意見を聞く必要があります。\n\n竹村氏は司法書士で、平成31年4月に人権擁護委員に就任し現在に至ると経歴資料に記載されています。"
+    },
+    {
       "id": "soka-2024-12-bill-109-normal",
       "bill_id": "soka-2024-12-bill-109",
       "difficulty_level": "normal",
@@ -6912,6 +8166,14 @@
       "content": "地方自治法第180条第1項の規定により議会の議決で指定された事項について、令和6年10月3日に専決処分した損害賠償の額の決定を、同条第2項により報告するものです。\n\n令和6年7月12日午後5時30分頃、草加市立瀬崎中学校において、同校陸上部が校庭で円盤投げの練習をしていたところ、円盤が柵及び植木を挟んで駐車していた自動車に衝突し、車両を損傷しました。損害賠償の額は物件損害賠償5万2,800円で、全国市長会学校災害賠償補償保険により全額補填され、過失割合は市10割・相手方0割です。"
     },
     {
+      "id": "soka-2024-11-rinji1-bill-85-normal",
+      "bill_id": "soka-2024-11-rinji1-bill-85",
+      "difficulty_level": "normal",
+      "title": "衆議院議員総選挙の執行経費1億3,543万4千円を専決処分、承認を求める",
+      "summary": "議会を招集する時間的余裕がないとして令和6年10月3日に専決処分した一般会計補正予算（第5号）の承認を求めるものです。衆議院議員総選挙の執行経費1億3,543万4千円を計上し、補正後の総額は925億5,602万9千円になります。",
+      "content": "地方自治法第179条第1項の規定により、令和6年10月3日に専決処分した令和6年度草加市一般会計補正予算（第5号）について、同条第3項により議会に報告し承認を求めるものです。\n\n補正額は1億3,543万4千円で、補正後の歳入・歳出総額は925億5,602万9千円です。歳出は総務費の衆議院議員総選挙執行経費1億3,543万4千円で、歳入は衆議院議員選挙費委託金1億2,108万円（国庫支出金）と財政調整基金繰入金1,435万4千円です。"
+    },
+    {
       "id": "soka-2024-11-rinji1-bill-86-normal",
       "bill_id": "soka-2024-11-rinji1-bill-86",
       "difficulty_level": "normal",
@@ -6920,12 +8182,100 @@
       "content": "補正額は487万3千円で、補正後の歳入・歳出総額は925億6,090万2千円です。\n\n歳出は農林水産業費の農業用水路維持管理事業（都市農業振興課）に係る用水路整備工事費487万3千円の追加で、歳入は同額を財政調整基金繰入金で賄います。"
     },
     {
+      "id": "soka-2024-11-rinji1-bill-87-normal",
+      "bill_id": "soka-2024-11-rinji1-bill-87",
+      "difficulty_level": "normal",
+      "title": "監査委員に齋藤雄二氏を選任、関一幸氏の退職に伴う後任",
+      "summary": "監査委員・関一幸氏の退職に伴い、新たに齋藤雄二氏を監査委員に選任するため、地方自治法第196条第1項の規定により議会の同意を求めるものです。",
+      "content": "監査委員関一幸氏が退職したため、新たに齋藤雄二氏を監査委員に選任しようとするものです。選任には地方自治法第196条第1項の規定により議会の同意が必要で、令和6年11月1日に提出されました。\n\n審議結果一覧では、当事者である議員は除斥として表決に加わらなかったことが注記されています。"
+    },
+    {
       "id": "soka-2024-11-rinji1-iinkai-5-normal",
       "bill_id": "soka-2024-11-rinji1-iinkai-5",
       "difficulty_level": "normal",
       "title": "議会運営委員会の委員定数を9人から10人へ",
       "summary": "議会運営委員会の委員の定数を9人から10人に改める条例改正で、公布の日から施行します。議会運営委員会が提出しました。",
       "content": "草加市議会委員会条例第4条第2項を改正し、議会運営委員会の委員の定数を9人から10人に改めるものです。提案理由は「諸般の事情により、議会運営委員会の委員の定数を改める必要を認めた」とされています。\n\n地方自治法第109条第6項及び草加市議会会議規則第14条第2項の規定により、議会運営委員会（委員長・石川祐一氏）が令和6年11月1日に提出し、公布の日から施行します。"
+    },
+    {
+      "id": "soka-2024-09-bill-61-normal",
+      "bill_id": "soka-2024-09-bill-61",
+      "difficulty_level": "normal",
+      "title": "一般会計決算、差引残額5,170,222,191円",
+      "summary": "令和5年度の一般会計は歳入94,062,339,142円、歳出88,892,116,951円で、歳入歳出差引残額は5,170,222,191円でした。",
+      "content": "予算現額97,873,487,680円に対し、収入済額94,062,339,142円、支出済額88,892,116,951円でした。\n\n監査委員の意見を付けて議会の認定に付され、議会はこの決算を認定しました。"
+    },
+    {
+      "id": "soka-2024-09-bill-62-normal",
+      "bill_id": "soka-2024-09-bill-62",
+      "difficulty_level": "normal",
+      "title": "新田西部区画整理決算、差引残額16,957,020円",
+      "summary": "令和5年度の新田西部区画整理は歳入88,779,286円、歳出71,822,266円で、歳入歳出差引残額は16,957,020円でした。",
+      "content": "予算現額69,421,000円を上回る歳入がありました。\n\n監査委員の意見を付けて議会の認定に付され、議会はこの決算を認定しました。"
+    },
+    {
+      "id": "soka-2024-09-bill-63-normal",
+      "bill_id": "soka-2024-09-bill-63",
+      "difficulty_level": "normal",
+      "title": "駐車場事業決算、差引残額124,941,740円",
+      "summary": "令和5年度の駐車場事業は歳入287,570,422円、歳出162,628,682円で、歳入歳出差引残額は124,941,740円でした。",
+      "content": "予算現額263,672,000円に対し、歳出は162,628,682円にとどまりました。\n\n監査委員の意見を付けて議会の認定に付され、議会はこの決算を認定しました。"
+    },
+    {
+      "id": "soka-2024-09-bill-64-normal",
+      "bill_id": "soka-2024-09-bill-64",
+      "difficulty_level": "normal",
+      "title": "新田駅西口区画整理決算、差引残額537,641,372円",
+      "summary": "令和5年度の新田駅西口区画整理は歳入1,745,770,876円、歳出1,208,129,504円で、歳入歳出差引残額は537,641,372円でした。",
+      "content": "予算現額2,103,444,000円に対し、歳入・歳出とも下回りました。\n\n監査委員の意見を付けて議会の認定に付され、議会はこの決算を認定しました。"
+    },
+    {
+      "id": "soka-2024-09-bill-65-normal",
+      "bill_id": "soka-2024-09-bill-65",
+      "difficulty_level": "normal",
+      "title": "国民健康保険決算、差引残額23,680,579円",
+      "summary": "令和5年度の国民健康保険は歳入22,254,563,135円、歳出22,230,882,556円で、歳入歳出差引残額は23,680,579円でした。",
+      "content": "予算現額23,018,727,000円に対し、歳入22,254,563,135円、歳出22,230,882,556円でした。\n\n監査委員の意見を付けて議会の認定に付され、議会はこの決算を認定しました。"
+    },
+    {
+      "id": "soka-2024-09-bill-66-normal",
+      "bill_id": "soka-2024-09-bill-66",
+      "difficulty_level": "normal",
+      "title": "介護保険決算、差引残額373,493,974円",
+      "summary": "令和5年度の介護保険は歳入18,411,024,063円、歳出18,037,530,089円で、歳入歳出差引残額は373,493,974円でした。",
+      "content": "予算現額19,121,433,000円に対し、歳入18,411,024,063円、歳出18,037,530,089円でした。\n\n監査委員の意見を付けて議会の認定に付され、議会はこの決算を認定しました。"
+    },
+    {
+      "id": "soka-2024-09-bill-67-normal",
+      "bill_id": "soka-2024-09-bill-67",
+      "difficulty_level": "normal",
+      "title": "後期高齢者医療決算、差引残額15,386,308円",
+      "summary": "令和5年度の後期高齢者医療は歳入3,341,053,796円、歳出3,325,667,488円で、歳入歳出差引残額は15,386,308円でした。",
+      "content": "予算現額3,524,130,000円に対し、歳入3,341,053,796円、歳出3,325,667,488円でした。\n\n監査委員の意見を付けて議会の認定に付され、議会はこの決算を認定しました。"
+    },
+    {
+      "id": "soka-2024-09-bill-68-normal",
+      "bill_id": "soka-2024-09-bill-68",
+      "difficulty_level": "normal",
+      "title": "水道事業決算、純利益2億6,669万円",
+      "summary": "総事業収益42億5,577万9,602円、総事業費用39億8,909万4,066円で、純利益は2億6,668万5,536円でした。",
+      "content": "年度末の給水人口は25万1,521人、給水戸数は12万8,555戸で、総配水量は2,567万8,838立方メートルでした。給水収益は35億8,678万3,824円で前年度比676万4,234円の減収でしたが、総事業収益は前年度比6,721万4,404円増の42億5,577万9,602円、総事業費用は39億8,909万4,066円で、純利益2億6,668万5,536円を計上しました。\n\n経常収支比率は106.71％で100％を上回る一方、料金回収率は97.30％で100％を下回りました。議会は決算を認定しました。"
+    },
+    {
+      "id": "soka-2024-09-bill-69-normal",
+      "bill_id": "soka-2024-09-bill-69",
+      "difficulty_level": "normal",
+      "title": "市立病院決算、純損失7億4,938万円",
+      "summary": "総事業収益12,884,178千円、総事業費用13,633,559千円で、当年度純損失は749,381千円でした。",
+      "content": "入院延患者数は93,646人（前年度比4,105人増）、外来延患者数は201,542人（同2,561人増）でした。総事業収益は12,884,178千円で、新型コロナウイルス感染症対応などの補助金が1,709,025千円（86.1％）減少したことなどにより前年度比1,676,065千円減となりました。総事業費用は給与費の増加などで13,633,559千円となり、純損失749,381千円を計上しました。\n\n経常収支比率は前年度比13.7ポイント減の95.7％、病床利用率は同2.7ポイント増の67.3％でした。議会は決算を認定しました。"
+    },
+    {
+      "id": "soka-2024-09-bill-70-normal",
+      "bill_id": "soka-2024-09-bill-70",
+      "difficulty_level": "normal",
+      "title": "公共下水道決算、純利益1億7,597万円",
+      "summary": "総事業収益55億8,665万9,785円、総事業費用54億1,068万7,573円で、純利益は1億7,597万2,212円でした。",
+      "content": "年度末の水洗化人口は23万4,636人、水洗化世帯数は11万7,555戸で、総汚水量は2,776万2,652立方メートルでした。下水道使用料は24億4,492万4,227円、総事業収益は55億8,665万9,785円、総事業費用は54億1,068万7,573円で、純利益1億7,597万2,212円を計上しました。\n\n建設改良では未普及対策・浸水対策の枝線工事や管渠更生工事、耐震化工事が行われました。議会は決算を認定しました。"
     },
     {
       "id": "soka-2024-09-bill-71-normal",
@@ -7006,6 +8356,38 @@
       "title": "後期高齢者医療広域連合規約、「被保険者証」を「資格確認書等」に変更",
       "summary": "高齢者の医療の確保に関する法律の改正に伴い、広域連合規約別表第1の「被保険者証及び資格証明書」を「資格確認書等」に改めます。施行は令和6年12月2日です。",
       "content": "規約別表第1で広域連合の事務として定める「被保険者証及び資格証明書の引渡し」「同返還の受付」を、それぞれ「資格確認書等の引渡し」「資格確認書等の返還の受付」に改める所要の整備です。\n\n地方自治法第291条の11に基づく協議のため議会の議決を求めるもので、令和6年12月2日から施行します。"
+    },
+    {
+      "id": "soka-2024-09-bill-81-normal",
+      "bill_id": "soka-2024-09-bill-81",
+      "difficulty_level": "normal",
+      "title": "固定資産評価審査委員会委員に大久保啓介氏を再任",
+      "summary": "令和6年9月30日に任期満了となる固定資産評価審査委員会委員に、現委員の大久保啓介氏（司法書士・土地家屋調査士）を引き続き選任することへの同意を求めるものです。",
+      "content": "大久保啓介氏は平成24年10月から同委員を務めています。地方税法第423条第3項に基づき議会の同意を求める人事案件で、議会は同意しました。"
+    },
+    {
+      "id": "soka-2024-09-bill-82-normal",
+      "bill_id": "soka-2024-09-bill-82",
+      "difficulty_level": "normal",
+      "title": "人権擁護委員に若山新二郎氏を再推薦",
+      "summary": "令和6年12月31日に任期満了となる人権擁護委員に、現委員の若山新二郎氏（行政書士）を引き続き推薦することについて、議会の意見を求めるものです。",
+      "content": "若山新二郎氏は令和4年1月から人権擁護委員を務めています。人権擁護委員法第6条第3項に基づく意見聴取で、審議結果一覧の議決結果は「同意」となっています。"
+    },
+    {
+      "id": "soka-2024-09-bill-83-normal",
+      "bill_id": "soka-2024-09-bill-83",
+      "difficulty_level": "normal",
+      "title": "教育委員会委員に工藤和宏氏を任命",
+      "summary": "令和6年9月30日に任期満了となる教育委員会委員の後任として、獨協大学外国語学部英語学科准教授の工藤和宏氏を新たに任命することへの同意を求めるものです。",
+      "content": "工藤和宏氏は令和2年にマードック大学大学院教育学研究科博士課程を修了し、平成30年4月から獨協大学外国語学部英語学科准教授を務めています。地方教育行政の組織及び運営に関する法律第4条第2項に基づく同意案件で、9月19日に追加提出され、議会は同意しました。"
+    },
+    {
+      "id": "soka-2024-09-bill-84-normal",
+      "bill_id": "soka-2024-09-bill-84",
+      "difficulty_level": "normal",
+      "title": "教育委員会委員に野本竜哉氏を任命",
+      "summary": "令和6年9月30日に任期満了となる教育委員会委員の後任として、EduOps研究所を設立した野本竜哉氏を新たに任命することへの同意を求めるものです。",
+      "content": "野本竜哉氏は工学院大学大学院修士課程修了後、KDDIやZ会などに勤務し、一般社団法人iOSコンソーシアム代表理事を経て、令和6年8月にEduOps研究所を設立しました。地方教育行政の組織及び運営に関する法律第4条第2項に基づく同意案件で、9月19日に追加提出され、議会は同意しました。"
     },
     {
       "id": "soka-2024-09-iinkai-4-normal",
@@ -7096,6 +8478,22 @@
       "content": "議案書では事業報告書は「別添」とされ、提出議案及び報告の概要にも実績数値等の記載はありませんでした。"
     },
     {
+      "id": "soka-2024-06-bill-36-normal",
+      "bill_id": "soka-2024-06-bill-36",
+      "difficulty_level": "normal",
+      "title": "住民税1万円の定額減税など市税条例改正の専決処分を承認",
+      "summary": "納税義務者と扶養親族1人につき個人住民税1万円を減税する定額減税の実施や、土地の固定資産税・都市計画税の負担調整措置の令和8年度までの延長などを、令和6年3月30日に専決処分した市税条例改正です。",
+      "content": "地方税法等の一部を改正する法律（令和6年法律第4号）が令和6年3月30日に公布され一部が4月1日に施行されたため、議会招集の時間的余裕がないとして同日に専決処分され、承認が求められました。施行は令和6年4月1日（経過措置あり）です。\n\n主な内容は、(1)納税義務者及び扶養親族（配偶者含む）1人につき個人住民税1万円の定額減税（特別税額控除）、(2)土地に係る固定資産税・都市計画税の負担調整措置の適用期間を令和3〜5年度から令和6〜8年度へ延長、(3)新築認定長期優良住宅の固定資産税減額でマンション管理組合等から書類提出があれば区分所有者の申告なしでも適用、(4)特定事業所内保育施設の課税標準特例（特例割合3分の1）の廃止、(5)減免事由が明らかな場合に申請書なしで職権減免を可能とする規定の追加です。"
+    },
+    {
+      "id": "soka-2024-06-bill-37-normal",
+      "bill_id": "soka-2024-06-bill-37",
+      "difficulty_level": "normal",
+      "title": "国保税の軽減判定所得を引き上げ、105世帯に影響見込み",
+      "summary": "国民健康保険税の5割・2割軽減の判定所得で被保険者数に乗ずる額を29万円から29.5万円、53.5万円から54.5万円へ引き上げる改正を令和6年3月30日に専決処分したものです。影響見込みは105世帯・171人、約233万円とされています。",
+      "content": "地方税法施行令の一部を改正する政令（令和6年政令第136号）の公布・施行に伴い、令和6年3月30日に専決処分され、承認が求められました。令和6年4月1日から施行し、令和6年度以後の国民健康保険税に適用されます。\n\n低所得世帯の軽減措置のうち、5割軽減の基準所得は「43万円＋29万円×被保険者数」から「43万円＋29.5万円×被保険者数」へ、2割軽減は「43万円＋53.5万円×被保険者数」から「43万円＋54.5万円×被保険者数」へ見直されます。市の影響見込みは105世帯・171人、影響額約233万円（負担割合は県3/4・市1/4）です。"
+    },
+    {
       "id": "soka-2024-06-bill-38-normal",
       "bill_id": "soka-2024-06-bill-38",
       "difficulty_level": "normal",
@@ -7150,6 +8548,134 @@
       "title": "診療報酬算定方法の告示改正に合わせ国保条例の引用条文を整備",
       "summary": "条例が引用する診療報酬の算定方法（厚生労働省告示）の一部改正に伴い引用条文を整備するもので、市の概要では内容は変わらないとされ、公布の日から施行します。",
       "content": "診療報酬の算定方法（厚生労働省告示）の一部改正に伴い、草加市国民健康保険条例の条文中に引用している告示の引用条文の所要の整備を行います。概要資料には「内容は変わりません」と明記されています。施行は公布の日です。"
+    },
+    {
+      "id": "soka-2024-06-bill-45-normal",
+      "bill_id": "soka-2024-06-bill-45",
+      "difficulty_level": "normal",
+      "title": "農業委員会委員に石関博幸氏（継続）の任命へ同意",
+      "summary": "令和6年8月31日で任期満了となる農業委員会委員14名（うち1名は欠員）の後任として、継続の石関博幸氏を任命することへの同意を求める人事議案です。14件のうち継続8名・新規6名で、本件はその1件です。",
+      "content": "農業委員会等に関する法律第8条第1項の規定により、石関博幸氏を農業委員会委員に任命することについて議会の同意を求めるものです。現委員は令和6年8月31日をもって任期満了となり、後任14名（うち1名は現在欠員）について第45号から第58号まで個別に議案が提出され、本件の石関博幸氏は継続です。"
+    },
+    {
+      "id": "soka-2024-06-bill-46-normal",
+      "bill_id": "soka-2024-06-bill-46",
+      "difficulty_level": "normal",
+      "title": "農業委員会委員に井上曻氏（継続）の任命へ同意",
+      "summary": "令和6年8月31日で任期満了となる農業委員会委員14名（うち1名は欠員）の後任として、継続の井上曻氏を任命することへの同意を求める人事議案です。14件のうち継続8名・新規6名で、本件はその1件です。",
+      "content": "農業委員会等に関する法律第8条第1項の規定により、井上曻氏を農業委員会委員に任命することについて議会の同意を求めるものです。現委員は令和6年8月31日をもって任期満了となり、後任14名（うち1名は現在欠員）について第45号から第58号まで個別に議案が提出され、本件の井上曻氏は継続です。"
+    },
+    {
+      "id": "soka-2024-06-bill-47-normal",
+      "bill_id": "soka-2024-06-bill-47",
+      "difficulty_level": "normal",
+      "title": "農業委員会委員に鈴木裕介氏（継続）の任命へ同意",
+      "summary": "令和6年8月31日で任期満了となる農業委員会委員14名（うち1名は欠員）の後任として、継続の鈴木裕介氏を任命することへの同意を求める人事議案です。14件のうち継続8名・新規6名で、本件はその1件です。",
+      "content": "農業委員会等に関する法律第8条第1項の規定により、鈴木裕介氏を農業委員会委員に任命することについて議会の同意を求めるものです。現委員は令和6年8月31日をもって任期満了となり、後任14名（うち1名は現在欠員）について第45号から第58号まで個別に議案が提出され、本件の鈴木裕介氏は継続です。"
+    },
+    {
+      "id": "soka-2024-06-bill-48-normal",
+      "bill_id": "soka-2024-06-bill-48",
+      "difficulty_level": "normal",
+      "title": "農業委員会委員に田中光彦氏（継続）の任命へ同意",
+      "summary": "令和6年8月31日で任期満了となる農業委員会委員14名（うち1名は欠員）の後任として、継続の田中光彦氏を任命することへの同意を求める人事議案です。14件のうち継続8名・新規6名で、本件はその1件です。",
+      "content": "農業委員会等に関する法律第8条第1項の規定により、田中光彦氏を農業委員会委員に任命することについて議会の同意を求めるものです。現委員は令和6年8月31日をもって任期満了となり、後任14名（うち1名は現在欠員）について第45号から第58号まで個別に議案が提出され、本件の田中光彦氏は継続です。"
+    },
+    {
+      "id": "soka-2024-06-bill-49-normal",
+      "bill_id": "soka-2024-06-bill-49",
+      "difficulty_level": "normal",
+      "title": "農業委員会委員に蓮沼泰文氏（継続）の任命へ同意",
+      "summary": "令和6年8月31日で任期満了となる農業委員会委員14名（うち1名は欠員）の後任として、継続の蓮沼泰文氏を任命することへの同意を求める人事議案です。14件のうち継続8名・新規6名で、本件はその1件です。",
+      "content": "農業委員会等に関する法律第8条第1項の規定により、蓮沼泰文氏を農業委員会委員に任命することについて議会の同意を求めるものです。現委員は令和6年8月31日をもって任期満了となり、後任14名（うち1名は現在欠員）について第45号から第58号まで個別に議案が提出され、本件の蓮沼泰文氏は継続です。"
+    },
+    {
+      "id": "soka-2024-06-bill-50-normal",
+      "bill_id": "soka-2024-06-bill-50",
+      "difficulty_level": "normal",
+      "title": "農業委員会委員に横山伸夫氏（継続）の任命へ同意",
+      "summary": "令和6年8月31日で任期満了となる農業委員会委員14名（うち1名は欠員）の後任として、継続の横山伸夫氏を任命することへの同意を求める人事議案です。14件のうち継続8名・新規6名で、本件はその1件です。",
+      "content": "農業委員会等に関する法律第8条第1項の規定により、横山伸夫氏を農業委員会委員に任命することについて議会の同意を求めるものです。現委員は令和6年8月31日をもって任期満了となり、後任14名（うち1名は現在欠員）について第45号から第58号まで個別に議案が提出され、本件の横山伸夫氏は継続です。"
+    },
+    {
+      "id": "soka-2024-06-bill-51-normal",
+      "bill_id": "soka-2024-06-bill-51",
+      "difficulty_level": "normal",
+      "title": "農業委員会委員に渡邊明男氏（継続）の任命へ同意",
+      "summary": "令和6年8月31日で任期満了となる農業委員会委員14名（うち1名は欠員）の後任として、継続の渡邊明男氏を任命することへの同意を求める人事議案です。14件のうち継続8名・新規6名で、本件はその1件です。",
+      "content": "農業委員会等に関する法律第8条第1項の規定により、渡邊明男氏を農業委員会委員に任命することについて議会の同意を求めるものです。現委員は令和6年8月31日をもって任期満了となり、後任14名（うち1名は現在欠員）について第45号から第58号まで個別に議案が提出され、本件の渡邊明男氏は継続です。"
+    },
+    {
+      "id": "soka-2024-06-bill-52-normal",
+      "bill_id": "soka-2024-06-bill-52",
+      "difficulty_level": "normal",
+      "title": "農業委員会委員に土佐一仁氏（継続）の任命へ同意",
+      "summary": "令和6年8月31日で任期満了となる農業委員会委員14名（うち1名は欠員）の後任として、継続の土佐一仁氏を任命することへの同意を求める人事議案です。14件のうち継続8名・新規6名で、本件はその1件です。",
+      "content": "農業委員会等に関する法律第8条第1項の規定により、土佐一仁氏を農業委員会委員に任命することについて議会の同意を求めるものです。現委員は令和6年8月31日をもって任期満了となり、後任14名（うち1名は現在欠員）について第45号から第58号まで個別に議案が提出され、本件の土佐一仁氏は継続です。"
+    },
+    {
+      "id": "soka-2024-06-bill-53-normal",
+      "bill_id": "soka-2024-06-bill-53",
+      "difficulty_level": "normal",
+      "title": "農業委員会委員に伊藤利一氏（新規）の任命へ同意",
+      "summary": "令和6年8月31日で任期満了となる農業委員会委員14名（うち1名は欠員）の後任として、新規の伊藤利一氏を任命することへの同意を求める人事議案です。14件のうち継続8名・新規6名で、本件はその1件です。",
+      "content": "農業委員会等に関する法律第8条第1項の規定により、伊藤利一氏を農業委員会委員に任命することについて議会の同意を求めるものです。現委員は令和6年8月31日をもって任期満了となり、後任14名（うち1名は現在欠員）について第45号から第58号まで個別に議案が提出され、本件の伊藤利一氏は新規です。"
+    },
+    {
+      "id": "soka-2024-06-bill-54-normal",
+      "bill_id": "soka-2024-06-bill-54",
+      "difficulty_level": "normal",
+      "title": "農業委員会委員に植竹徹氏（新規）の任命へ同意",
+      "summary": "令和6年8月31日で任期満了となる農業委員会委員14名（うち1名は欠員）の後任として、新規の植竹徹氏を任命することへの同意を求める人事議案です。14件のうち継続8名・新規6名で、本件はその1件です。",
+      "content": "農業委員会等に関する法律第8条第1項の規定により、植竹徹氏を農業委員会委員に任命することについて議会の同意を求めるものです。現委員は令和6年8月31日をもって任期満了となり、後任14名（うち1名は現在欠員）について第45号から第58号まで個別に議案が提出され、本件の植竹徹氏は新規です。"
+    },
+    {
+      "id": "soka-2024-06-bill-55-normal",
+      "bill_id": "soka-2024-06-bill-55",
+      "difficulty_level": "normal",
+      "title": "農業委員会委員に梅村優美氏（新規）の任命へ同意",
+      "summary": "令和6年8月31日で任期満了となる農業委員会委員14名（うち1名は欠員）の後任として、新規の梅村優美氏を任命することへの同意を求める人事議案です。14件のうち継続8名・新規6名で、本件はその1件です。",
+      "content": "農業委員会等に関する法律第8条第1項の規定により、梅村優美氏を農業委員会委員に任命することについて議会の同意を求めるものです。現委員は令和6年8月31日をもって任期満了となり、後任14名（うち1名は現在欠員）について第45号から第58号まで個別に議案が提出され、本件の梅村優美氏は新規です。"
+    },
+    {
+      "id": "soka-2024-06-bill-56-normal",
+      "bill_id": "soka-2024-06-bill-56",
+      "difficulty_level": "normal",
+      "title": "農業委員会委員に篠宮尚義氏（新規）の任命へ同意",
+      "summary": "令和6年8月31日で任期満了となる農業委員会委員14名（うち1名は欠員）の後任として、新規の篠宮尚義氏を任命することへの同意を求める人事議案です。14件のうち継続8名・新規6名で、本件はその1件です。",
+      "content": "農業委員会等に関する法律第8条第1項の規定により、篠宮尚義氏を農業委員会委員に任命することについて議会の同意を求めるものです。現委員は令和6年8月31日をもって任期満了となり、後任14名（うち1名は現在欠員）について第45号から第58号まで個別に議案が提出され、本件の篠宮尚義氏は新規です。"
+    },
+    {
+      "id": "soka-2024-06-bill-57-normal",
+      "bill_id": "soka-2024-06-bill-57",
+      "difficulty_level": "normal",
+      "title": "農業委員会委員に髙橋今日子氏（新規）の任命へ同意",
+      "summary": "令和6年8月31日で任期満了となる農業委員会委員14名（うち1名は欠員）の後任として、新規の髙橋今日子氏を任命することへの同意を求める人事議案です。14件のうち継続8名・新規6名で、本件はその1件です。",
+      "content": "農業委員会等に関する法律第8条第1項の規定により、髙橋今日子氏を農業委員会委員に任命することについて議会の同意を求めるものです。現委員は令和6年8月31日をもって任期満了となり、後任14名（うち1名は現在欠員）について第45号から第58号まで個別に議案が提出され、本件の髙橋今日子氏は新規です。"
+    },
+    {
+      "id": "soka-2024-06-bill-58-normal",
+      "bill_id": "soka-2024-06-bill-58",
+      "difficulty_level": "normal",
+      "title": "農業委員会委員に豊田修由氏（新規）の任命へ同意",
+      "summary": "令和6年8月31日で任期満了となる農業委員会委員14名（うち1名は欠員）の後任として、新規の豊田修由氏を任命することへの同意を求める人事議案です。14件のうち継続8名・新規6名で、本件はその1件です。",
+      "content": "農業委員会等に関する法律第8条第1項の規定により、豊田修由氏を農業委員会委員に任命することについて議会の同意を求めるものです。現委員は令和6年8月31日をもって任期満了となり、後任14名（うち1名は現在欠員）について第45号から第58号まで個別に議案が提出され、本件の豊田修由氏は新規です。"
+    },
+    {
+      "id": "soka-2024-06-bill-59-normal",
+      "bill_id": "soka-2024-06-bill-59",
+      "difficulty_level": "normal",
+      "title": "人権擁護委員に谷古宇孝氏（継続）の推薦へ意見を求める",
+      "summary": "令和6年9月30日で任期満了となる人権擁護委員2名の後任として、継続の谷古宇孝氏を推薦することについて議会の意見を求める人事議案で、議決結果は「同意」でした。",
+      "content": "人権擁護委員法第6条第3項の規定により、谷古宇孝氏を人権擁護委員に推薦することについて議会の意見を求めるものです。現委員2名は令和6年9月30日をもって任期満了となり、後任として谷古宇孝氏と冨岡綾子氏（いずれも継続）が第59号・第60号として個別に提出されました。本件は谷古宇孝氏分です。"
+    },
+    {
+      "id": "soka-2024-06-bill-60-normal",
+      "bill_id": "soka-2024-06-bill-60",
+      "difficulty_level": "normal",
+      "title": "人権擁護委員に冨岡綾子氏（継続）の推薦へ意見を求める",
+      "summary": "令和6年9月30日で任期満了となる人権擁護委員2名の後任として、継続の冨岡綾子氏を推薦することについて議会の意見を求める人事議案で、議決結果は「同意」でした。",
+      "content": "人権擁護委員法第6条第3項の規定により、冨岡綾子氏を人権擁護委員に推薦することについて議会の意見を求めるものです。現委員2名は令和6年9月30日をもって任期満了となり、後任として谷古宇孝氏と冨岡綾子氏（いずれも継続）が第59号・第60号として個別に提出されました。本件は冨岡綾子氏分です。"
     },
     {
       "id": "soka-2024-06-gi-5-normal",
@@ -7560,6 +9086,14 @@
       "content": "地方自治法第244条の3に基づく公の施設の区域外設置協議。公園での行為制限・罰則・占用等は足立区立公園条例に基づき、整備・維持管理費用は足立区負担で草加市の費用負担はない。施設は園路兼河川管理通路、排水施設、高木植栽など。"
     },
     {
+      "id": "soka-2024-02-bill-32-normal",
+      "bill_id": "soka-2024-02-bill-32",
+      "difficulty_level": "normal",
+      "title": "教育長・山本好一郎氏の再任に同意",
+      "summary": "令和6年3月31日で任期満了となる教育長山本好一郎氏を引き続き任命することに議会が同意した。委員会付託を省略し3月6日に上程、3月21日に同意。",
+      "content": "地方教育行政の組織及び運営に関する法律第4条第1項に基づく同意人事。議決原文は「同意」で、Liteに同意専用のstatus値がないためstatusは空欄とし統合側判断とする。"
+    },
+    {
       "id": "soka-2024-02-bill-33-normal",
       "bill_id": "soka-2024-02-bill-33",
       "difficulty_level": "normal",
@@ -7856,6 +9390,30 @@
       "content": "認定の理由は、道路整備に関わる用地買収のため（市道1055号線ほか2路線）、県道から路線の引継ぎを受けるため（市道1057号線）、寄附を受けたため（市道11677号線ほか20路線）、路線延長のため（市道11635号線ほか2路線）で、合計28路線・3,049.96mです。"
     },
     {
+      "id": "soka-2023-12-bill-102-normal",
+      "bill_id": "soka-2023-12-bill-102",
+      "difficulty_level": "normal",
+      "title": "教育委員会委員に谷脇純子氏を新たに任命",
+      "summary": "令和5年12月31日で任期満了となる教育委員会委員の後任として、谷脇純子氏を新たに任命することへの同意を求めるもので、12月25日に同意されました。",
+      "content": "令和5年12月31日をもって任期満了となる教育委員会委員の後任として、新たに谷脇純子（たにわきじゅんこ）氏を教育委員会委員に任命するため、地方教育行政の組織及び運営に関する法律第4条第2項の規定により議会の同意を求めるものです。"
+    },
+    {
+      "id": "soka-2023-12-bill-103-normal",
+      "bill_id": "soka-2023-12-bill-103",
+      "difficulty_level": "normal",
+      "title": "公平委員会委員・土田将司氏を引き続き選任",
+      "summary": "令和6年1月16日で任期満了となる公平委員会委員の土田将司氏を引き続き選任することへの同意を求めるもので、全員賛成で同意されました。",
+      "content": "公平委員会委員・土田将司（つちだまさし）氏は令和6年1月16日をもって任期満了となるため、引き続き同氏を公平委員会委員に選任すべく、地方公務員法第9条の2第2項の規定により議会の同意を求めるものです。"
+    },
+    {
+      "id": "soka-2023-12-bill-104-normal",
+      "bill_id": "soka-2023-12-bill-104",
+      "difficulty_level": "normal",
+      "title": "人権擁護委員・河内紀恵氏を引き続き推薦",
+      "summary": "令和6年3月31日で任期満了となる人権擁護委員の河内紀恵氏を引き続き推薦することへの意見を求めるもので、全員賛成で同意されました。",
+      "content": "人権擁護委員・河内紀恵（かわうちのりえ）氏は令和6年3月31日をもって任期満了となるため、引き続き同氏を人権擁護委員に推薦すべく、人権擁護委員法第6条第3項の規定により議会の意見を求めるものです。議決結果は「同意」でした。"
+    },
+    {
       "id": "soka-2023-12-bill-105-normal",
       "bill_id": "soka-2023-12-bill-105",
       "difficulty_level": "normal",
@@ -7934,6 +9492,94 @@
       "title": "花栗南小学校で児童のスコップが車両を損傷、賠償3万9,600円を専決処分で報告",
       "summary": "令和5年7月4日、花栗南小学校の授業で畑を耕していた児童が落としたスコップが隣に駐車中の自動車に接触して損傷した事故について、市が過失10割で39,600円の損害賠償を専決処分したことの報告です。保険で全額補填されます。",
       "content": "令和5年7月4日午前10時25分頃、草加市花栗四丁目3番1号の草加市立花栗南小学校で、授業中の活動として敷地内の畑を耕していた児童が手に持っていたスコップを誤って落とし、畑の隣に駐車中の自動車に接触して車両を損傷しました。\n\n損害賠償の額は39,600円（物件損害賠償）で、過失割合は市10割、全国市長会学校災害賠償補償保険により全額補填されます。専決処分日は令和5年10月27日で、12月7日に報告されました。"
+    },
+    {
+      "id": "soka-2023-11-rinji3-bill-79-normal",
+      "bill_id": "soka-2023-11-rinji3-bill-79",
+      "difficulty_level": "normal",
+      "title": "監査委員に市議会議員の関一幸氏を選任、佐藤憲和氏の退職に伴う交代",
+      "summary": "市議会議員の中から選任されていた監査委員・佐藤憲和氏から退職の申し出があり承認されたため、新たに関一幸氏を監査委員に選任することへの同意を求めるものです。関議員は除斥のうえ、賛成多数で同意されました。",
+      "content": "市議会議員の中から選任していた監査委員の佐藤憲和氏から退職の申し出があり、市がこれを承認したため、新たに関一幸氏を監査委員に選任すべく、地方自治法第196条第1項の規定により議会の同意を求めるものです。\n\n審議に当たり、地方自治法第117条の規定により当事者である関一幸議員は退席（除斥）し、委員会付託を省略して採決が行われ、賛成多数で同意されました。審議案件概要ページにPDFはなく、議決結果PDFと会議録で確認しました。"
+    },
+    {
+      "id": "soka-2023-09-bill-51-normal",
+      "bill_id": "soka-2023-09-bill-51",
+      "difficulty_level": "normal",
+      "title": "一般会計決算は歳入1,017億円・歳出946億円",
+      "summary": "令和4年度の一般会計は歳入1,017億369万円、歳出945億6,941万円で、差引は71億3,428万円でした。市税収入は386億8,048万円です。",
+      "content": "市議会だよりNO.251（令和5年11月20日発行）の決算特集では、令和4年度一般会計の歳入を1,017億369万円、歳出を945億6,941万円と公表しています。差引71億3,428万円のうち、令和5年度一般会計補正予算（第5号）では繰越金47億5,413万円が歳入に計上されました。\n\n市の財政状況資料では、令和4年度の市税収入は386億8,048万円（市民税個人164億3,810万円など）とされています。決算は令和5年9月定例会で認定されました。"
+    },
+    {
+      "id": "soka-2023-09-bill-52-normal",
+      "bill_id": "soka-2023-09-bill-52",
+      "difficulty_level": "normal",
+      "title": "新田西部土地区画整理の特別会計決算を認定",
+      "summary": "新田西部土地区画整理事業の特別会計決算です。令和5年度補正では前年度繰越金1,420万7千円を計上し、一般会計繰入金を同額減らしました。",
+      "content": "新田西部土地区画整理事業を扱う特別会計の令和4年度決算です。翌年度の令和5年度特別会計補正予算（第1号）では、繰越金1,420万7千円を歳入に追加し、一般会計繰入金を同額減額して総額6,942万1千円を維持しています。\n\n議案の概要PDFには決算額そのものの記載がなく、歳入・歳出の総額は確認できませんでした。決算は認定されました。"
+    },
+    {
+      "id": "soka-2023-09-bill-53-normal",
+      "bill_id": "soka-2023-09-bill-53",
+      "difficulty_level": "normal",
+      "title": "駐車場事業特別会計決算を認定",
+      "summary": "シティパーキングアコスなど駐車場事業の特別会計決算です。令和5年9月定例会で認定されました。",
+      "content": "駐車場事業特別会計の令和4年度歳入歳出決算です。同じ定例会では、シティパーキングアコスの受変電設備等改修工事（1億7,600万円）の契約議案も可決されています。\n\n議案の概要PDFには決算額そのものの記載がなく、歳入・歳出の総額は確認できませんでした。決算は認定されました。"
+    },
+    {
+      "id": "soka-2023-09-bill-54-normal",
+      "bill_id": "soka-2023-09-bill-54",
+      "difficulty_level": "normal",
+      "title": "新田駅西口土地区画整理の特別会計決算を認定",
+      "summary": "新田駅西口土地区画整理事業の特別会計決算です。令和5年度補正では前年度繰越金1億4,025万9千円を計上しました。",
+      "content": "新田駅西口土地区画整理事業を扱う特別会計の令和4年度決算です。翌年度の令和5年度特別会計補正予算（第1号）では、繰越金1億4,025万9千円を歳入に追加し、一般会計繰入金を同額減額して総額17億6,229万7千円を維持しています。\n\n議案の概要PDFには決算額そのものの記載がなく、歳入・歳出の総額は確認できませんでした。決算は認定されました。"
+    },
+    {
+      "id": "soka-2023-09-bill-55-normal",
+      "bill_id": "soka-2023-09-bill-55",
+      "difficulty_level": "normal",
+      "title": "国民健康保険特別会計決算を認定",
+      "summary": "国民健康保険特別会計の令和4年度決算です。令和5年度補正では繰越金1,638万7千円が歳入に追加されました。",
+      "content": "国民健康保険を扱う特別会計の令和4年度決算です。翌年度の令和5年度補正予算（第1号）では繰越金1,638万7千円を計上し、県への国民健康保険事業費納付金の確定に伴う増減などと合わせて総額228億6,988万6千円としています。\n\n議案の概要PDFには決算額そのものの記載がなく、歳入・歳出の総額は確認できませんでした。決算は認定されました。"
+    },
+    {
+      "id": "soka-2023-09-bill-56-normal",
+      "bill_id": "soka-2023-09-bill-56",
+      "difficulty_level": "normal",
+      "title": "介護保険特別会計決算を認定",
+      "summary": "介護保険特別会計の令和4年度決算です。令和5年度補正では繰越金3億6,557万4千円が計上されました。",
+      "content": "介護保険を扱う特別会計の令和4年度決算です。翌年度の令和5年度補正予算（第1号）では繰越金3億6,557万4千円を歳入に計上し、国・県等への償還金3億4,548万9千円などを歳出に追加しています。\n\n議案の概要PDFには決算額そのものの記載がなく、歳入・歳出の総額は確認できませんでした。決算は認定されました。"
+    },
+    {
+      "id": "soka-2023-09-bill-57-normal",
+      "bill_id": "soka-2023-09-bill-57",
+      "difficulty_level": "normal",
+      "title": "後期高齢者医療特別会計決算を認定",
+      "summary": "後期高齢者医療特別会計の令和4年度決算です。令和5年度補正では繰越金2,260万9千円が計上されました。",
+      "content": "後期高齢者医療を扱う特別会計の令和4年度決算です。翌年度の令和5年度補正予算（第1号）では繰越金2,260万9千円を歳入に計上し、後期高齢者医療広域連合納付金811万2千円を歳出に追加して総額35億2,413万円としています。\n\n議案の概要PDFには決算額そのものの記載がなく、歳入・歳出の総額は確認できませんでした。決算は認定されました。"
+    },
+    {
+      "id": "soka-2023-09-bill-58-normal",
+      "bill_id": "soka-2023-09-bill-58",
+      "difficulty_level": "normal",
+      "title": "水道事業決算を認定、資金不足比率は「－」",
+      "summary": "水道事業の令和4年度決算です。資金不足比率は「－」で、資金の不足はありませんでした。",
+      "content": "水道事業会計の令和4年度決算です。埼玉県が公表した令和4年度決算に基づく資金不足比率では、草加市水道事業会計は「－」と表示され、資金不足は生じていません。同じ定例会で第25号報告として資金不足比率も報告されました。\n\n議案の概要PDFには収益・費用等の決算額の記載がなく、純利益等の額は確認できませんでした。決算は認定されました。"
+    },
+    {
+      "id": "soka-2023-09-bill-59-normal",
+      "bill_id": "soka-2023-09-bill-59",
+      "difficulty_level": "normal",
+      "title": "市立病院事業決算を認定、資金不足比率は「－」",
+      "summary": "市立病院事業の令和4年度決算です。資金不足比率は「－」で、資金の不足はありませんでした。",
+      "content": "市立病院事業会計の令和4年度決算です。埼玉県が公表した令和4年度決算に基づく資金不足比率では、草加市立病院事業会計は「－」と表示され、資金不足は生じていません。同じ定例会で第26号報告として資金不足比率も報告されました。\n\n議案の概要PDFには収益・費用等の決算額の記載がなく、純損益等の額は確認できませんでした。決算は認定されました。"
+    },
+    {
+      "id": "soka-2023-09-bill-60-normal",
+      "bill_id": "soka-2023-09-bill-60",
+      "difficulty_level": "normal",
+      "title": "公共下水道事業決算を認定、資金不足比率は「－」",
+      "summary": "公共下水道事業の令和4年度決算です。資金不足比率は「－」で、資金の不足はありませんでした。",
+      "content": "公共下水道事業会計の令和4年度決算です。埼玉県が公表した令和4年度決算に基づく資金不足比率では、草加市公共下水道事業会計は「－」と表示され、資金不足は生じていません。同じ定例会で第29号報告として資金不足比率も報告されました。\n\n議案の概要PDFには収益・費用等の決算額の記載がなく、純損益等の額は確認できませんでした。決算は認定されました。"
     },
     {
       "id": "soka-2023-09-bill-62-normal",
@@ -8264,6 +9910,46 @@
       "content": "解体建物のうち石綿を含有した断熱材が接着している屋根材の切断作業で、石綿の飛散防止対策を強化することに伴い工事費が増額となったため、請負契約を変更するものです。\n\n原契約金額1億8,949万7千円に2,786万3千円を加え、変更後の契約金額は2億1,736万円です。契約の相手方は株式会社彩光建設と株式会社はじめ工業による彩光・はじめ特定建設工事共同企業体です。"
     },
     {
+      "id": "soka-2023-06-bill-43-normal",
+      "bill_id": "soka-2023-06-bill-43",
+      "difficulty_level": "normal",
+      "title": "不当要求行為等・公益通報委員会委員に柳重雄氏を委嘱",
+      "summary": "柳重雄氏を不当要求行為等・公益通報委員会委員に委嘱するため、草加市政における公正な職務執行の確保に関する条例第3条第3項に基づき議会の同意を求める人事案件です。",
+      "content": "現委員で令和5年6月30日に任期満了となるため、引き続き委嘱するものです。草加市政における公正な職務執行の確保に関する条例第3条第3項の規定により、議会の同意が求められました。"
+    },
+    {
+      "id": "soka-2023-06-bill-44-normal",
+      "bill_id": "soka-2023-06-bill-44",
+      "difficulty_level": "normal",
+      "title": "不当要求行為等・公益通報委員会委員に大木健司氏を委嘱",
+      "summary": "大木健司氏を不当要求行為等・公益通報委員会委員に委嘱するため、草加市政における公正な職務執行の確保に関する条例第3条第3項に基づき議会の同意を求める人事案件です。",
+      "content": "現委員で令和5年6月30日に任期満了となるため、引き続き委嘱するものです。草加市政における公正な職務執行の確保に関する条例第3条第3項の規定により、議会の同意が求められました。"
+    },
+    {
+      "id": "soka-2023-06-bill-45-normal",
+      "bill_id": "soka-2023-06-bill-45",
+      "difficulty_level": "normal",
+      "title": "不当要求行為等・公益通報委員会委員に冨永大右氏を委嘱",
+      "summary": "冨永大右氏を不当要求行為等・公益通報委員会委員に委嘱するため、草加市政における公正な職務執行の確保に関する条例第3条第3項に基づき議会の同意を求める人事案件です。",
+      "content": "令和5年6月30日に任期満了となる現委員の後任として、新たに委嘱するものです。草加市政における公正な職務執行の確保に関する条例第3条第3項の規定により、議会の同意が求められました。"
+    },
+    {
+      "id": "soka-2023-06-bill-46-normal",
+      "bill_id": "soka-2023-06-bill-46",
+      "difficulty_level": "normal",
+      "title": "人権擁護委員に加藤由美子氏を引き続き推薦",
+      "summary": "令和5年9月30日に任期満了となる人権擁護委員加藤由美子氏を引き続き推薦するため、人権擁護委員法第6条第3項に基づき議会の意見を求める人事案件です。",
+      "content": "現委員の加藤由美子氏は令和5年9月30日をもって任期満了となるため、引き続き人権擁護委員に推薦するものです。人権擁護委員法第6条第3項の規定により議会の意見が求められ、議決結果は同意でした。"
+    },
+    {
+      "id": "soka-2023-06-bill-47-normal",
+      "bill_id": "soka-2023-06-bill-47",
+      "difficulty_level": "normal",
+      "title": "人権擁護委員に舩戸姿子氏を引き続き推薦",
+      "summary": "令和5年9月30日に任期満了となる人権擁護委員舩戸姿子氏を引き続き推薦するため、人権擁護委員法第6条第3項に基づき議会の意見を求める人事案件です。",
+      "content": "現委員の舩戸姿子氏は令和5年9月30日をもって任期満了となるため、引き続き人権擁護委員に推薦するものです。人権擁護委員法第6条第3項の規定により議会の意見が求められ、議決結果は同意でした。"
+    },
+    {
       "id": "soka-2023-06-bill-48-normal",
       "bill_id": "soka-2023-06-bill-48",
       "difficulty_level": "normal",
@@ -8440,6 +10126,22 @@
       "content": "公益財団法人草加市文化協会の令和4年度の事業報告書と決算書を議会に提出する報告です。\n\n提出年月日は令和5年6月1日です。金額等の明細は議案の概要PDFには掲載されていません。"
     },
     {
+      "id": "soka-2023-04-rinji2-bill-31-normal",
+      "bill_id": "soka-2023-04-rinji2-bill-31",
+      "difficulty_level": "normal",
+      "title": "市税条例の引用項ずれを直す専決処分を承認",
+      "summary": "地方税法附則第15条第4項の削除で生じた引用条文の項ずれを整える条例改正で、令和5年3月31日に専決処分され、4月1日から施行されました。引用する内容自体に変更はなく、税負担への影響はありません。",
+      "content": "地方税法等の一部改正で地方税法附則第15条第4項が削除され、以後の項が繰り上げられたため、同条を引用する市税条例の条文に項ずれが生じました。これを整えるため令和5年3月31日に専決処分で条例を改正し、4月1日に施行しました。\n\n項ずれの解消のみで引用内容に変更はないため、条例改正による影響はないとされています。臨時会ではこの専決処分の承認が求められました。"
+    },
+    {
+      "id": "soka-2023-04-rinji2-bill-32-normal",
+      "bill_id": "soka-2023-04-rinji2-bill-32",
+      "difficulty_level": "normal",
+      "title": "国保税の軽減判定所得を引き上げ、166世帯が新たに対象見込み",
+      "summary": "国民健康保険税の5割軽減の判定所得を「43万円＋29万円×被保険者数」、2割軽減を「43万円＋53.5万円×被保険者数」に引き上げる専決処分の承認です。新たに5割軽減73世帯・2割軽減93世帯が対象となり、軽減額は約322万円増える見込みです。",
+      "content": "地方税法施行令の一部改正に伴い、低所得世帯の国民健康保険税（被保険者均等割額）の軽減判定所得を見直しました。5割軽減は基礎控除43万円に加える額が被保険者1人当たり28.5万円から29万円へ、2割軽減は52万円から53.5万円へ引き上げられました。あわせて、非自発的失業者に係る申告時の提示書類として雇用保険受給資格通知を明記するなど条文を整えています。\n\n令和5年3月31日に専決処分され、4月1日施行、令和5年度以後の国保税に適用されます。影響は5割軽減対象が73世帯（118人）、2割軽減対象が93世帯（138人）増え、軽減額は約322万円の増（うち市負担約80万円）で、軽減分の4分の3は県、4分の1は市が負担します。"
+    },
+    {
       "id": "soka-2023-04-rinji2-bill-33-normal",
       "bill_id": "soka-2023-04-rinji2-bill-33",
       "difficulty_level": "normal",
@@ -8454,6 +10156,14 @@
       "title": "市役所西棟の電気設備工事を2億889万円で進誠と契約",
       "summary": "新庁舎と一体利用するため西棟のレイアウトを変更する電気設備工事一式を、一般競争入札により株式会社進誠草加営業所と2億889万円で契約します。工期は契約締結日から令和6年4月30日までです。",
       "content": "市役所本庁舎西棟（高砂一丁目1番1号、鉄骨造一部鉄骨鉄筋コンクリート造・地上5階建、延床面積3,484.70㎡）のレイアウト変更に伴う電気設備工事一式の請負契約です。\n\n契約方法は一般競争入札（公告令和5年2月3日、開札3月7日）で、契約金額は2億889万円、相手方は株式会社進誠草加営業所です。工期は本契約締結の日から令和6年4月30日までとされています。"
+    },
+    {
+      "id": "soka-2023-04-rinji2-bill-35-normal",
+      "bill_id": "soka-2023-04-rinji2-bill-35",
+      "difficulty_level": "normal",
+      "title": "資産税課長の飯野光政氏を固定資産評価員に選任",
+      "summary": "新たに資産税課長の職にある飯野光政氏を固定資産評価員に選任するため、地方税法第404条第2項に基づき議会の同意を求める人事案件です。",
+      "content": "固定資産評価員は固定資産の評価に関する事務を担う職で、選任には議会の同意が必要です。今回は新たに資産税課長となった飯野光政氏を選任するもので、地方税法第404条第2項の規定により同意が求められました。"
     },
     {
       "id": "soka-2023-02-bill-2-normal",
@@ -8678,6 +10388,14 @@
       "title": "新庁舎建築工事の契約額を物価変動で7,543万8千円増額",
       "summary": "資材価格の著しい変動による物価変動精算のため、契約金額を7,402,115,600円から75,438,000円増額し、7,477,553,600円に変更します。相手方は戸田・彩光特定建設工事共同企業体です。",
       "content": "新庁舎建設工事（建築工事）について、工事着手後に資材価格に著しい変動が生じ、物価変動の精算が必要となったため、請負契約の変更契約を締結します。\n\n契約金額は原契約6,809,000,000円、第1回変更7,373,300,000円、第2回変更7,402,115,600円で、今回75,438,000円増額して7,477,553,600円とします。契約の相手方は戸田・彩光特定建設工事共同企業体（代表構成員・戸田建設株式会社関東支店、構成員・株式会社彩光建設）です。\n\n議決では反対もありましたが、原案どおり可決されました。"
+    },
+    {
+      "id": "soka-2023-02-bill-30-normal",
+      "bill_id": "soka-2023-02-bill-30",
+      "difficulty_level": "normal",
+      "title": "副市長に髙橋理絵氏を選任することに同意",
+      "summary": "令和5年3月31日で任期満了となる副市長の後任として、髙橋理絵氏を新たに副市長に選任することについて、地方自治法第162条に基づき議会の同意が求められ、同意されました。",
+      "content": "令和5年3月31日をもって任期満了となる副市長の後任として、新たに髙橋理絵氏を副市長に選任するため、地方自治法第162条の規定により議会の同意が求められました。\n\n3月23日の本会議で同意されました。"
     },
     {
       "id": "soka-2023-02-iinkai-1-normal",
