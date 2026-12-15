@@ -1,0 +1,53 @@
+{
+  "session": {
+    "id": "soka-2025-10-rinji2",
+    "slug": "soka-2025-10-rinji2",
+    "name": "令和7年第2回臨時会",
+    "start_date": "2025-10-31",
+    "end_date": "2025-10-31",
+    "council_url": "http://www.soka-shigikai.jp/g07_gian_shosai.asp?KaigiID=128"
+  },
+  "bills": [
+    {
+      "id": "soka-2025-10-rinji2-bill-80",
+      "council_session_id": "soka-2025-10-rinji2",
+      "bill_number": "議案第80号",
+      "name": "財産の取得の変更について",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg519_gian.pdf"
+    },
+    {
+      "id": "soka-2025-10-rinji2-bill-81",
+      "council_session_id": "soka-2025-10-rinji2",
+      "bill_number": "議案第81号",
+      "name": "監査委員の選任につき同意を求めることについて",
+      "status": "consented",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg520_kannsa.pdf"
+    }
+  ],
+  "general_questions": [],
+  "committee_meetings": [],
+  "bill_contents": [
+    {
+      "id": "soka-2025-10-rinji2-bill-80-normal",
+      "bill_id": "soka-2025-10-rinji2-bill-80",
+      "difficulty_level": "normal",
+      "title": "公共施設LED照明の取得価格を1,472万円増額",
+      "summary": "令和7年6月23日に議決済みのLED照明器具の取得価格を105,747,874円から120,472,151円へ、14,724,277円増額する変更です。公共施設の調査で追加購入が必要になったためで、相手方は株式会社進誠草加営業所のままです。",
+      "content": "公共施設照明の一括LED化推進事業で取得するLED照明器具について、公共施設の調査を実施したところ追加で購入する必要が生じたため、令和7年6月23日に議決を得た財産の取得を変更するものです。\n\n取得価格は変更前105,747,874円（うち消費税等9,613,443円）から変更後120,472,151円（うち消費税等10,952,013円）となり、増額は14,724,277円です。契約の相手方は株式会社進誠草加営業所（所長・坂田将大氏）です。参考資料の見積結果表では、令和7年10月2日見積りの事業全体の見積金額294,180,050円のうち、取得財産に係る額は109,520,138円とされています。\n\n令和7年10月31日の第2回臨時会で原案可決されました。"
+    },
+    {
+      "id": "soka-2025-10-rinji2-bill-81-normal",
+      "bill_id": "soka-2025-10-rinji2-bill-81",
+      "difficulty_level": "normal",
+      "title": "監査委員に松井優美子氏を選任",
+      "summary": "監査委員を退職した齋藤雄二氏の後任として、松井優美子氏を監査委員に選任することへの同意を求める人事案件です。地方自治法第196条第1項に基づき、令和7年10月31日に提出されました。",
+      "content": "監査委員の齋藤雄二氏が退職したため、新たに松井優美子氏を監査委員に選任することについて、地方自治法第196条第1項の規定により議会の同意を求めるものです。\n\n議決結果一覧では、当事者である議員は除斥され、表決に加わっていません。令和7年10月31日の第2回臨時会で同意されました。"
+    }
+  ],
+  "faction_stances": [],
+  "bill_member_stances": [],
+  "committee_meeting_topics": []
+}

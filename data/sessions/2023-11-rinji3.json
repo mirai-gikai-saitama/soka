@@ -1,0 +1,56 @@
+{
+  "session": {
+    "id": "soka-2023-11-rinji3",
+    "slug": "soka-2023-11-rinji3",
+    "name": "令和5年第3回臨時会",
+    "start_date": "2023-11-01",
+    "end_date": "2023-11-01",
+    "council_url": "http://www.soka-shigikai.jp/g07_Nittei_Kaigi.asp?KaigiID=117"
+  },
+  "bills": [
+    {
+      "id": "soka-2023-11-rinji3-bill-79",
+      "council_session_id": "soka-2023-11-rinji3",
+      "bill_number": "議案第79号",
+      "name": "監査委員の選任につき同意を求めることについて",
+      "status": "consented",
+      "publish_status": "published",
+      "discussion_summary": "質疑・討論の発言通告はなく、委員会付託を省略して直ちに採決されました。",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg359_singi1101.pdf"
+    }
+  ],
+  "general_questions": [],
+  "committee_meetings": [
+    {
+      "id": "soka-2023-11-rinji3-kensetsu-kankyo-2023-11-01",
+      "committee_slug": "kensetsu-kankyo",
+      "committee_name": "建設環境委員会",
+      "meeting_date": "2023-11-01",
+      "title": "令和5年11月臨時会（第3回） 建設環境委員会（正・副委員長の互選）",
+      "summary": "正・副委員長の互選を行いました。付託議案の審査はありません（委員会会議録）。",
+      "source_url": "http://www.soka-shigikai.jp/voices/cgi/voiweb.exe?ACT=200&KENSAKU=1&SORT=0&KTYP=0,1,2,3&KGTP=3&FYY=2023&TYY=2023&TITL=%8C%9A%90%DD%8A%C2%8B%AB&TITL_SUBT=%97%DF%98a%81@%82T%94N%81@%82P%82Q%8C%8E%81@%8C%9A%90%DD%8A%C2%8B%AB%88%CF%88%F5%89%EF%81%7C11%8C%8E01%93%FA-04%8D%86&KGNO=792&FINO=2405&HUID=371650&UNID=K_R05110111041",
+      "publish_status": "published"
+    }
+  ],
+  "bill_contents": [
+    {
+      "id": "soka-2023-11-rinji3-bill-79-normal",
+      "bill_id": "soka-2023-11-rinji3-bill-79",
+      "difficulty_level": "normal",
+      "title": "監査委員に市議会議員の関一幸氏を選任、佐藤憲和氏の退職に伴う交代",
+      "summary": "市議会議員の中から選任されていた監査委員・佐藤憲和氏から退職の申し出があり承認されたため、新たに関一幸氏を監査委員に選任することへの同意を求めるものです。関議員は除斥のうえ、賛成多数で同意されました。",
+      "content": "市議会議員の中から選任していた監査委員の佐藤憲和氏から退職の申し出があり、市がこれを承認したため、新たに関一幸氏を監査委員に選任すべく、地方自治法第196条第1項の規定により議会の同意を求めるものです。\n\n審議に当たり、地方自治法第117条の規定により当事者である関一幸議員は退席（除斥）し、委員会付託を省略して採決が行われ、賛成多数で同意されました。審議案件概要ページにPDFはなく、議決結果PDFと会議録で確認しました。"
+    }
+  ],
+  "faction_stances": [],
+  "bill_member_stances": [],
+  "committee_meeting_topics": [
+    {
+      "id": "soka-2023-11-rinji3-kensetsu-kankyo-2023-11-01-topic-1",
+      "meeting_id": "soka-2023-11-rinji3-kensetsu-kankyo-2023-11-01",
+      "title": "正・副委員長の互選について",
+      "summary": "委員の所属変更等に伴う正・副委員長の互選を行いました（委員会会議録）",
+      "topic_order": 1
+    }
+  ]
+}

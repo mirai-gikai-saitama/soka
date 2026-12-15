@@ -1,0 +1,87 @@
+{
+  "session": {
+    "id": "soka-2025-04-rinji1",
+    "slug": "soka-2025-04-rinji1",
+    "name": "令和7年第1回臨時会",
+    "start_date": "2025-04-25",
+    "end_date": "2025-04-25",
+    "council_url": "http://www.soka-shigikai.jp/g07_gian_shosai.asp?KaigiID=125"
+  },
+  "bills": [
+    {
+      "id": "soka-2025-04-rinji1-bill-40",
+      "council_session_id": "soka-2025-04-rinji1",
+      "bill_number": "議案第40号",
+      "name": "専決処分の承認を求めることについて［草加市税条例の一部を改正する条例］",
+      "status": "ratified",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg477_gian.pdf"
+    },
+    {
+      "id": "soka-2025-04-rinji1-bill-41",
+      "council_session_id": "soka-2025-04-rinji1",
+      "bill_number": "議案第41号",
+      "name": "専決処分の承認を求めることについて［草加市国民健康保険税条例の一部を改正する条例］",
+      "status": "ratified",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg477_gian.pdf"
+    },
+    {
+      "id": "soka-2025-04-rinji1-bill-42",
+      "council_session_id": "soka-2025-04-rinji1",
+      "bill_number": "議案第42号",
+      "name": "令和7年度草加市一般会計補正予算（第2号）",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg478_42_2gou.pdf"
+    },
+    {
+      "id": "soka-2025-04-rinji1-bill-43",
+      "council_session_id": "soka-2025-04-rinji1",
+      "bill_number": "議案第43号",
+      "name": "固定資産評価員の選任につき同意を求めることについて",
+      "status": "consented",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg477_gian.pdf"
+    }
+  ],
+  "general_questions": [],
+  "committee_meetings": [],
+  "bill_contents": [
+    {
+      "id": "soka-2025-04-rinji1-bill-40-normal",
+      "bill_id": "soka-2025-04-rinji1-bill-40",
+      "difficulty_level": "normal",
+      "title": "市税条例改正を専決処分、事後承認：125cc以下・出力4.0kW以下の二輪車の税率を年2,000円に",
+      "summary": "地方税法等改正法（令和7年法律第7号）の4月1日施行に合わせ市長が専決処分した市税条例改正の承認を求めるものです。総排気量125cc以下かつ最高出力4.0kW以下（50cc相当）の原動機付自転車に係る軽自動車税種別割を年額2,000円とします。",
+      "content": "地方税法及び地方税法等の一部を改正する法律の一部を改正する法律（令和7年法律第7号）が令和7年3月31日に公布され、その一部が令和7年4月1日に施行されたことに伴い、草加市税条例の一部を改正する条例の制定について地方自治法第179条第1項の規定により専決処分を行ったため、議会に報告し承認を求めるものです。\n\n主な改正内容は、(1)原動機付自転車のうち総排気量125cc以下かつ最高出力が4.0kW以下（50cc相当）のものに係る軽自動車税種別割の税率を年額2,000円（50cc原付と同額）とする二輪車の車両区分の見直し、(2)長寿命化に資する大規模修繕工事を行ったマンションに係る固定資産税の減額措置について、マンション管理組合の管理者等から必要書類の提出があり要件に該当すると認められる場合、区分所有者からの申告書提出がなくても減額措置を適用する申告手続の見直し、(3)法改正に伴う引用条文等の整備です。令和7年4月1日から施行し、経過措置があります。"
+    },
+    {
+      "id": "soka-2025-04-rinji1-bill-41-normal",
+      "bill_id": "soka-2025-04-rinji1-bill-41",
+      "difficulty_level": "normal",
+      "title": "国保税条例改正を専決処分、事後承認：低所得世帯の軽減判定所得を引き上げ",
+      "summary": "政令改正（令和7年政令第119号）の4月1日施行に合わせ市長が専決処分した国民健康保険税条例改正の承認を求めるものです。5割・2割軽減の判定所得で被保険者数に乗ずる金額を、5割軽減は29.5万円から30.5万円、2割軽減は54.5万円から56万円に引き上げます。",
+      "content": "地方税法施行令及び国有資産等所在市町村交付金法施行令の一部を改正する政令（令和7年政令第119号）が令和7年3月31日に公布され、その一部が令和7年4月1日から施行されることに伴い、草加市国民健康保険税条例の一部を改正する条例の制定について地方自治法第179条第1項の規定により専決処分を行ったため、議会に報告し承認を求めるものです。\n\n改正内容は、低所得者の国民健康保険税の軽減措置について、5割軽減及び2割軽減の対象となる世帯の軽減判定所得の算定において被保険者数に乗ずる金額を、5割軽減は30.5万円（現行29.5万円）に、2割軽減は56万円（現行54.5万円）に引き上げるものです。令和7年4月1日から施行し、令和7年度以後の年度分の国民健康保険税について適用します。"
+    },
+    {
+      "id": "soka-2025-04-rinji1-bill-42-normal",
+      "bill_id": "soka-2025-04-rinji1-bill-42",
+      "difficulty_level": "normal",
+      "title": "補正予算（第2号）784,962千円、定額減税補足給付金給付事業を新設",
+      "summary": "歳入歳出を784,962千円増やし総額92,606,281千円とする補正です。全額が国の重点支援地方交付金を財源とする定額減税補足給付金給付事業で、臨時給付費を新たに計上します。",
+      "content": "補正前の91,821,319千円に784,962千円を追加し、補正後は92,606,281千円です。歳入は国庫支出金の重点支援地方交付金784,962千円、歳出は民生費・社会福祉費の臨時給付費784,962千円で、定額減税補足給付金給付事業（福祉政策課）に充てられます。事業費の主な内訳には定額減税補足給付金処理事務委託料62,607千円を含む委託料68,717千円などがあります。"
+    },
+    {
+      "id": "soka-2025-04-rinji1-bill-43-normal",
+      "bill_id": "soka-2025-04-rinji1-bill-43",
+      "difficulty_level": "normal",
+      "title": "固定資産評価員に秋田容孝氏（資産税課長）を選任",
+      "summary": "令和7年4月7日付けで辞任の申出があった飯野光政固定資産評価員の後任として、資産税課長の職にある秋田容孝氏の選任に議会の同意を求めます。",
+      "content": "飯野光政固定資産評価員から令和7年4月7日付けで辞任の申出があったため、新たに資産税課長の職にある秋田容孝氏を固定資産評価員に選任するものです。地方税法第404条第2項の規定により、議会の同意を求めました。"
+    }
+  ],
+  "faction_stances": [],
+  "bill_member_stances": [],
+  "committee_meeting_topics": []
+}

@@ -1,0 +1,2279 @@
+{
+  "session": {
+    "id": "soka-2024-02",
+    "slug": "soka-2024-02",
+    "name": "令和6年2月定例会",
+    "start_date": "2024-02-21",
+    "end_date": "2024-03-21",
+    "council_url": "http://www.soka-shigikai.jp/g07_gian_shosai.asp?KaigiID=119"
+  },
+  "bills": [
+    {
+      "id": "soka-2024-02-bill-1",
+      "council_session_id": "soka-2024-02",
+      "bill_number": "第1号議案",
+      "name": "令和5年度草加市一般会計補正予算（第10号）",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg366_01gian.pdf"
+    },
+    {
+      "id": "soka-2024-02-bill-2",
+      "council_session_id": "soka-2024-02",
+      "bill_number": "第2号議案",
+      "name": "令和5年度草加市一般会計補正予算（第11号）",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg367_02gian.pdf"
+    },
+    {
+      "id": "soka-2024-02-bill-3",
+      "council_session_id": "soka-2024-02",
+      "bill_number": "第3号議案",
+      "name": "令和5年度草加市駐車場事業特別会計補正予算（第2号）",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg368_03gian.pdf"
+    },
+    {
+      "id": "soka-2024-02-bill-4",
+      "council_session_id": "soka-2024-02",
+      "bill_number": "第4号議案",
+      "name": "令和5年度草加都市計画事業新田駅西口土地区画整理事業特別会計補正予算（第3号）",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg369_04gian.pdf"
+    },
+    {
+      "id": "soka-2024-02-bill-5",
+      "council_session_id": "soka-2024-02",
+      "bill_number": "第5号議案",
+      "name": "令和5年度草加市国民健康保険特別会計補正予算（第2号）",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg370_05gian.pdf"
+    },
+    {
+      "id": "soka-2024-02-bill-6",
+      "council_session_id": "soka-2024-02",
+      "bill_number": "第6号議案",
+      "name": "令和5年度草加市介護保険特別会計補正予算（第3号）",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg371_06gian.pdf"
+    },
+    {
+      "id": "soka-2024-02-bill-7",
+      "council_session_id": "soka-2024-02",
+      "bill_number": "第7号議案",
+      "name": "令和6年度草加市一般会計予算",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg372_07-13gian.pdf"
+    },
+    {
+      "id": "soka-2024-02-bill-8",
+      "council_session_id": "soka-2024-02",
+      "bill_number": "第8号議案",
+      "name": "令和6年度草加都市計画新田西部土地区画整理事業特別会計予算",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg372_07-13gian.pdf"
+    },
+    {
+      "id": "soka-2024-02-bill-9",
+      "council_session_id": "soka-2024-02",
+      "bill_number": "第9号議案",
+      "name": "令和6年度草加市駐車場事業特別会計予算",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg372_07-13gian.pdf"
+    },
+    {
+      "id": "soka-2024-02-bill-10",
+      "council_session_id": "soka-2024-02",
+      "bill_number": "第10号議案",
+      "name": "令和6年度草加都市計画事業新田駅西口土地区画整理事業特別会計予算",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg372_07-13gian.pdf"
+    },
+    {
+      "id": "soka-2024-02-bill-11",
+      "council_session_id": "soka-2024-02",
+      "bill_number": "第11号議案",
+      "name": "令和6年度草加市国民健康保険特別会計予算",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg372_07-13gian.pdf"
+    },
+    {
+      "id": "soka-2024-02-bill-12",
+      "council_session_id": "soka-2024-02",
+      "bill_number": "第12号議案",
+      "name": "令和6年度草加市介護保険特別会計予算",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg372_07-13gian.pdf"
+    },
+    {
+      "id": "soka-2024-02-bill-13",
+      "council_session_id": "soka-2024-02",
+      "bill_number": "第13号議案",
+      "name": "令和6年度草加市後期高齢者医療特別会計予算",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg372_07-13gian.pdf"
+    },
+    {
+      "id": "soka-2024-02-bill-14",
+      "council_session_id": "soka-2024-02",
+      "bill_number": "第14号議案",
+      "name": "令和6年度草加市水道事業会計予算",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg375_14gian.pdf"
+    },
+    {
+      "id": "soka-2024-02-bill-15",
+      "council_session_id": "soka-2024-02",
+      "bill_number": "第15号議案",
+      "name": "令和6年度草加市立病院事業会計予算",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg376_15gian.pdf"
+    },
+    {
+      "id": "soka-2024-02-bill-16",
+      "council_session_id": "soka-2024-02",
+      "bill_number": "第16号議案",
+      "name": "令和6年度草加市公共下水道事業会計予算",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg377_16gian.pdf"
+    },
+    {
+      "id": "soka-2024-02-bill-17",
+      "council_session_id": "soka-2024-02",
+      "bill_number": "第17号議案",
+      "name": "地方自治法の一部を改正する法律の施行に伴う関係条例の整理に関する条例の制定について",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg365_00giannsyo.pdf"
+    },
+    {
+      "id": "soka-2024-02-bill-18",
+      "council_session_id": "soka-2024-02",
+      "bill_number": "第18号議案",
+      "name": "市長、副市長及び教育長の給与の特例に関する条例の制定について",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg365_00giannsyo.pdf"
+    },
+    {
+      "id": "soka-2024-02-bill-19",
+      "council_session_id": "soka-2024-02",
+      "bill_number": "第19号議案",
+      "name": "草加市開発・建築関係手数料徴収条例の一部を改正する条例の制定について",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg365_00giannsyo.pdf"
+    },
+    {
+      "id": "soka-2024-02-bill-20",
+      "council_session_id": "soka-2024-02",
+      "bill_number": "第20号議案",
+      "name": "草加市重度心身障害者医療費支給に関する条例の一部を改正する条例の制定について",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg365_00giannsyo.pdf"
+    },
+    {
+      "id": "soka-2024-02-bill-21",
+      "council_session_id": "soka-2024-02",
+      "bill_number": "第21号議案",
+      "name": "草加市介護保険条例の一部を改正する条例の制定について",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg365_00giannsyo.pdf"
+    },
+    {
+      "id": "soka-2024-02-bill-22",
+      "council_session_id": "soka-2024-02",
+      "bill_number": "第22号議案",
+      "name": "草加市指定居宅介護支援等の事業の人員及び運営に関する基準等を定める条例の一部を改正する条例の制定について",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg365_00giannsyo.pdf"
+    },
+    {
+      "id": "soka-2024-02-bill-23",
+      "council_session_id": "soka-2024-02",
+      "bill_number": "第23号議案",
+      "name": "草加市指定介護予防支援等の事業の人員及び運営並びに指定介護予防支援等に係る介護予防のための効果的な支援の方法に関する基準等を定める条例の一部を改正する条例の制定について",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg365_00giannsyo.pdf"
+    },
+    {
+      "id": "soka-2024-02-bill-24",
+      "council_session_id": "soka-2024-02",
+      "bill_number": "第24号議案",
+      "name": "草加市指定地域密着型サービスの事業の人員、設備及び運営に関する基準等を定める条例の一部を改正する条例の制定について",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg365_00giannsyo.pdf"
+    },
+    {
+      "id": "soka-2024-02-bill-25",
+      "council_session_id": "soka-2024-02",
+      "bill_number": "第25号議案",
+      "name": "草加市指定地域密着型介護予防サービスの事業の人員、設備及び運営並びに指定地域密着型介護予防サービスに係る介護予防のための効果的な支援の方法に関する基準等を定める条例の一部を改正する条例の制定について",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg365_00giannsyo.pdf"
+    },
+    {
+      "id": "soka-2024-02-bill-26",
+      "council_session_id": "soka-2024-02",
+      "bill_number": "第26号議案",
+      "name": "草加市道路占用料徴収条例の一部を改正する条例の制定について",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg365_00giannsyo.pdf"
+    },
+    {
+      "id": "soka-2024-02-bill-27",
+      "council_session_id": "soka-2024-02",
+      "bill_number": "第27号議案",
+      "name": "草加市市営住宅設置及び管理条例の一部を改正する条例の制定について",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg365_00giannsyo.pdf"
+    },
+    {
+      "id": "soka-2024-02-bill-28",
+      "council_session_id": "soka-2024-02",
+      "bill_number": "第28号議案",
+      "name": "草加市水道事業給水条例の一部を改正する条例の制定について",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg365_00giannsyo.pdf"
+    },
+    {
+      "id": "soka-2024-02-bill-29",
+      "council_session_id": "soka-2024-02",
+      "bill_number": "第29号議案",
+      "name": "草加市西棟改修工事（機械設備工事）請負契約の変更契約の締結について",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg365_00giannsyo.pdf"
+    },
+    {
+      "id": "soka-2024-02-bill-30",
+      "council_session_id": "soka-2024-02",
+      "bill_number": "第30号議案",
+      "name": "草加市西棟改修工事（電気設備工事）請負契約の変更契約の締結について",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg365_00giannsyo.pdf"
+    },
+    {
+      "id": "soka-2024-02-bill-31",
+      "council_session_id": "soka-2024-02",
+      "bill_number": "第31号議案",
+      "name": "公の施設の区域外設置に関する協議について",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg365_00giannsyo.pdf"
+    },
+    {
+      "id": "soka-2024-02-bill-32",
+      "council_session_id": "soka-2024-02",
+      "bill_number": "第32号議案",
+      "name": "教育委員会教育長の任命につき同意を求めることについて",
+      "status": "consented",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg365_00giannsyo.pdf"
+    },
+    {
+      "id": "soka-2024-02-bill-33",
+      "council_session_id": "soka-2024-02",
+      "bill_number": "第33号議案",
+      "name": "草加市立病院使用料及び手数料条例の一部を改正する条例の制定について",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg383_tuikagian.pdf"
+    },
+    {
+      "id": "soka-2024-02-bill-34",
+      "council_session_id": "soka-2024-02",
+      "bill_number": "第34号議案",
+      "name": "令和5年度草加市一般会計補正予算（第12号）",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg385_34.pdf"
+    },
+    {
+      "id": "soka-2024-02-bill-35",
+      "council_session_id": "soka-2024-02",
+      "bill_number": "第35号議案",
+      "name": "草加市税条例の一部を改正する条例の制定について",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg384_tuika2.pdf"
+    },
+    {
+      "id": "soka-2024-02-iinkai-1",
+      "council_session_id": "soka-2024-02",
+      "bill_number": "委第1号議案",
+      "name": "草加市議会委員会条例の一部を改正する条例の制定について",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg387_iinntei.pdf"
+    },
+    {
+      "id": "soka-2024-02-iinkai-2",
+      "council_session_id": "soka-2024-02",
+      "bill_number": "委第2号議案",
+      "name": "草加市議会会議規則の一部を改正する規則の制定について",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg387_iinntei.pdf"
+    },
+    {
+      "id": "soka-2024-02-iinkai-3",
+      "council_session_id": "soka-2024-02",
+      "bill_number": "委第3号議案",
+      "name": "地方の最低賃金の引き上げと格差是正を求める意見書",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg387_iinntei.pdf"
+    },
+    {
+      "id": "soka-2024-02-gi-1",
+      "council_session_id": "soka-2024-02",
+      "bill_number": "議第1号議案",
+      "name": "草加市議会政務活動費の特例に関する条例の制定について",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg388_giintei.pdf"
+    },
+    {
+      "id": "soka-2024-02-gi-2",
+      "council_session_id": "soka-2024-02",
+      "bill_number": "議第2号議案",
+      "name": "クラウドファンディング型ふるさと納税の適正な実施に関する決議",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg388_giintei.pdf"
+    },
+    {
+      "id": "soka-2024-02-gi-3",
+      "council_session_id": "soka-2024-02",
+      "bill_number": "議第3号議案",
+      "name": "若者のオーバードーズ（薬物の過剰摂取）防止対策の強化を求める意見書",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg388_giintei.pdf"
+    },
+    {
+      "id": "soka-2024-02-gi-4",
+      "council_session_id": "soka-2024-02",
+      "bill_number": "議第4号議案",
+      "name": "地方創生に貢献するサーキュラーエコノミー（循環経済）の一層の推進を求める意見書",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg388_giintei.pdf"
+    },
+    {
+      "id": "soka-2024-02-seigan-1",
+      "council_session_id": "soka-2024-02",
+      "bill_number": "請願第1号",
+      "name": "国に対して「最低賃金の引き上げと格差是正をもとめる意見書」の提出を求める請願",
+      "status": "adopted",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg386_kekkaitiran.pdf"
+    },
+    {
+      "id": "soka-2024-02-seigan-2",
+      "council_session_id": "soka-2024-02",
+      "bill_number": "請願第2号",
+      "name": "インボイス廃止を国に求める意見書を政府に送付することを求める請願書",
+      "status": "rejected",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg386_kekkaitiran.pdf"
+    },
+    {
+      "id": "soka-2024-02-hokoku-1",
+      "council_session_id": "soka-2024-02",
+      "bill_number": "第1号報告",
+      "name": "令和6年度草加市土地開発公社事業計画書及び予算書の提出について",
+      "status": "reported",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg378_1houkoku.pdf"
+    },
+    {
+      "id": "soka-2024-02-hokoku-2",
+      "council_session_id": "soka-2024-02",
+      "bill_number": "第2号報告",
+      "name": "令和6年度公益財団法人草加市スポーツ協会事業計画書の提出について",
+      "status": "reported",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg379_2houkoku.pdf"
+    },
+    {
+      "id": "soka-2024-02-hokoku-3",
+      "council_session_id": "soka-2024-02",
+      "bill_number": "第3号報告",
+      "name": "令和6年度公益財団法人草加市文化協会事業計画書の提出について",
+      "status": "reported",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg380_3houkoku.pdf"
+    }
+  ],
+  "general_questions": [
+    {
+      "id": "soka-2024-02-q-r1",
+      "council_session_id": "soka-2024-02",
+      "questioner_name": "鈴木由和",
+      "question_type": "representative",
+      "session_day": 7,
+      "question_order": 1,
+      "publish_status": "published",
+      "topics": [
+        {
+          "title": "財政調整基金と財源確保の職員提案",
+          "question_summary": "財政調整基金繰入れの取りやめ見込み額と標準財政規模に対する割合、職員から募った財源確保提案の件数・内容・採用による確保額を問うた。",
+          "answer_summary": "繰入れ取りやめは約30億円程度、令和6年度末残高は臨時財政対策債償還基金費12億円を除き約30億円で、令和5年度標準財政規模の6％と想定するとした。職員提案は87件で、ふるさと納税返礼品充実やネーミングライツ、委託料削減などにより約4億3,000万円の財源確保を見込んだと答えた。",
+          "answerer_role": "市長",
+          "answerer_name": "山川百合子"
+        },
+        {
+          "title": "構造改革と未来を切り開く施策・稼ぐ力",
+          "question_summary": "構造改革で財源を生み出せなければ未来への投資はできないのか、投資の具体的内容と金額、財源確保の目標額、任期中に稼ぐ力で生み出せる年間額を問うた。",
+          "answer_summary": "未来を切り開く施策は子育て環境整備や子どもへの投資で、こども医療費の対象年齢拡大や「こどもまんなか そうか」の取組などを挙げたが金額は示せないとした。令和7年度は歳出が歳入を約60億円上回り、基金を最大限繰り入れても約30億円の財源不足が見込まれるとし、令和6年度は新たな財源確保等で前年度当初比約4億6,000万円の増収を見込むと答えた。",
+          "answerer_role": "市長",
+          "answerer_name": "山川百合子"
+        },
+        {
+          "title": "事業の選択と事業総点検・行政評価",
+          "question_summary": "令和6年度に諦める選択をした事業と判断の経緯、令和5年度行政評価の実効性、事業総点検の体制・手法・スケジュールと外部人材を問うた。",
+          "answer_summary": "地域経営推進本部での検討を経て予算編成方針を発出し、特殊要因事業は市長・副市長が精査して選択と集中を行い、市民温水プール建設工事や西町職員住宅解体工事の実施を見送ったとした。事業総点検は3〜4月に担当部局の1次点検、総合政策部等の2次点検、必要に応じ3次点検を行い7月頃に方向性を見出し、8月に外部の意見を聞く4次点検を行うと答えた。",
+          "answerer_role": "市長",
+          "answerer_name": "山川百合子"
+        },
+        {
+          "title": "公民連携とPFI",
+          "question_summary": "公と民の持ち味と役割分担、公民連携推進室の役割・体制・モデル自治体、市外への視野、PFIを採用してこなかったことへの認識を問うた。",
+          "answer_summary": "公は信頼性と制度を定める権限、民はノウハウ・スピード・創意工夫が持ち味とした。推進室は総合政策課内に3名程度で設置し、岩手県紫波町や大阪府大東市、愛知県岡崎市などを参考事例に挙げた。PFIはその都度背景や理由があったとし、他自治体の効果や課題を検証しながら導入可能性を検討すると答えた。",
+          "answerer_role": "市長",
+          "answerer_name": "山川百合子"
+        },
+        {
+          "title": "職員の育成と職場風土・市長との連携",
+          "question_summary": "少ない職員での改革による負担増への対策、ゼネラリストとスペシャリストの育成、風通しのよい職場の実現、職員から市長への批判の声への認識、在籍年数や大局的視点不足の根拠を問うた。",
+          "answer_summary": "必要な人員確保と外部人材の協力、管理職のマネジメント強化や休暇を取りやすい働き方に努めるとした。ジョブローテーションの短期化でキャリア形成を支援し、批判の声があれば真摯に反省して対話を深めると答えた。他市と比較した在籍年数データはなく、主査級以下の事務職等で5年超在籍は約20％と示した。",
+          "answerer_role": "市長",
+          "answerer_name": "山川百合子"
+        },
+        {
+          "title": "公共施設の維持管理・更新費と各種料金・国民健康保険税",
+          "question_summary": "年間約88億円必要な施設更新・維持管理費に対する令和6年度予算額、使用料等を30年以上据え置いたとの表現や水道・下水道料金・国保税が県内で低いことの意味、国保税引上げの明言か否かを問うた。",
+          "answer_summary": "令和6年度は維持管理約51億円、更新約15億円の計約66億円を予算措置したとした。据え置きの表現は事実と危機感共有のためで、料金の県内比較は適正な受益者負担を検討する手法だとした。国保税は赤字削減と標準保険税率の両面から、令和7年度賦課に向け見直しが必要と答えた。",
+          "answerer_role": "市長",
+          "answerer_name": "山川百合子"
+        },
+        {
+          "title": "市民温水プール休止と柿木・青柳エリアグランドデザイン",
+          "question_summary": "地元還元施設である市民温水プールの休止について、継続費増額補正との整合性、関係者との合意形成の経緯、今後の展望、新屋外スポーツ施設の見通し、グランドデザインの策定プロセスとイメージを問うた。",
+          "answer_summary": "厳しい財政状況を踏まえた苦渋の決断とし、予算案上程前に地元や関係団体へ説明し地域経営推進本部で決定したとした。グランドデザインは令和6年10月頃まで基礎調査、その後検討会議を立ち上げ令和7年10月頃の策定完了を目指し、民間活力導入の可能性を追求すると答えた。",
+          "answerer_role": "市長",
+          "answerer_name": "山川百合子"
+        },
+        {
+          "title": "みんなでまちづくり自治基本条例の検証とコミュニティプラン",
+          "question_summary": "自治基本条例の最新検証結果がホームページに未掲載の理由、検証結果と事業の連動による実効性確保、所管移管の考え、コミュニティプランの今後の策定地区を問うた。",
+          "answer_summary": "ホームページ更新の遅れを謝罪し全体の更新を検証するとした。今回の検証では指摘を踏まえ、市政の進め方には改善の必要があると認めた。コミュニティプランは既策定4地区で共通テーマのプロジェクトを進め、他地区は令和7年度以降に着手すると答えた。",
+          "answerer_role": "市長",
+          "answerer_name": "山川百合子"
+        },
+        {
+          "title": "クラウドファンディング型ふるさと納税とネーミングライツ",
+          "question_summary": "図書館児童書充実のクラウドファンディング前後で図書購入費が増えるのか、民間団体支援の地域課題の決定方法と補助の仕組み、ふるさと納税・ネーミングライツの財源見込みを問うた。",
+          "answer_summary": "児童書購入費は令和5年度当初予算332万4,000円から変更はないとした。民間まちづくり活動支援は庁内審査会で採択し、補助は原則100万円以上200万円までで寄附額から募集経費を差し引いた額とし、7月以降順次開始できるよう進めるとした。財源見込みは一般ふるさと納税約2億6,000万円、企業版約2,700万円、クラウドファンディング型約790万円、ネーミングライツは希望価格どおりなら合計1,240万円と答えた。",
+          "answerer_role": "市長",
+          "answerer_name": "山川百合子"
+        },
+        {
+          "title": "地域経済の活性化と企業立地",
+          "question_summary": "市内経済団体との連携や経済対策、企業立地奨励金の対象業種の制限と周知方法を問うた。",
+          "answer_summary": "商工会議所や商店連合事業協同組合と連携し、販売促進や伴走支援、経営革新チャレンジ支援などを進めるとした。奨励金は条例に基づき製造業及び情報通信業が対象で、市・県ホームページやチラシで周知し、市内事業者の操業継続も含め企業立地を進めると答えた。",
+          "answerer_role": "市長",
+          "answerer_name": "山川百合子"
+        },
+        {
+          "title": "福祉・子育て支援",
+          "question_summary": "まるごとサポートSOKAの体制と重層的支援体制での役割、福祉プラスのまちづくり2年目の取組、手話言語条例等の成果、障がい者相談支援事業所の設置スケジュール、新型コロナワクチン定期接種、こどもまんなか条例の枠組みを問うた。",
+          "answer_summary": "まるごとサポートSOKAは令和6年6月から社協職員6人と市職員2人の8人体制とし、属性を問わない相談窓口として関係機関と連携するとした。障がい者相談支援事業所は令和7年3月仮開所、同年6月本格稼働を想定し、コロナワクチンは65歳以上等を対象に秋冬年1回の定期接種として費用助成を検討すると答えた。こどもまんなか条例は子どもの意見聴取や施策反映、効果測定などを盛り込む検討中とした。",
+          "answerer_role": "市長",
+          "answerer_name": "山川百合子"
+        },
+        {
+          "title": "公共交通・教育・市立病院・消防・市長の政治姿勢",
+          "question_summary": "パリポリくんバスの延伸検討結果と補助額、不登校・生成AI・特別支援・部活動地域移行・給食公会計化、市立病院への経費負担と産科再開、草加消防署建設と消防広域化、これまでの市政評価と「飛び出す市長」の成果、新年度をスタートの年とする意味を問うた。",
+          "answer_summary": "パリポリくんバス3路線の令和6年度補助は合計1億6,400万円を見込み、北東ルートのレイクタウン乗り入れは地域公共交通計画に位置づけ検討を続けるとした。部活動は協議会を設置し休日の地域連携を第一ステップとし、給食公会計化は準備を進めるとした。産科再開は東京医科歯科大学等へ働きかけ常勤医1名・非常勤医2名の産婦人科医師が在籍するに至ったとし、消防署は入札要件を見直して早期契約を目指すと答えた。飛び出す市長訪問は令和5年度21回実施し、総合運動場の平日放課後無料開放などにつながったとした。",
+          "answerer_role": "市長",
+          "answerer_name": "山川百合子"
+        }
+      ],
+      "questioner_party": "SOKA新政議員団",
+      "summary": "施政方針の事前送付内容からの変更を信頼関係の問題として指摘した上で、財政危機下の構造改革・事業総点検・公民連携・職員育成の具体像を問うた。あわせて市民温水プール休止と柿木・青柳エリアグランドデザイン、福祉・教育・病院・消防など各分野の施策と市長の政治姿勢を質した。",
+      "source_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/koho/Kh106%5Fgikai253%2Epdf"
+    },
+    {
+      "id": "soka-2024-02-q-r2",
+      "council_session_id": "soka-2024-02",
+      "questioner_name": "広田丈夫",
+      "question_type": "representative",
+      "session_day": 7,
+      "question_order": 2,
+      "publish_status": "published",
+      "topics": [
+        {
+          "title": "構造的課題の解決と市民温水プール",
+          "question_summary": "公共施設更新や使用料・水道料金見直しなど痛みを伴う課題に市長自ら先頭に立って取り組むのか、市民温水プール休止について地元と話し合いの場をいつ・どこで・誰が・どのように持つのかを問うた。",
+          "answer_summary": "事業総点検を行い歳入確保・歳出削減を進め、市民の理解を得るため市長自ら給料減額を提案したとした。温水プールは予算案上程前に地元や関係団体へ一時停止を説明し、地元還元施設としての位置づけを踏まえ引き続き丁寧に対応すると答えた。",
+          "answerer_role": "市長",
+          "answerer_name": "山川百合子"
+        },
+        {
+          "title": "機構改革（福祉部・健康推進部、こども家庭課、住宅政策課、公民連携推進室、窓口サービス調整室）",
+          "question_summary": "健康福祉部の分割、こども家庭課創設、住宅政策課設置、公民連携推進室新設、おくやみコーナーと窓口サービス調整室について、人員・目的・期待されるメリットと課題を問うた。",
+          "answer_summary": "福祉部は自立支援等の強化、健康推進部は保健事業と介護予防の一体的推進が図れるとした。こども家庭課は正規職員11人程度で妊娠から子育てまで切れ目ない支援を行い、住宅政策課は相談窓口を集約すると答えた。公民連携推進室は総合政策課内に3名程度、おくやみコーナーを開設し窓口の在り方やICT・AI活用による効率化を検討するとした。",
+          "answerer_role": "市長",
+          "answerer_name": "山川百合子"
+        },
+        {
+          "title": "財政運営と事業総点検",
+          "question_summary": "財政調整基金繰入金が過去最大56億円となる厳しい財政下で、経営視点のコスト意識や職員の意識変革、事業総点検の進め方を問うた。",
+          "answer_summary": "財政状況を全庁で共有し職員一人ひとりが危機感を持ち、結果を出した職員を評価するとした。事業総点検は2月14日の地域経営推進本部で趣旨と方法を共有し、3〜4月の1次点検から7月頃の方向性提示、8月の外部による4次点検を経て令和7年度以降の予算編成に反映すると答えた。",
+          "answerer_role": "市長",
+          "answerer_name": "山川百合子"
+        },
+        {
+          "title": "地域経済・リノベーションまちづくり・デジタル地域通貨",
+          "question_summary": "企業倒産増加やゼロゼロ融資返済本格化の中での中小企業対策とプレミアム付商品券、リノベーションまちづくりと企業版リノベーションスクールの成果、デジタル地域通貨導入の見解を問うた。",
+          "answer_summary": "商工団体と連携し販売促進や伴走支援、経営革新チャレンジ支援を進めるとした。企業版スクールは13社参加で12の事業提案があり、断熱を重点テーマに事業展開を後押しすると答えた。デジタル地域通貨は市内消費の囲い込み等に有益とし、商店連合事業協同組合と連携して調査研究するとした。",
+          "answerer_role": "市長",
+          "answerer_name": "山川百合子"
+        },
+        {
+          "title": "都市計画（ほこみち）と子ども施策",
+          "question_summary": "松原三丁目のほこみち占用主体と近隣商業施設との連携、子どもの権利条約の浸透、子ども医療費18歳拡大の対象者数と通知、不適切保育の説明と保育ガイドライン、子育て支援自動販売機の普及を問うた。",
+          "answer_summary": "ほこみち占用は周辺団体の理解が得られる団体等を想定し実施要綱で定めるとした。子ども医療費拡大の対象は6,409人と見込み、3月末までに受給者証を郵送し周知すると答えた。不適切保育は保護者へ説明し謝罪して一定の理解を得たとし、ガイドラインは学識経験者2名と民間・公立園長各3名の検討委員会で令和5年度末までに作成するとした。",
+          "answerer_role": "市長",
+          "answerer_name": "山川百合子"
+        },
+        {
+          "title": "防災（台風2号対応、浸水対策、避難所のTKB+W）",
+          "question_summary": "台風2号対応への反省決議を受けた意識の変化、浸水センサー・排水ポンプ・地域防災計画改定の効果、緊急流域治水プロジェクト重点5地区の場所と進め方、能登半島地震を踏まえたトイレ・キッチン・ベッド・暖房の充実を問うた。",
+          "answer_summary": "早期に災害警戒本部を立ち上げ自主避難所を開設し早めの情報発信に努めているとした。重点5地区は新田、柿木、松江・栄町、稲荷六丁目、谷塚・吉町地区で排水ポンプ・雨水管渠施設を整備すると答えた。TKB+Wの確保は重要とし、災害医療プロジェクトチームで災害関連死ゼロに向けた取組を進めているとした。",
+          "answerer_role": "市長",
+          "answerer_name": "山川百合子"
+        },
+        {
+          "title": "健康（感染症ワクチン、帯状疱疹ワクチン助成）",
+          "question_summary": "インフルエンザと新型コロナへのワクチンを含む市の対応、帯状疱疹ワクチン接種費用助成の見解を問うた。",
+          "answer_summary": "新型コロナワクチンは令和6年度から65歳以上等を対象に秋冬年1回の定期接種とし、費用助成を検討するとした。帯状疱疹ワクチンは任意接種で、国の審議会で定期接種化が議論されているため動向を注視すると答えた。",
+          "answerer_role": "市長",
+          "answerer_name": "山川百合子"
+        },
+        {
+          "title": "福祉（地域福祉計画、福祉なんでも相談、医療的ケア児、高年者の活躍）",
+          "question_summary": "地域福祉計画を独立計画とした理由と新規内容、福祉なんでも相談窓口の体制と効果、医療的ケア児支援とコーディネーターの人数・成果、映画祭・トークライブの成果、高年者の社会参加に向けた相談支援体制を問うた。",
+          "answer_summary": "地域福祉計画は上位計画として個別計画化し、重層的支援体制整備事業実施計画や再犯防止推進計画を盛り込んだとした。相談窓口は社協6人に生活支援課2人を加え輪番制で対応し、医療的ケア児等コーディネーターは令和6年2月1日現在11名と答えた。高年者の活躍はシルバー人材センター等と連携し相談支援体制の構築に努めるとした。",
+          "answerer_role": "市長",
+          "answerer_name": "山川百合子"
+        },
+        {
+          "title": "DX・空き家・公共施設包括管理",
+          "question_summary": "基幹業務システム標準化の進捗、令和6年度DXの重点テーマ、遠隔相談システムの内容、管理不全空家等への勧告の効果とお家の終活ノート、公共施設包括管理業務委託の進め方を問うた。",
+          "answer_summary": "標準化は令和6年度にデータ変換作業等を行い国・事業者と調整して進めるとした。DXはRPA利用拡大（8所属29業務、令和6年度は納税課と介護保険課に追加）とローコードツール導入を進め、遠隔相談は高齢者・子育て世代向けから段階的に導入すると答えた。包括管理は令和7年4月導入を延期し、議会の意見も聞きながら改めて検討するとした。",
+          "answerer_role": "市長",
+          "answerer_name": "山川百合子"
+        },
+        {
+          "title": "交通・広報・文化観光・スポーツ",
+          "question_summary": "地下鉄8号線延伸への取組、駅ホームドアの効果と草加駅急行線の整備状況、広報「そうか」の今後、第三次観光基本計画、音楽都市宣言30周年事業の効果、オリンピック・パラリンピックを生かしたスポーツ施策、体力アッププログラムと投力向上を問うた。",
+          "answer_summary": "地下鉄8号線は1区9市2町の期成同盟会で要望活動を継続し、草加駅急行線ホームドアは新年度中の整備完了予定と答えた。観光基本計画は四つのリーディングプロジェクトを定め、スポーツはパリ大会に合わせ本市ゆかりのアスリートと連携した取組を推進するとした。体力アッププログラムは跳躍力向上のため体の左右差を整えるトレーニングを取り入れると答えた。",
+          "answerer_role": "市長",
+          "answerer_name": "山川百合子"
+        },
+        {
+          "title": "教育（読書計画、不登校、部活動、給食費）",
+          "question_summary": "第二次子ども読書活動推進計画の見直しと教育委員会との連携、不登校対策、部活動地域移行の課題、給食食材費支援の規模と下半期対応、給食費公会計化の位置づけと今後を問うた。",
+          "answer_summary": "読書計画は発達段階に応じた読書習慣形成等を反映し、教育委員会との連携体制強化に努めるとした。不登校は校内教育支援センターのような教室設置を調査研究しオンライン支援を充実させ、部活動は協議会を設置し休日の地域連携を第一ステップとすると答えた。給食食材費は上半期に小学校1食40円・中学校48円、合計約6,400万円を補助し、公会計化は具体的な実施予定ありの自治体に該当するとした。",
+          "answerer_role": "市長",
+          "answerer_name": "山川百合子"
+        }
+      ],
+      "questioner_party": "公明党草加市議会議員団",
+      "summary": "構造的課題への市長のリーダーシップと市民温水プール休止に伴う地元との話し合いを問うた上で、機構改革、財政・経済、子ども・防災・健康・福祉、DX、交通、文化・スポーツ、教育まで幅広く施策を質した。",
+      "source_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/koho/Kh106%5Fgikai253%2Epdf"
+    },
+    {
+      "id": "soka-2024-02-q-r3",
+      "council_session_id": "soka-2024-02",
+      "questioner_name": "芝野勝利",
+      "question_type": "representative",
+      "session_day": 7,
+      "question_order": 3,
+      "publish_status": "published",
+      "topics": [
+        {
+          "title": "防災（子どもの初動訓練、備蓄の啓発、防災訓練の服装、ペット同行避難）",
+          "question_summary": "学校で様々な想定の初動訓練を行うこと、3日分の備蓄の日常的な啓発、防災訓練に私服で参加した理由、ペットとの避難の在り方への見解を問うた。",
+          "answer_summary": "避難所運営市民防災訓練は町会連合会主催で救護・簡易トイレ設営・初期消火等を行っており、指摘を踏まえ内容充実を検討するとした。備蓄はハザードマップや動画で周知し、防災訓練は見学目的でスーツ着用だったが今後はできる限り防災服で行くとした。ペット同行避難は全小・中学校・公民館・文化センターでペットスペースを確保し周知していると答えた。",
+          "answerer_role": "市長",
+          "answerer_name": "山川百合子"
+        },
+        {
+          "title": "賀詞交歓会・飛び出す市長・新たな視点と価値観",
+          "question_summary": "賀詞交歓会の招待基準と新規招待者の有無、飛び出す市長の具体例と来年度の取組、新たな視点と価値観が市長の個人的基準なのかを問うた。",
+          "answer_summary": "賀詞交歓会は明確な基準を設けず各所属が関係者を取りまとめて招待者を決定しているとした。飛び出す市長訪問は令和5年度21回実施し総合運動場の無料開放などにつながったと答えた。新たな視点と価値観は既成概念にとらわれず前例踏襲に陥らないという一般的な考えだとした。",
+          "answerer_role": "市長",
+          "answerer_name": "山川百合子"
+        },
+        {
+          "title": "公共施設の在り方・PFI・使用料見直し",
+          "question_summary": "公共施設の複合化・適正化・配置見直しの具体策、PFI導入の可能性とメリット・デメリット、水道料金など使用料見直しの検討時期を問うた。",
+          "answer_summary": "公共施設等総合管理計画に基づき1施設多機能への転換で集約・複合化を推進し、小学校更新時に近隣施設を統合する配置計画を示しているとした。PFIは導入可能性調査で優位性を確認する必要があり、メリットと長期契約リスク等のデメリットを認識していると答えた。水道料金は現状を丁寧に知らせ料金改定の検討が必要とした。",
+          "answerer_role": "市長",
+          "answerer_name": "山川百合子"
+        },
+        {
+          "title": "組織・職員との向き合い方",
+          "question_summary": "職員の育成や組織硬直化の指摘を踏まえ、職員を同志としてやる気を引き出す今後の向き合い方を問うた。",
+          "answer_summary": "職員は市民のために共に働く同志とし、現場訪問や勉強会参加、休憩時間の会議スペース開放などで対話と信頼関係を強化するとした。自身のありようを見直し、チームで生き生きと働く職場環境づくりに努力すると答えた。",
+          "answerer_role": "市長",
+          "answerer_name": "山川百合子"
+        },
+        {
+          "title": "公共施設整備基金の使途と財政調整基金",
+          "question_summary": "公共施設整備基金を公有財産管理事業・社会福祉施設管理運営事業・児童館運営事業等に充てたことが条例に合致する根拠、財政調整基金を実質ゼロにすることと大規模災害時の対応を問うた。",
+          "answer_summary": "基金は中草加郵便局跡地駐車場整備、きくの里冷暖房設備交換工事、つばさの森改修の基本設計等、新栄児童センター仮園舎改修工事に充当し、いずれも公共施設の修繕・改修・その他の整備に該当するとした。財政調整基金は厳しい財政下でやむを得ず実質ゼロとなり、大規模災害時は実施できなくなる事業の予算を組み直して対応すると答えた。",
+          "answerer_role": "市長",
+          "answerer_name": "山川百合子"
+        },
+        {
+          "title": "構造改革・事業総点検・三役給料減額・子どもへの投資",
+          "question_summary": "構造改革で令和7年度以降どれだけ生み出せるかの試算、外部人材と予算・責任・スケジュール、成果が出なかった場合の予算、市長・副市長・教育長の給料減額率の根拠、子どもへの投資の具体像を問うた。",
+          "answer_summary": "構造改革の効果は現時点で示せず、令和7年度は歳出が歳入を約60億円上回り基金を最大限繰り入れても約30億円の財源不足が見込まれるとした。外部人材は学識経験者・他自治体職員・公募市民等を想定し謝礼105万円を計上、成果の範囲内での厳しい予算編成になると答えた。給料減額は市長30％、副市長10％、教育長5％とし、子どもへの投資は教育・健康福祉・平等な機会への投資だとした。",
+          "answerer_role": "市長",
+          "answerer_name": "山川百合子"
+        },
+        {
+          "title": "公共交通（バス路線と2024年問題）",
+          "question_summary": "運転士不足で減便が懸念されるバス路線への認識、自動運転バスやBRT停車などを含めた今後の考え方と取組を問うた。",
+          "answer_summary": "バス路線は市民生活を支える重要な交通手段とし、運転士確保の就職説明会呼びかけや駅前広場・バス停整備、バス展示イベント等に取り組んでいるとした。自動運転導入の実証実験の研究を国や関係機関と連携して行うなど公共交通ネットワークの充実に取り組むと答えた。",
+          "answerer_role": "市長",
+          "answerer_name": "山川百合子"
+        },
+        {
+          "title": "柿木・青柳エリア・コロナ検査キット・改革への覚悟",
+          "question_summary": "グランドデザイン策定への着手予定、病院・入所施設向け抗原定性検査キットの来年度の扱い、批判を恐れず将来のための改革を行う覚悟を問うた。",
+          "answer_summary": "基礎調査を令和6年10月頃まで行い検討会議を立ち上げ令和7年10月頃の策定完了を目指すとした。高年者入所施設への検査キットは令和5年度は県から配布されたが新年度の配布予定はないと答えた。構造改革は職員・議会・市民の理解と協力が必要で、誠意を持って向き合い取り組むとした。",
+          "answerer_role": "市長",
+          "answerer_name": "山川百合子"
+        },
+        {
+          "title": "市立病院の産科再開と療養型病床",
+          "question_summary": "産科再開への考えと東京医科歯科大学等へのアプローチ結果、病院事業管理者との認識、療養型病床を含む市民ニーズへの対応を問うた。",
+          "answer_summary": "産科再開は早期に解決すべき課題だが集約化と役割分担が進む中、中長期的な視点で進める必要があるとした。東京医科歯科大学を訪問し可能な限りのサポートの約束を得たと答えた。療養型については当面急性期医療の必要性が高まると認識し、人口動態や医療政策を見極め検討の適時を判断するとした。",
+          "answerer_role": "市長",
+          "answerer_name": "山川百合子"
+        },
+        {
+          "title": "家庭ごみ有料化・引き取り手のない遺体・身元確認・駅発車メロディー・授業短縮・決裁・選挙活動",
+          "question_summary": "家庭ごみ有料化の必要性と検討時期、引き取り手のない遺体の件数と対応、QRコードによる身元確認、草加市歌の駅発車メロディー化、小・中学校授業5分短縮への考え、工事代金支払い遅延の有無、市長選挙での有料ネット広告の有無と法的見解を問うた。",
+          "answer_summary": "家庭ごみ有料化は排出抑制や負担公平化に資するとし、東埼玉資源環境組合構成市町での広域有料化を含め調査・検討しているとした。引き取り手のない遺体は令和4年度21件で法令に基づき火葬・共同埋葬等を行っていると答えた。工事代金は契約期間内に支払えなかった事案は確認されておらず、選挙運動は公職選挙法第142条の3で認められたウェブサイト等を利用する方法で違反行為はないとした。",
+          "answerer_role": "市長",
+          "answerer_name": "山川百合子"
+        }
+      ],
+      "questioner_party": "自由市民議員団",
+      "summary": "施政方針の変更への注意喚起に続いて、防災の初動・備蓄・ペット同行避難から入り、飛び出す市長、新たな視点と価値観、公共施設・PFI・使用料、職員との向き合い方、基金の使途と構造改革を問うた。さらにバス路線、柿木・青柳、産科再開、家庭ごみ有料化、選挙活動など市長の姿勢に関わる事項まで質した。",
+      "source_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/koho/Kh106%5Fgikai253%2Epdf"
+    },
+    {
+      "id": "soka-2024-02-q-r4",
+      "council_session_id": "soka-2024-02",
+      "questioner_name": "佐藤憲和",
+      "question_type": "representative",
+      "session_day": 8,
+      "question_order": 1,
+      "publish_status": "published",
+      "topics": [
+        {
+          "title": "令和6年度予算編成と定額減税・臨時財政対策債",
+          "question_summary": "予算編成のポイントと山川市政らしさ、定額減税による市税・交付税の減収と国の補填、基準財政需要額・収入額の見通し、臨時財政対策債への認識を問うた。",
+          "answer_summary": "地域経営推進本部で検討し予算編成方針を作成、新たな財源確保や公民連携推進室設置を盛り込んだとした。定額減税で住民税は約11億7,000万円減収し全額が地方特例交付金で補填され、影響を踏まえた市税収入は約6億4,000万円増と試算した。基準財政需要額は約387億円、収入額は約348億円、臨時財政対策債の発行額は7億円・元利償還額は約29億円と見込み、交付税法定率引上げや税財源配分見直しが必要と答えた。",
+          "answerer_role": "市長",
+          "answerer_name": "山川百合子"
+        },
+        {
+          "title": "計画策定のコンサルタント委託とクラウドファンディング",
+          "question_summary": "令和6年度の計画策定本数とコンサルタント委託件数・総額、クラウドファンディングの実績と通常予算の財源補填となっている課題への改善策、こども・子育て支援加速化プランの地方負担への認識を問うた。",
+          "answer_summary": "計画は8件予定し委託は3件・総額3,357万円で、前年度比7件・3,161万円の減とした。クラウドファンディングはこどもおんがくさい33万4,000円、児童書充実133万1,000円の寄附実績で、既存事業の財源確保に活用し令和6年度は民間まちづくり活動への補助にも広げると答えた。加速化プランは歓迎するが自治体に新たな財政負担が生じないよう国・県へ働きかけるとした。",
+          "answerer_role": "市長",
+          "answerer_name": "山川百合子"
+        },
+        {
+          "title": "財政危機の原因と事業総点検",
+          "question_summary": "民間活力活用と受益者負担の検討が不十分だった具体例、大規模施設整備・開発の優先順位への評価、事業総点検のイメージ・位置づけ・手法・透明性確保を問うた。",
+          "answer_summary": "教育・保育・福祉・医療も含め民間に任せる方が効果的な公のサービスがまだあるとし、使用料は定期的な検討ルールや算定方式の検討が必要と答えた。過去の施設整備はその時々の情勢の中で進められてきたとした。事業総点検は個別事業の費用対効果を点検し、職員による3段階点検後に必要な事業は外部点検を行い、透明性・客観性・公平性に配慮するとした。",
+          "answerer_role": "市長",
+          "answerer_name": "山川百合子"
+        },
+        {
+          "title": "固定資産税の課税誤り・包括管理・公民連携・公契約",
+          "question_summary": "用途地区区分適用誤りによる還付・追加課税の影響者数・影響額と再発防止、公共施設包括管理の方向性、公民連携推進室の運用、公契約条例見直しの効果と入札不調対策を問うた。",
+          "answer_summary": "還付は3,431人・9億1,657万2,000円、追加課税は8,693人・2億5,488万3,670円で、令和6年度に還付をおおむね終了する見込みとし、悉皆調査とダブルチェックで再発防止を図るとした。包括管理は令和7年4月導入を延期し課題整理後に再検討すると答えた。業務委託等の労働賃金基準額は1時間当たり1,028円から1,080円へ引き上げ、入札不調は実勢価格反映や入札参加条件設定で対策するとした。",
+          "answerer_role": "市長",
+          "answerer_name": "山川百合子"
+        },
+        {
+          "title": "中核市・平和人権・柿木青柳・下水道",
+          "question_summary": "中核市移行の検討、平和・人権への思いとパートナーシップ・ファミリーシップ制度、柿木・青柳グランドデザインの予算と進め方・社会福祉エリア、下水道普及率と柿木地区整備の検討を問うた。",
+          "answer_summary": "中核市は財政負担や職員確保の課題から直ちに検討できる状況にないとした。ファミリーシップ制度は令和5年4月1日から導入し自治体間連携協定を締結したと答えた。グランドデザインは職員中心に策定し費用は合計400万円程度を想定、下水道は令和4年度末で人口普及率98.1％・面積整備率90.3％で柿木地区は多角的に検討するとした。",
+          "answerer_role": "市長",
+          "answerer_name": "山川百合子"
+        },
+        {
+          "title": "防災・消防・情報発信",
+          "question_summary": "台風2号対応の検証と改善策、浸水センサーの設置場所・数・費用と排水ポンプ整備箇所、地震被害想定と能登半島地震の教訓、消防指令共同運用と消防本部建て替え、財政投入のピーク、一部事務組合等の情報発信を問うた。",
+          "answer_summary": "検証で挙げられた八つの課題への改善策を示し、浸水センサーは市内43か所・93台を設置し次年度以降の通信費等は年間53万9,400円、排水ポンプは松江・栄町地区と新田地区の2か所を整備するとした。東京湾北部地震では最大震度6強、死者48人・負傷者628人・避難者8,027人等を想定していると答えた。消防本部建て替えは新年度に3回目の入札を行い、負担金の償還ピークは令和9年度で令和27年度まで続くとした。",
+          "answerer_role": "市長",
+          "answerer_name": "山川百合子"
+        },
+        {
+          "title": "交通・ごみ処理・防犯カメラ・空き家・スポーツ開放",
+          "question_summary": "草加駅始発電車の実現、地下鉄8号線と日暮里・舎人ライナー延伸、プラスチック分別収集・再商品化の検討、防犯カメラの設置計画と台数・費用、空き家の現状、総合運動場無料開放とそうか公園多目的運動広場の開放を問うた。",
+          "answer_summary": "朝の始発電車実現を東武鉄道へ改めて要望し、日暮里・舎人ライナーは県の検討動向を注視するとした。プラスチックは東埼玉資源環境組合と5市1町で広域処理の課題等を検討中と答えた。防犯カメラは新年度7台を予定し、令和4年度末で路上等125台・公共施設等246台の計371台、路上等は年間1,026万2,434円とした。空き家は調査対象5万7,013件中推定1,310件で2.3％と答えた。",
+          "answerer_role": "市長",
+          "answerer_name": "山川百合子"
+        },
+        {
+          "title": "産業支援・こども医療費・保育行政",
+          "question_summary": "合同就職面接会や中小企業支援・企業立地奨励金の内容、県のこども医療費対象拡大の影響額と余剰財源の扱い、保育行政の持続可能な在り方と公立保育士割合への認識、子どもの声を聞く仕組みを問うた。",
+          "answer_summary": "県の対象拡大で助成額は5,925万8,000円の増加を見込み、本市の18歳までの拡大財源に充当するとした。保育は公立・民間の役割や担い手を含め関係者と意見交換し最適な方法を見出す必要があると答えた。子どもの声はインターネット意見聴取や小学生から高校生の会議、手紙など多様な手法を組み合わせ、条例制定を進めるとした。",
+          "answerer_role": "市長",
+          "answerer_name": "山川百合子"
+        },
+        {
+          "title": "児童クラブ・保育所・子どもの貧困・子ども食堂",
+          "question_summary": "児童クラブの待機状況と異年齢運営の評価、保育所入園申請と認可外施設の認可化、こども誰でも通園制度、子どもの実態把握調査の結果、子ども食堂への食料購入補助を問うた。",
+          "answer_summary": "一次申込み時点で小学3年生以下で待機が生じている常設児童クラブは11か所、6年生まで入室できるのは新栄児童クラブ1か所とした。保育所申請は1,260人で前年度比21人増、認可化で38人分の受け皿拡大を見込むと答えた。実態把握調査は対象1万2,542人・回答5,294人・回収率42.2％で、子ども食堂はふるさとまちづくり応援基金助成で食材費の一部が補助対象となっているとした。",
+          "answerer_role": "市長",
+          "answerer_name": "山川百合子"
+        },
+        {
+          "title": "高年者プラン・福祉相談・障がい・マイナンバー・国保",
+          "question_summary": "第九次高年者プランの特徴と特養待機者・施設整備、福祉なんでも相談窓口とおくやみコーナーの体制、障がい者相談支援事業所とつばさの森増築、マイナ保険証への対応と総点検、国保の減額調整措置廃止と過大交付金の経緯、帯状疱疹ワクチン助成を問うた。",
+          "answer_summary": "特養待機者は令和5年4月1日現在210名で、地域密着型特養1か所29人等の整備を計画するとした。福祉なんでも相談は令和6年6月から8人体制、おくやみコーナーは同年6月下旬開設予定で3名程度を配置すると答えた。国保減額調整措置廃止で約800万円の負担軽減、過大交付は平成30年度・令和元年度分5,268万6,000円に令和2年度分を加え8,195万9,000円を返還するとした。帯状疱疹ワクチンは国の動向を注視すると答えた。",
+          "answerer_role": "市長",
+          "answerer_name": "山川百合子"
+        },
+        {
+          "title": "市立病院・まちづくり・住宅・水道",
+          "question_summary": "市立病院経営強化プランと繰出金・財政見通し、新田駅東西口区画整理と谷塚駅西口まちづくり、公園・緑地とドッグラン、柿木フーズサイト・松原団地の税収・雇用効果、マンション管理適正化、市営住宅更新、水道耐震化と県水価格を問うた。",
+          "answer_summary": "市立病院は繰出基準に基づく一定の繰出金が必要だが金額は精査し、預金減少は著しく予断を許さないとした。新田駅東口は建物移転率約83％・道路整備率約70％、西口は約61％・約50％で、総事業費は東口148億円、西口123億円への増額を予定すると答えた。柿木フーズサイトは6社操業で従業員1,071名・市内雇用297名、水道管路耐震化率は令和6年度末42.5％見込み、県水価格は1立方メートル当たり税抜61円78銭とした。",
+          "answerer_role": "市長",
+          "answerer_name": "山川百合子"
+        },
+        {
+          "title": "教育・職員",
+          "question_summary": "栄中学校建て替えの進め方、不登校と特別支援学級の推移、民間プール活用、タブレットのランニングコストと更新費用、給食オーガニック化・無償化、図書館100周年、会計年度任用職員の勤勉手当影響額、障害者雇用、通年軽装化、職員派遣、女性管理職割合と男性育休、職員との在り方を問うた。",
+          "answer_summary": "栄中学校は令和6年度から基本構想・基本計画を策定し令和10年度頃の改築工事着手を目標とした。特別支援学級は令和5年度87学級・453人、民間プールは新田小学校で各学年8時間実施、タブレットは年間約3,100万円で更新費用約11億円・国補助は基準額1台5万5,000円の3分の2と答えた。勤勉手当は市長部局2億6,149万円等を計上し、女性は職員全体の51.0％・課長職以上17.0％、男性育児休業取得率は52.4％とした。",
+          "answerer_role": "市長",
+          "answerer_name": "山川百合子"
+        }
+      ],
+      "questioner_party": "市民共同議員団",
+      "summary": "令和6年度予算編成と定額減税・臨時財政対策債の影響、クラウドファンディング、危機の原因と事業総点検を問うた上で、柿木・青柳、防災・消防、交通・ごみ・防犯、こども・福祉・医療、まちづくり、教育、職員まで市政全般を網羅的に質した。",
+      "source_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/koho/Kh106%5Fgikai253%2Epdf"
+    },
+    {
+      "id": "soka-2024-02-q-r5",
+      "council_session_id": "soka-2024-02",
+      "questioner_name": "菊地慶太",
+      "question_type": "representative",
+      "session_day": 8,
+      "question_order": 2,
+      "publish_status": "published",
+      "topics": [
+        {
+          "title": "能登半島地震への支援と建築物耐震化",
+          "question_summary": "草加市が行った能登半島地震への支援内容と今後の方針、旧耐震基準建築物の耐震化率の現状と目標、長栄小学校第2児童クラブの安全性を問うた。",
+          "answer_summary": "支援物資を輪島市・穴水町・内灘町・金沢市へ提供し、DMATや避難所運営・応急給水の職員派遣、市営住宅への1世帯受入れ、募金は2月26日現在793万3,697円で輪島市と穴水町へ各約170万円を送付したと答えた。耐震化率は令和2年度末で市有建築物94.5％・多数利用建築物88.9％・住宅79.5％、目標は令和7年度末までに市有100％・住宅95％等とした。長栄第2児童クラブは平成28年3月に簡易耐震診断で一定の安全性を確認していると答えた。",
+          "answerer_role": "市長",
+          "answerer_name": "山川百合子"
+        },
+        {
+          "title": "水防対策（台風2号検証と浸水センサー）",
+          "question_summary": "台風2号対応の検証による課題認識と改善策・今後の方針、浸水センサーの設置箇所数とスケジュールを問うた。",
+          "answer_summary": "検証で示された八つの課題への改善策として本部設置基準の見直し、自主避難所の位置づけ明確化、浸水センサー設置やパトロール見直し等を示した。浸水センサーは松江・瀬崎・稲荷などを中心に43か所・93台を設置し、国土交通省のワンコイン浸水センサー実証実験を活用して早くとも7〜8月の設置見込みと答えた。",
+          "answerer_role": "市長",
+          "answerer_name": "山川百合子"
+        },
+        {
+          "title": "五大戦略の成果と財政方針・事業総点検",
+          "question_summary": "五大戦略プラスアルファの成果と今後の方針、令和6年度予算編成で重視した点、令和7年度の予算増加・財政不足見込み、中期財政計画や行財政改革指針の作成方針、事業総点検のプロセスと事業廃止時の合意形成を問うた。",
+          "answer_summary": "こどもまんなか応援サポーター就任や中小企業支援、SDGs未来都市選定に向けた取組等を挙げ、新年度は福祉なんでも相談窓口整備やこども医療費通院18歳年度末までの拡大を計上したと答えた。令和7年度は歳出が歳入を約60億円上回り基金を最大限繰り入れても約30億円の財源不足が見込まれるとし、中期財政計画は早急に対応するとした。事業総点検は職員3段階点検後に必要な事業は外部点検を行い、廃止・方向転換時は関係者へ説明し協議して合意形成を図ると答えた。",
+          "answerer_role": "市長",
+          "answerer_name": "山川百合子"
+        },
+        {
+          "title": "保育待機児童と放課後児童クラブ",
+          "question_summary": "認可外保育施設の認可化による待機児童解消見込みと3歳児以降の対策、児童クラブに入室できない児童数の学年別見込みと小山小学校以外の保留クラブへの対応を問うた。",
+          "answer_summary": "認可化は2園で1歳児18人・2歳児20人の計38人分の受け皿拡大を見込み、3歳児以降は昨年4月時点で待機児童は発生していないとした。児童クラブに入室できない児童は一次申込み時点で4年生16人・5年生34人・6年生33人の合計83人で、保留37人の八幡児童クラブは学校内での第2児童クラブ開設に向けて調整していると答えた。",
+          "answerer_role": "市長",
+          "answerer_name": "山川百合子"
+        },
+        {
+          "title": "不登校・給食自校方式・タブレット・部活動・こどもまんなか",
+          "question_summary": "不登校数の推移と要因、新しい取組と今後の方針、給食自校方式の課題、タブレット活用の成果・課題と今後の方針、部活動地域移行の現状、「こどもまんなか そうか」のビジョンを問うた。",
+          "answer_summary": "不登校は令和元年度小学校73人・中学校255人から令和5年度12月末現在小学校133人・中学校351人へ増加し、要因は無気力・不安が最も多いとした。教育支援室のオンライン支援を充実させ、給食自校方式は施設・備品の老朽化と人材確保が課題と答えた。部活動は協議会を設置し休日の地域連携を第一ステップとし、こどもまんなかは子どもの人格を尊重し意見表明やまちづくり参画の機会をつくるとした。",
+          "answerer_role": "市長",
+          "answerer_name": "山川百合子"
+        },
+        {
+          "title": "市立病院の産科再開",
+          "question_summary": "婦人科外来再開を踏まえ、市民が市内で出産できる体制に向けた産科再開の方針を問うた。",
+          "answer_summary": "東京医科歯科大学を訪問して協力要請し近隣大学へ医師派遣を働きかけ、常勤医1名・非常勤医2名の産婦人科医師が在籍して婦人科領域を拡大できたとした。集約化と役割分担が進む中、中長期的な視点で病院事業管理者と連携して進めると答えた。",
+          "answerer_role": "市長",
+          "answerer_name": "山川百合子"
+        },
+        {
+          "title": "福祉（高齢者移動、ヤングケアラー、子ども食堂、相談窓口、障がい者相談、LGBTQ）",
+          "question_summary": "公共交通で移動困難な高齢者の移動手段確保、ヤングケアラーの実態把握・相談・支援・周知、子ども食堂等へのアウトリーチと補助、福祉なんでも相談窓口の整備、福祉プラスの成果、障がい者相談支援事業所の方針、LGBTQ啓発を問うた。",
+          "answer_summary": "交通空白地域では小型ワゴンタクシー等の導入可能性を地域公共交通会議で検討するとした。ヤングケアラーはこども家庭センター等と連携した重層的支援で包括的に支援し、リーフレットや広報等で周知すると答えた。福祉なんでも相談は令和6年6月から社協6人と市職員2人の8人体制とし、障がい者相談支援は圏域ごとの配置を目指すモデル事業所と位置づけた。",
+          "answerer_role": "市長",
+          "answerer_name": "山川百合子"
+        },
+        {
+          "title": "まちづくり（新田駅区画整理、柿木・青柳、リノベーション、空き家、公民連携、町会、コミュニティプラン）",
+          "question_summary": "新田駅東西口区画整理の進捗と令和6年度事業、グランドデザインのメンバーとスケジュール、リノベーションスクールの成果、空き家対策、公民連携の分野とスケジュール、町会・自治会加入率と加入促進、コミュニティプランの成果・課題と今後のスケジュールを問うた。",
+          "answer_summary": "新田駅東口は建物移転率約83％・道路整備率約70％、西口は約61％・約50％とした。グランドデザインは令和6年10月頃まで基礎調査後、地元や専門家等の検討委員会を立ち上げ令和7年10月頃の策定完了を目指すと答えた。リノベーションスクールは草加駅東口で10件、谷塚駅周辺で計3件が事業化・予定とし、空き家は推定1,310件・2.3％、町会加入率は令和6年1月1日現在約44.9％と答えた。",
+          "answerer_role": "市長",
+          "answerer_name": "山川百合子"
+        },
+        {
+          "title": "地域経済・稼ぐ力・DX・シティプロモーション",
+          "question_summary": "地域経済活性化の課題と取組方針、市役所自ら稼ぐ取組の全庁的な進め方、自治体DXの推進スケジュールと遠隔相談システムの内容、シティプロモーションの課題と方針を問うた。",
+          "answer_summary": "物価高騰や人手不足、事業承継等の課題に対し商工団体と連携して販売促進や伴走支援、経営革新チャレンジ支援を進めるとした。稼ぐ力は企業版・クラウドファンディング型ふるさと納税、ネーミングライツ、事業総点検等で財源確保を進めると答えた。DXはローコードツールや遠隔相談システムを令和6年度に導入予定で、遠隔相談は来庁困難な高齢者・子育て世代向け業務から段階的に導入するとした。",
+          "answerer_role": "市長",
+          "answerer_name": "山川百合子"
+        },
+        {
+          "title": "働きがいのある職場環境づくり",
+          "question_summary": "草加市役所における働きがいのある職場環境づくりの取組内容と認識している課題を問うた。",
+          "answer_summary": "職員が一丸となって課題に取り組み成果や努力が評価されることで働きがいが生まれるとし、草加のために働く同志として心合わせをすると答えた。課題として一部所属の長時間労働や価値観の多様化を挙げ、市長自ら率先し管理職中心に良質なコミュニケーションが取れるチームづくりを進めるとした。",
+          "answerer_role": "市長",
+          "answerer_name": "山川百合子"
+        }
+      ],
+      "questioner_party": "立憲民主党草加市議会議員団",
+      "summary": "能登半島地震への支援と建築物耐震化、水防対策から入り、五大戦略の成果、財政方針と事業総点検、子育て・教育、産科再開、福祉、まちづくり、地域経済、DX・シティプロモーション、働きがいのある職場づくりまで質した。",
+      "source_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/koho/Kh106%5Fgikai253%2Epdf"
+    },
+    {
+      "id": "soka-2024-02-q-1",
+      "council_session_id": "soka-2024-02",
+      "questioner_name": "河合悠祐",
+      "question_type": "general",
+      "session_day": 22,
+      "question_order": 1,
+      "publish_status": "published",
+      "topics": [
+        {
+          "title": "産科について",
+          "question_summary": "ア、産科クリニックが市内で2か所しかないことについて、誘致など増やす施策や本気度を問うた。イ、市立病院に産科が無いことについて、再開を目指すのか、医師確保や関連大学への営業をどう行っているのかを問うた。",
+          "answer_summary": "市長は、市内2か所で出産予定が約3割、近隣市を含め約5割で、医療圏全体ではほぼ需給バランスが取れているとし、民間誘致は財政負担が大きいため、まずは市立病院の産科再開を目指すと述べた。再開は将来の安定した産科医療体制のため必要とし、病院事業管理者と東京医科歯科大学を訪問して派遣を要請し他大学にも依頼しているが難しい状況で、医師紹介会社は待遇差・技量のばらつき・手数料・早期離職等の問題から同一大学からの派遣が望ましいとした。",
+          "answerer_role": "市長",
+          "answerer_name": "山川百合子"
+        },
+        {
+          "title": "石川県の大地震のような災害が草加市内で起こった場合にどのように対処するか、について",
+          "question_summary": "被害を出さないための大枠、消防組合・消防団・機能別消防団員との連携、救援物資の輸送体制・トラック輸送協定・連絡体制・燃料確保、避難の呼びかけ、避難所の開設・運営・訓練・備蓄管理、自動車避難、高齢者・障がい者支援、ペット受け入れ、スフィア基準、トイレトレーラーなど21点を問うた。",
+          "answer_summary": "副市長は、自助・共助の取組や耐震化等の減災、防災都市づくりを進めるとし、消防組合とは災害対策本部に職員派遣を受け連携し、消防団は消火・救助・避難誘導等を担い常備消防と役割分担すること、機能別団員は現在不在で基本団員の入団に注力していることを述べた。救援物資は市民体育館等を集積場所とし民間協定で輸送、県への要請やプッシュ型支援、トラック協会草加支部等との協定、口頭依頼も可能な連絡体制、石油商業組合草加支部への燃料要請と輸送費用の市負担を説明したが、避難の呼びかけ以降の答弁は発言時間終了により打ち切られた。",
+          "answerer_role": "副市長",
+          "answerer_name": "高橋理絵"
+        },
+        {
+          "title": "LGBTQ差別に対してどのような対処をしていくか",
+          "question_summary": "性的少数者への市の取組と職員研修・人権基本方針への盛り込み、市内企業など民間への啓発、教育現場での教職員研修・児童生徒への啓発、学校生活の相談、制服・トイレ・体育等での配慮、市民相談窓口、パートナーシップ宣誓制度の自治体間連携拡大の取組を問うた。",
+          "answer_summary": "総合政策部長は、パートナーシップ宣誓制度（令和3年開始）とファミリーシップ（令和5年開始）、職員研修、医師会・不動産団体・商工会議所を通じた民間啓発、人権共生課等での相談案内、県内62市町村との連携協定予定（本年4月）を述べた。教育総務部長は、教職員研修と小5・6年・中学生へのリーフレット配布、アンケート・相談週間・相談アプリ等による相談体制、全中学校での制服選択や男女共用トイレ、体育・更衣での配慮を説明した。",
+          "answerer_role": "総合政策部長・教育総務部長",
+          "answerer_name": "津曲幸雄・福島博行"
+        },
+        {
+          "title": "動物殺処分について",
+          "question_summary": "県が直接、飼い主のいない猫の不妊・去勢手術を実施できないか、市の不妊・去勢手術費補助金の限度額を廃止・引き上げてボランティア負担をなくせないか、令和6年度から活用するどうぶつ基金さくらねこ無料不妊手術事業の概要と今後の対策を問うた。再質問で県への働きかけと上限見直しへの市長の見解も問うた。",
+          "answer_summary": "市民生活部長は、県は原則手術を行わず直接実施には人件費・設備・人材確保の課題があること、補助限度額（雄7,000円・雌9,000円）の廃止は診療料金が統一されていないため慎重な検討が必要だが引き続き検討すること、さくらねこ事業は基金のチケットでボランティアが原則無負担で手術できる制度で行政枠を活用すると述べた。市長は、県へ殺処分ゼロ推進を要望し、補助上限見直しは難しいが基金行政枠の活用等で負担軽減を検討すると答えた。",
+          "answerer_role": "市民生活部長・市長",
+          "answerer_name": "菅沼茂夫・山川百合子"
+        },
+        {
+          "title": "市長の政治姿勢について",
+          "question_summary": "資料提出の遅れや黒塗りなど隠蔽体質と受け取れる点への考えと、産科再開・給食費無料化・待機児童解消など子育て支援政策への実行力・本気度を問うた。",
+          "answer_summary": "市長は、市民・議会へ誠実に説明・対応することを心がけてきたが、公開できない情報もあり個別判断と調整に時間を要することへの理解を求め、6月議会緊急質問で答弁に時間を要したことは反省点で改善すると述べた。新年度は厳しい財政状況でもこども医療費の年齢拡大や放課後児童クラブ充実、公立保育園耐震化など「こどもまんなか　そうか」を推進し、構造改革によりさらなる投資ができる財政力を目指すとした。",
+          "answerer_role": "市長",
+          "answerer_name": "山川百合子"
+        }
+      ],
+      "questioner_party": "会派所属なし",
+      "summary": "市内産科クリニックの少なさと市立病院産科再開への本気度、市長の政治姿勢、LGBTQ差別への対処、動物殺処分、能登半島地震のような災害への対処を問うた。質問順序は通告と異なり、政治姿勢・LGBTQ・動物殺処分を災害より先に行った。",
+      "source_url": "http://www.soka-shigikai.jp/g07_Shitsumon.asp?kaigi=119"
+    },
+    {
+      "id": "soka-2024-02-q-2",
+      "council_session_id": "soka-2024-02",
+      "questioner_name": "金井俊治",
+      "question_type": "general",
+      "session_day": 22,
+      "question_order": 2,
+      "publish_status": "published",
+      "topics": [
+        {
+          "title": "図書館通帳について",
+          "question_summary": "近隣での図書館通帳の導入状況と、若い世代の図書館利用者を増やす対策として導入する考えを問うた。再質問で読書の記録用紙の経緯・周知・利用状況と表彰人数も問うた。",
+          "answer_summary": "教育総務部長は、越谷市・三郷市・松伏町が手書き通帳、八潮市が印字機器を導入しているとし、中央図書館では読書の記録用紙とマラソン帳による読書マラソンを小学生まで実施し、この形の取組をさらに進めると述べた。記録用紙は平成29年4月から配布し児童室掲示・声かけ・ホームページ等で周知しており、200冊で表彰された子どもは3月1日現在延べ92人で、周知や対象拡大を検討するとした。",
+          "answerer_role": "教育総務部長",
+          "answerer_name": "福島博行"
+        },
+        {
+          "title": "草加さわやかさんについて",
+          "question_summary": "草加さわやかさんが誕生した経緯と役割、応募条件を問うた。再質問で性別を問わず選ぶ考えがないかも問うた。",
+          "answer_summary": "自治文化部長は、昭和54年に観光協会が始めたミスゆかたが起源で平成15年に現在の名称となり、現在17代目が市内外のイベントでPRに貢献しているとし、応募条件は市内在住・在勤・在学の18歳以上の女性で任期2年・再選不可等と述べた。性別を限定しない募集など配慮が必要と認識しており、観光協会と意見を共有し時代に合った選考の在り方を検討するよう提案するとした。",
+          "answerer_role": "自治文化部長",
+          "answerer_name": "山中崇之"
+        },
+        {
+          "title": "高年者の支援について",
+          "question_summary": "単身高年者等の外出意向アンケートの実施、集いの場の現状、高年者学級の内容と申込状況、ドレミ♪でスッキリ教室の通年開催、消防指令広域化時の医療・救急情報管理システム継続、買い物支援と同行支援、シルバー人材センター以外の就労支援、スマホ教室、双方向で行政とつながる取組を問うた。",
+          "answer_summary": "健康福祉部長は、アンケート項目を次期高年者プランの実態調査で検討すること、ジャンプ教室・すこやかクラブ・ふれあいサロン等の集いの場、高年者学級は令和4年度25講座・延べ3,927人でほぼ満員であること、ドレミ教室は市内全域を網羅するため時期・場所を固定せず実施していることを述べた。医療・救急情報管理システムは広域化後も運用でき、買い物代行・同行支援や移動販売、セカンドキャリアセンターとの就職相談、公民館等でのスマホ教室が行われており、双方向の取組は他自治体の動向を把握するとした。",
+          "answerer_role": "健康福祉部長",
+          "answerer_name": "坂田幸夫"
+        },
+        {
+          "title": "災害対策について",
+          "question_summary": "ア、住宅密集地について燃えないまちづくりモデル地区の取組と谷塚松原線の進捗、狭い道でのホースカー活用、ドローンによる物資輸送を問うた。イ、消火設備について消火栓の点検・位置把握、水道管耐震化、防火水槽の整備・点検を問うた。ウ、罹災証明書の発行業務・台風2号での件数と内訳・不服時の対応・応援体制、エ、自衛隊との連携と退官者採用、オ、小・中学校の災害マニュアル・避難訓練・防災教育・防災ミニブックを問うた。",
+          "answer_summary": "都市整備部長は谷塚中央ブロックでの感震ブレーカー配布・啓発・緊急避難路・ポケットパークと谷塚松原線の先行取得を、副市長はホースカーで200mまで延長し追加ホースで対応可能であること、ドローン活用は動向を注視すること、消火栓・防火水槽（1,078基）の点検・整備、罹災証明チーム編成と団体・自治体への協力要請、自衛隊との情報交換を述べた。上下水道部長は水道管耐震化率が令和4年度末41.7％・令和5年度末42.2％見込み、総務部長は台風2号の罹災証明129件の内訳や3か月以内の再調査、自衛隊OB採用の調査研究を、教育総務部長は危機管理マニュアルの毎年度見直し、年5〜7回の訓練、防災学習と防災ハンドブック配布を説明した。",
+          "answerer_role": "都市整備部長・副市長・上下水道部長・総務部長・教育総務部長",
+          "answerer_name": "鈴木博幸・高橋理絵・横川竜也・柳川勝巳・福島博行"
+        }
+      ],
+      "questioner_party": "公明党草加市議会議員団",
+      "summary": "図書館通帳の導入、草加さわやかさんの性別を問わない選考、高年者の支援、住宅密集地・消火設備・罹災証明書・自衛隊連携・小中学校を含む災害対策を問うた。",
+      "source_url": "http://www.soka-shigikai.jp/g07_Shitsumon.asp?kaigi=119"
+    },
+    {
+      "id": "soka-2024-02-q-3",
+      "council_session_id": "soka-2024-02",
+      "questioner_name": "木村忠義",
+      "question_type": "general",
+      "session_day": 22,
+      "question_order": 3,
+      "publish_status": "published",
+      "topics": [
+        {
+          "title": "空き家対策について",
+          "question_summary": "市内の空き家と使用目的のない空き家の状況、問題意識、不法投棄・ごみ屋敷問題、空家等対策計画と法定協議会の状況、特定空家等への措置、譲渡所得3,000万円控除の確認書交付実績、管理不全空き家の除去・修繕等の推進を問うた。再質問で活用促進区域、管理の確保、特定空家除去、空家等管理活用支援法人、補助制度・税制も問うた。",
+          "answer_summary": "市民生活部長は、今年度調査で空き家推定1,310件（2.3％、6年で61件増）、うち旧耐震基準以前が約64％で使用目的の有無は未把握とし、発生予防と適正管理の啓発、不法投棄防止の助言・指導、平成30年度策定の対策計画の令和6年度改定、法定協議会は未設置で審議会が審議していることを述べた。特定空家等は平成29年度以降29件認定し19件解決、確認書は令和5年36件交付で、相談窓口等により予防・除去・利活用を促進し、再質問には活用促進区域の検討、管理不全空家等への勧告と住宅用地特例除外、財産管理制度や支援法人の活用検討、既存補助・国の補助活用を答えた。",
+          "answerer_role": "市民生活部長",
+          "answerer_name": "菅沼茂夫"
+        },
+        {
+          "title": "財政について",
+          "question_summary": "財政調整基金が底をつく中で歳入を増やす具体案と、災害や法改正など緊急時に必要な事業費の財源確保の具体案を市長に問うた。",
+          "answer_summary": "市長は、ネーミングライツやクラウドファンディング型・企業版ふるさと納税、既存ふるさと納税の充実など新たな財源確保を進め、新田駅東西口や獨協大学前駅西側、谷塚駅西口、柿木・青柳エリア等でまちの価値を高めて市税等の歳入増につなげると述べた。緊急時は前年度繰越金の活用や予算の組み直しで適切・迅速に対応し、国の制度については原則国が費用負担すべきとして負担増とならないよう働きかけるとした。",
+          "answerer_role": "市長",
+          "answerer_name": "山川百合子"
+        }
+      ],
+      "questioner_party": "SOKA新政議員団",
+      "summary": "改正空家特措法を踏まえた空き家対策の現状と今後の活用・管理・除去の推進、歳入を増やす具体案と緊急時の財源を含む財政を問うた。",
+      "source_url": "http://www.soka-shigikai.jp/g07_Shitsumon.asp?kaigi=119"
+    },
+    {
+      "id": "soka-2024-02-q-4",
+      "council_session_id": "soka-2024-02",
+      "questioner_name": "並木正成",
+      "question_type": "general",
+      "session_day": 22,
+      "question_order": 4,
+      "publish_status": "published",
+      "topics": [
+        {
+          "title": "保育園の保留児童について",
+          "question_summary": "ア、令和6年度4月入園一次・二次選考の申込者数・承諾者数・保留児童数と二次選考の流れ、保留後の扱いを問うた。イ、利用調整の基準指数・調整指数の内容・作成経緯・見直しと、同点時優先順位のどこまでが結果に結びついたかを問うた。ウ、待機児童問題の現状の課題と今後の解決の方向性を問うた。",
+          "answer_summary": "子ども未来部長は、二次選考後申込者1,384人・承諾766人・保留590人、一次保留者への案内と希望調査票による二次選考、追加選考と5月以降の毎月選考を説明し、指数は保育の必要事由と家庭・児童状況を点数化したもので毎年見直し、同点時優先順位は14番目で結果に結びついたケースがあったと述べた。市長は、保留のほとんどが0〜2歳児に集中し低年齢児の受入枠拡充が課題とし、令和6年4月の小規模保育事業2施設開設、送迎保育等の周知と適正な保育提供体制の検討を進めるとした。",
+          "answerer_role": "子ども未来部長・市長",
+          "answerer_name": "杉浦めぐみ・山川百合子"
+        },
+        {
+          "title": "公立小・中学校の入学式・始業式・卒業式について",
+          "question_summary": "ア、準備登校を行う学校数、始業式終了から入学式開始までの平均時間、県内で始業式・入学式を別日に行う自治体、草加市で別日にする考えと入学式の週休日開催への考えを問うた。イ、県内人口20万人以上の市と近隣市の卒業式実施日、卒業式の日程変更・週休日開催への考えを問うた。",
+          "answer_summary": "教育総務部長は、令和6年度の準備登校は小学校16校・中学校11校予定、始業式から入学式までは小学校約4時間・中学校約1時間15分、県内で小学校を別日に行うのは10市町で中学校は全て同日と述べた。入学式・卒業式とも日時等は校長が判断し校長研究協議会で統一しており、別日・週休日開催も含めその判断を尊重するとし、県内主要市・近隣市の卒業式は中学校が全て3月15日、小学校は3月21〜25日であることを示した。",
+          "answerer_role": "教育総務部長",
+          "answerer_name": "福島博行"
+        }
+      ],
+      "questioner_party": "SOKA新政議員団",
+      "summary": "保育園保留児童の選考結果・利用調整指数・課題と今後の方向性、公立小中学校の入学式・始業式の日程と卒業式の週休日実施を問うた。",
+      "source_url": "http://www.soka-shigikai.jp/g07_Shitsumon.asp?kaigi=119"
+    },
+    {
+      "id": "soka-2024-02-q-5",
+      "council_session_id": "soka-2024-02",
+      "questioner_name": "矢部正平",
+      "question_type": "general",
+      "session_day": 22,
+      "question_order": 5,
+      "publish_status": "published",
+      "topics": [
+        {
+          "title": "そうかウェルカム赤ちゃん！事業に関する事柄について",
+          "question_summary": "事業目的と内容、社会と接点を持つきっかけの具体的内容、現状と実績、草加ギフトの選定理由とパルシステム埼玉への委託理由・県の仕組みの有無、各商品の原価、個人情報管理、利用者の声、事業評価を問うた。再質問で現金給付・商品券化と県への要望も問うた。",
+          "answer_summary": "子ども未来部長は、孤立した子育て防止のため市・県から各1万円相当のギフトを宅配し対面・電話・メールで困り事を確認する事業とし、令和6年1月31日時点で対象1,284名中申請956名（74.5％）、アンケート満足度88.3％で効果があったと評価した。委託は在庫・配送ノウハウと見守り実績等によるもので県からの示しはなく、原価は企業機密のため市場販売価格を示し、個人情報は契約で目的外利用禁止と事業完了後の処分を明記していると述べた。来年度もギフト宅配を考えつつ現金・商品券の希望も検討し、県へアンケート結果等を共有するとした。",
+          "answerer_role": "子ども未来部長",
+          "answerer_name": "杉浦めぐみ"
+        },
+        {
+          "title": "実子誘拐・連れ去り問題及び子どもの権利に関する事柄について",
+          "question_summary": "本市の認識、こどもアドボカシー・アドボケイトへの取組、離婚前提別居時の保育園入園案内記載の経緯と国の定めか、退所届の保護者欄2名化、記載が連れ去りを幇助しているのではないかと変更可否、小中学校の転出入世帯数と転出書類の保護者2名欄化、子どもの権利条約の保護者啓発、子どもが声を上げやすい環境、学校でのアドボカシー導入、別居両親の学校行事参加、面会交流支援の状況と県事業・市独自実施の可否を問うた。",
+          "answer_summary": "子ども未来部長は、国と同様に子どもの最善の利益・権利を第一に考え、意見尊重の環境整備が重要とし、入園案内の記載は平成31年度から実態に即した書類提出のためで国の通知によるものではなく連れ去りを幇助するものではないと述べた。退所届は同居保護者1名の記載で国の動向を踏まえ検討し、面会交流は令和5年7月開始の県事業を案内し市独自実施は考えていないとした。教育総務部長は転出入世帯数を示し、保護者2名欄は両親来校等の課題を整理して検討、権利条約の保護者啓発やアドボカシーは検討・調査研究し、相談体制の整備と行事参加の個別対応を説明した。",
+          "answerer_role": "子ども未来部長・教育総務部長",
+          "answerer_name": "杉浦めぐみ・福島博行"
+        },
+        {
+          "title": "市役所新庁舎に関する事柄について",
+          "question_summary": "エレベーターの待ち時間と不便の意見の有無、各階ホールへの階数表示板設置の可否、非常階段付室扉のプルタブ式取っ手の改善可否を問うた。再質問で1階のみの階数表示と配慮が必要な方へのアテンド体制も問うた。",
+          "answer_summary": "総合政策部長は、待ち時間を記録する機能がなく平均は把握していないが意見2件と職員からの声で待たせている状況を認識し、AIによる制御とホールランタン表示の理由、位置表示の追加は全階で約1,800万円かかり非常に厳しいと述べた。利用ルール徹底で待ち時間短縮を検証し、9階西側階段前付室扉は早い段階でレバーハンドル式に改修するとし、再質問には1階表示カウンター設置をメーカーと協議して検討し、総合案内係員による声かけ・付き添いサポートを調整すると答えた。",
+          "answerer_role": "総合政策部長",
+          "answerer_name": "津曲幸雄"
+        }
+      ],
+      "questioner_party": "自由市民議員団",
+      "summary": "そうかウェルカム赤ちゃん！事業の目的・実績・委託と個人情報管理・評価、実子誘拐・連れ去り問題と子どもの権利、市役所新庁舎のエレベーターと階段扉の取っ手を問うた。",
+      "source_url": "http://www.soka-shigikai.jp/g07_Shitsumon.asp?kaigi=119"
+    },
+    {
+      "id": "soka-2024-02-q-6",
+      "council_session_id": "soka-2024-02",
+      "questioner_name": "川﨑久範",
+      "question_type": "general",
+      "session_day": 22,
+      "question_order": 6,
+      "publish_status": "published",
+      "topics": [
+        {
+          "title": "スーパー・シティプロジェクトについて",
+          "question_summary": "エントリーに至る経緯、プロジェクトで何をどう変えたいかという構想内容、県内他市の取組・効果・進捗、埼玉県の補助制度、期限の区切りと期限を過ぎる事業の負担を問うた。再質問でスマートモビリティの課題と費用対効果が見込めない場合の撤退判断も問うた。",
+          "answer_summary": "都市整備部長は、立地適正化計画に基づく国補助で充当できない事業や令和4年度新設の県補助を踏まえ令和5年12月にエントリーし、4駅周辺の回遊性向上やエリアリノベーション、スマートモビリティ、無電柱化・再生可能エネルギー等をコンパクト・スマート・レジリエントの視点で提案したと述べた。県内46団体が取り組み進捗は全て公表されておらず把握していないとし、県補助は検討段階で上限500万円・補助率2分の1以内（原則1年）と推進段階で通算5,000万円・2分の1以内（原則3か年）で、目標時期はスマート5年・他は10年とし国補助も含め負担軽減に努めるとした。再質問には公費負担や既存交通への影響等の慎重な検討と、ニーズ・費用対効果・補助制度を総合勘案して継続を判断すると答えた。",
+          "answerer_role": "都市整備部長",
+          "answerer_name": "鈴木博幸"
+        },
+        {
+          "title": "今後発生が想定される巨大地震について",
+          "question_summary": "南海トラフ・首都直下・相模トラフの三地震で市内に想定される規模と被害予想、災害対策本部が機能しない場合の対応、マグニチュード9の海洋型地震での津波影響、市内の活断層の有無、直下型地震の火災対策、巨大地震対策の周知方法を問うた。",
+          "answer_summary": "副市長は、東京湾北部地震で最大震度6強・死者68人等、元禄型関東地震で最大震度6弱・死者5人等、南海トラフ地震で最大震度5弱と県全域の被害想定を示し、本庁舎使用不可時は第2庁舎等を代替施設とし職員不足時は国・県・他自治体の支援を受けると述べた。南海トラフでは県内に津波被害は認められていないが注意は必要で、市内に活断層はないと考えられ、通電火災防止の周知や自主防災組織への資機材補助、不燃化・オープンスペース確保、ハザードマップやアプリ・広報・SNS・講演会等での周知を説明した。",
+          "answerer_role": "副市長",
+          "answerer_name": "高橋理絵"
+        }
+      ],
+      "questioner_party": "会派所属なし",
+      "summary": "埼玉版スーパー・シティプロジェクトへのエントリー経緯・構想・他市状況・県補助・期限と、今後想定される巨大地震の規模・被害予想や対策・周知を問うた。",
+      "source_url": "http://www.soka-shigikai.jp/g07_Shitsumon.asp?kaigi=119"
+    },
+    {
+      "id": "soka-2024-02-q-7",
+      "council_session_id": "soka-2024-02",
+      "questioner_name": "堀込彰二",
+      "question_type": "general",
+      "session_day": 23,
+      "question_order": 1,
+      "publish_status": "published",
+      "topics": [
+        {
+          "title": "新田駅東西口開発に関して",
+          "question_summary": "東口発着バスの路線数・運行本数とタクシー乗り入れ、東西口交通広場のバスバース予定数、西口駐輪場の利用状況と区画整理で減少した場合の対策を尋ねた。",
+          "answer_summary": "東口は2社4路線で平日往復47・38・35・1便、タクシーは運転手不足で待機車両が見当たらない状況とした。バス乗降場は東西口各最大3か所を想定し精査中、西口駐輪場は収容約3,700台・稼働率約66.6％で令和6年度末までに約1,300台分の受入先が必要となり、東武鉄道高架下の約600台分等を踏まえ拡充協議を進めると答えた。",
+          "answerer_role": "市民生活部長・都市整備部長",
+          "answerer_name": "菅沼茂夫・鈴木博幸"
+        },
+        {
+          "title": "空き家対策に関して",
+          "question_summary": "使用目的のない空き家の数、空き家バンクの利用状況、そうかリノベーションまちづくりの内容と成果、発生予防の取組とお家の終活ノート作成への考えを尋ねた。",
+          "answer_summary": "調査対象57,013件のうち空き家と推定される家屋は1,310件（2.3％）、空き家バンクは登録者累計25名・物件5件で2件の賃貸借契約が成立した。リノベーションまちづくりでは飲食店等10件が事業化され、発生予防には納税通知書へのチラシ同封や県冊子の配布を行い、家の終活ツールは他自治体を参考に検討すると答えた。",
+          "answerer_role": "市民生活部長・都市整備部長・自治文化部長",
+          "answerer_name": "菅沼茂夫・鈴木博幸・山中崇之"
+        },
+        {
+          "title": "交通安全対策に関して",
+          "question_summary": "通学路等で消えかかった横断歩道・ひし形標示の早期復旧に向けた警察との連携と、イメージハンプや「あっ！」標示など新しい路面標示への見解を尋ねた。",
+          "answer_summary": "摩耗状況はパトロールや市民情報で把握し、著しいものは草加警察署へ情報提供して速やかな復旧を要望しているとした。新しい路面標示は事故抑制に有効と認識する一方、県内施工事例がなく誤認のおそれがあるとの警察の見解も踏まえ、課題を整理して調査研究すると答えた。",
+          "answerer_role": "市民生活部長",
+          "answerer_name": "菅沼茂夫"
+        }
+      ],
+      "questioner_party": "公明党草加市議会議員団",
+      "summary": "新田駅東西口の交通広場整備とバス・駐輪場の見通し、空き家の実態・活用・発生予防、消えかかった横断歩道の復旧と新しい路面標示を問うた。",
+      "source_url": "http://www.soka-shigikai.jp/g07_Shitsumon.asp?kaigi=119"
+    },
+    {
+      "id": "soka-2024-02-q-8",
+      "council_session_id": "soka-2024-02",
+      "questioner_name": "藤原みどり",
+      "question_type": "general",
+      "session_day": 23,
+      "question_order": 2,
+      "publish_status": "published",
+      "topics": [
+        {
+          "title": "災害対策に関する事柄について",
+          "question_summary": "自助の備えへの支援、災害時トイレ対応とトイレトレーラーの県内導入・予算化状況・利点欠点・導入見解、自主防災組織の数と活動・避難所開設・人員確保、避難所の食事・ベッド・暖房（KB＋W）を尋ねた。",
+          "answer_summary": "家具固定・危険ブロック塀撤去・耐震診断改修への補助等を行い、避難所には自動梱包式トイレを各5台配備するなど整備してきたとした。トイレトレーラーは県内導入が越谷市のみ、令和6年度予算計上は県内で三郷市で、牽引車両・免許等の課題も含めさらに検討するとし、自主防災組織は139団体、震度5弱以上では地区参集職員6名が避難所を開設し地域も鍵で開設できる体制とした。食事は給水栓・LPガス、ベッドは段ボール製の供給協定、暖房は体育館エアコンとアルミマットで備えると答えた。",
+          "answerer_role": "副市長",
+          "answerer_name": "高橋理絵"
+        },
+        {
+          "title": "保育事業に関する事柄について",
+          "question_summary": "不適切保育の認定後に実施した研修、今後の防止策、第三者評価制度導入への見解、保育所等入園選考の指数基準と同点時基準の見直しを尋ねた。",
+          "answer_summary": "対象者への研修・個別指導、園長・園内研修、市内全園対象の外部講師研修を実施し、保育ガイドラインを策定して新年度から全園で活用するとした。第三者評価は効果を調査し導入を検討、入園選考は基準指数と調整指数の合計順で、同点時は15段階の優先基準を用い指数とともに毎年見直すと答えた。",
+          "answerer_role": "子ども未来部長",
+          "answerer_name": "杉浦めぐみ"
+        },
+        {
+          "title": "学校健診に関する事柄について",
+          "question_summary": "小中学校の健診内容と配慮、学校医・学校歯科医の実人数、不登校児童生徒への対応、結果通知と受診喚起、LGBTQの児童生徒への配慮を尋ねた。",
+          "answer_summary": "法に基づく定期健診に加え脊柱側弯症・貧血・希望者向け健診等を実施し、パーティションや男女別時間等で配慮、学校医83人・学校歯科医74人とした。不登校の児童生徒には登校機会の個別対応や保護者連絡を行い、結果は封筒等で配付し受診勧告の再発行等で喚起、LGBTQには相談のうえ着替え場所確保や個別受診で対応すると答えた。",
+          "answerer_role": "教育総務部長",
+          "answerer_name": "福島博行"
+        }
+      ],
+      "questioner_party": "公明党草加市議会議員団",
+      "summary": "災害時の自助支援・トイレ・自主防災組織・避難所環境、不適切保育の再発防止と入園選考、プライバシーに配慮した学校健診を問うた。",
+      "source_url": "http://www.soka-shigikai.jp/g07_Shitsumon.asp?kaigi=119"
+    },
+    {
+      "id": "soka-2024-02-q-9",
+      "council_session_id": "soka-2024-02",
+      "questioner_name": "森覚",
+      "question_type": "general",
+      "session_day": 23,
+      "question_order": 3,
+      "publish_status": "published",
+      "topics": [
+        {
+          "title": "学校施設の老朽化対策・防災機能強化の推進に関する事柄について",
+          "question_summary": "築40年超の棟数と割合、外壁点検の頻度・方法と技術者の関与、落下事故の有無、不具合時の対応と市長部局連携、国補助金の活用、体育館の自家発電と空調稼働可否を尋ねた。",
+          "answer_summary": "築40年超は全95棟中77棟（約81％）で、日々巡視・定期安全点検・技術職員点検・法定点検を行い、老朽化起因の事故事例はないとした。不具合は緊急修繕し大規模工事は市長部局へ依頼、防災機能強化事業の交付金を活用し、自家発電は全32校に設置されガス熱源の18校では空調も稼働可能と答えた。",
+          "answerer_role": "教育総務部長",
+          "answerer_name": "福島博行"
+        },
+        {
+          "title": "自動販売機での支援用品に関する事柄について",
+          "question_summary": "子育て支援自動販売機導入の影響・効果と、公共施設や商業施設へ紙おむつ・お尻拭き・生理用品等が買える自動販売機を設置することへの市の考えを尋ねた。",
+          "answer_summary": "令和6年1月に県東南部初のおむつ自動販売機が設置され、メディア掲載や好感を通じて子育て支援・災害時利便性・シティプロモーションに一定の効果があったとした。今後は事業者の協力が不可欠なため、市内商工団体等を通じて事例を周知すると答えた。",
+          "answerer_role": "子ども未来部長・自治文化部長",
+          "answerer_name": "杉浦めぐみ・山中崇之"
+        }
+      ],
+      "questioner_party": "公明党草加市議会議員団",
+      "summary": "築40年超の学校施設の外壁落下対策と体育館の自家発電、紙おむつ・生理用品等を扱う支援用品自動販売機の効果と普及を問うた。",
+      "source_url": "http://www.soka-shigikai.jp/g07_Shitsumon.asp?kaigi=119"
+    },
+    {
+      "id": "soka-2024-02-q-10",
+      "council_session_id": "soka-2024-02",
+      "questioner_name": "斉藤雄二",
+      "question_type": "general",
+      "session_day": 23,
+      "question_order": 4,
+      "publish_status": "published",
+      "topics": [
+        {
+          "title": "市職員について",
+          "question_summary": "ア現状として定数・男女比、有給休暇消化率と退職時残日数、類似団体平均との差、募集・応募・採用・辞退、国家資格職種、会計年度任用職員の正規化を、イ今後の採用として適正人数・増員、選ばれる工夫、面接のみの試験、アスリート採用を尋ねた。",
+          "answer_summary": "条例定数2,108人に対し実数1,967人（男性49.0％・女性51.0％）、有給消化率は直近5年で26〜31％、類似団体平均まで65人不足とした。会計年度任用職員の希望による正規化は競争試験の原則から困難で、適正人数は単純に数値化できず必要な増員は行うとし、通年募集枠新設等を進める一方、面接のみにはせずSPI3・論文・面接で評価すると答えた。",
+          "answerer_role": "総務部長",
+          "answerer_name": "柳川勝巳"
+        },
+        {
+          "title": "草加松原太鼓橋ロードレース大会について",
+          "question_summary": "大会の目的と市の思い、路面修繕、給水所、草加せんべい・狭山茶の提供、トイレ、参加賞・記録証、会場移設と全面リニューアルへの見解を尋ねた。",
+          "answer_summary": "スポーツ振興・健康増進と草加松原・草加せんべいの発信が目的で、競技志向ではなく名所を楽しむ大会とした。第11回大会では給水所を3か所に増設し仮設トイレを全て扉付きに改善、参加賞は草加せんべい味比べセットを継続し、記録証の有料発行は実行委員会と調整、まつばら綾瀬川公園への会場移設は対面走行等の安全課題から難しいと答えた。",
+          "answerer_role": "自治文化部長",
+          "answerer_name": "山中崇之"
+        },
+        {
+          "title": "庁舎管理について",
+          "question_summary": "来庁者の出入り時間、戸籍届出の24時間受付、閉庁時の職員出入り、夜間・日曜開庁時の他フロア管理、新聞配達、ICカードのログ、防犯カメラの整備・管理と警察への映像提供事案を尋ねた。",
+          "answer_summary": "出入りは原則8時から18時まで、閉庁時は警備員室で戸籍届出を受け付け、職員はICカードで解錠して出入りし、夜間・日曜は他フロアを施錠・エレベーター制御で管理するとした。新聞は風除室内の新聞受けで対応しICカード操作は全てログ取得、防犯カメラは116台で約2週間記録、警察への映像提供は平成28年度以来5件と答えた。",
+          "answerer_role": "総合政策部長",
+          "answerer_name": "津曲幸雄"
+        },
+        {
+          "title": "PTAに係る事柄について",
+          "question_summary": "PTAの目的・法的位づけ・市との関係、連合会事務局が生涯学習課にある理由、加入率の高い・低い学校と平均、ある学校の臨時総会の把握・体育館使用許可・議員への情報提供を尋ねた。",
+          "answer_summary": "PTAは保護者と教職員が教育環境を整える任意の社会教育関係団体で設置自体に法的位づけはなく、事務局は連携のため生涯学習課に置くとした。加入率は市全体98.8％、臨時総会は事前に聞き及んでおり使用許可は学校長が出し、PTAの意向を尊重して情報提供しなかったが今後は状況に応じ適切に共有すると答えた。",
+          "answerer_role": "教育総務部長",
+          "answerer_name": "福島博行"
+        },
+        {
+          "title": "市長の政治姿勢について",
+          "question_summary": "厳しい財政を認識した時期とその後の行動、国・県への働きかけと獲得予算、公立保育園の今後と待機児童対策、台風対応や否決議案等への政治責任、市長報酬3割カットの理由を尋ねた。",
+          "answer_summary": "就任後1年余りの運営と予算編成の中で改革の必要性を実感し、企業版・クラウドファンディング型ふるさと納税や公民連携推進室設置等に取り組むとした。国・県要望の成果として中川堤防築堤・三郷排水機場改修・東埼玉道路推進等を挙げ、保育は持続可能な在り方を検討し待機児童は状況を見極めて対策、最終責任は市長にあり市政邁進が責任の取り方で報酬減額は改革姿勢を示すためと答えた。",
+          "answerer_role": "市長",
+          "answerer_name": "山川百合子"
+        }
+      ],
+      "questioner_party": "市民共同議員団",
+      "summary": "市職員の現状と採用、草加松原太鼓橋ロードレース大会の改善、新庁舎のセキュリティ、PTAの位置づけと加入率、市長の財政認識・公立保育園・政治責任を問うた。",
+      "source_url": "http://www.soka-shigikai.jp/g07_Shitsumon.asp?kaigi=119"
+    },
+    {
+      "id": "soka-2024-02-q-11",
+      "council_session_id": "soka-2024-02",
+      "questioner_name": "平山杏香",
+      "question_type": "general",
+      "session_day": 23,
+      "question_order": 5,
+      "publish_status": "published",
+      "topics": [
+        {
+          "title": "行政・教育行政におけるICTの活用について",
+          "question_summary": "災害情報収集・共有ツールの導入目的・機能・効果、市民への発信ツールと登録者数、避難所混雑状況の周知、タブレットの故障・バッテリー劣化対応、活用課題と取組、更新時期・国補助・検討方法を尋ねた。",
+          "answer_summary": "令和2年度導入の災害情報共有システムで災害・避難所・物資・参集情報をリアルタイム共有し、発信はお知らせメール11,973人・LINE10,773人・防災草加アプリ10,540件等で、混雑状況は市ホームページやLアラートへ反映できるとした。タブレットは予備機と交換しバッテリー劣化報告はなく、指導力向上が課題で研修を進め、令和8年度更新予定で補助基準額1台5万5,000円の3分の2が国補助、県共同調達会議に参加して準備すると答えた。",
+          "answerer_role": "副市長・教育総務部長",
+          "answerer_name": "高橋理絵・福島博行"
+        }
+      ],
+      "questioner_party": "SOKA新政議員団",
+      "summary": "災害情報の収集・共有・発信と避難所混雑情報、学校タブレットの故障対応・活用課題・更新と国補助を問うた。",
+      "source_url": "http://www.soka-shigikai.jp/g07_Shitsumon.asp?kaigi=119"
+    },
+    {
+      "id": "soka-2024-02-q-12",
+      "council_session_id": "soka-2024-02",
+      "questioner_name": "田中宣光",
+      "question_type": "general",
+      "session_day": 23,
+      "question_order": 6,
+      "publish_status": "published",
+      "topics": [
+        {
+          "title": "民間活用について",
+          "question_summary": "企業版ふるさと納税の令和5年度実績・市長の関与・令和6年度目標と未達時対応、クラウドファンディング型の実績・経緯・令和6年度事業と目標・未達時対応、公民連携推進室の役割・体制・事業と方向性を尋ねた。",
+          "answer_summary": "企業版は3件130万円で令和6年度目標3,000万円、クラウドファンディング型はこどもおんがくさい33万4,000円・児童書158万2,000円で令和6年度は11事業・目標1,020万円とし、未達でも予算事業は執行して全体調整するとした。公民連携推進室は総合政策課内に3名程度で、柿木・青柳エリアや栄中学校改築・そうか公園等の導入支援を担い、コスト削減だけでなくサービス質・市民満足度・歳入増を目指すと答えた。",
+          "answerer_role": "総合政策部長",
+          "answerer_name": "津曲幸雄"
+        },
+        {
+          "title": "メタバースの活用について",
+          "question_summary": "令和4年12月質問後の市の検討、県のバーチャル埼玉とバーチャルユースセンター（仮称）の概要、県から自治体への方針提示、不登校支援での調査研究とオンライン支援との違い・教育委員会の考えを尋ねた。",
+          "answer_summary": "先進事例の情報収集を続けているが構築・運営費が多額で費用対効果の検証が必要とし、県事業の概要を示したうえで県から方針や協力依頼は示されていないとした。教育委員会は他自治体の体制・効果・課題を調査中で、オンライン支援はメタバースと同一ではなく、さいたま市の専属体制や費用も踏まえ引き続き検討すると答えた。",
+          "answerer_role": "総合政策部長・教育総務部長",
+          "answerer_name": "津曲幸雄・福島博行"
+        },
+        {
+          "title": "学校施設の利活用について",
+          "question_summary": "小山児童クラブ専用施設建設の経緯、普通教室での運営可否、今後の児童クラブ整備と財政負担、校内整備時の教育委員会の関わり、普通教室活用の課題と考え方を尋ねた。",
+          "answer_summary": "小山小は借用教室がPTA会議室のみで令和6年度末までとなり校庭内に専用施設を建設し、普通教室は備品・私物のため児童クラブと兼用困難とした。今後は教室開設を第一に学校・教育委員会と協議し建設時は国県交付金を活用、教育委員会は学校運営確認や情報提供で連携し、支障ない範囲で施設有効活用を図ると答えた。",
+          "answerer_role": "子ども未来部長・教育総務部長",
+          "answerer_name": "杉浦めぐみ・福島博行"
+        }
+      ],
+      "questioner_party": "自由市民議員団",
+      "summary": "企業版・クラウドファンディング型ふるさと納税と公民連携推進室、メタバースの検討と不登校支援、児童クラブ整備を通じた学校施設利活用を問うた。",
+      "source_url": "http://www.soka-shigikai.jp/g07_Shitsumon.asp?kaigi=119"
+    },
+    {
+      "id": "soka-2024-02-q-13",
+      "council_session_id": "soka-2024-02",
+      "questioner_name": "佐藤利器",
+      "question_type": "general",
+      "session_day": 24,
+      "question_order": 1,
+      "publish_status": "published",
+      "topics": [
+        {
+          "title": "柿木地区に関する事柄について",
+          "question_summary": "産業団地周辺整備休止の経緯と農地管理組合対応、覚書・協定の休止可否と今後、地権者アンケート後の方向性、既存集落ゾーンと資材置き場規制、中川通り・水路整備、プール休止と説明・再開見通し、屋外スポーツ施設・柿木運動広場・そうか公園、グランドデザインの内容・日程・民間活用・関連計画整合性を尋ねた。",
+          "answer_summary": "土地利用検討で用排水路移設の可能性があり周辺整備を一時見合わせ、協定の協議条項に基づく提案で維持管理対策は了承を得たとした。地権者アンケートは回答104名で区画整理に約8割が賛同し合意形成を進め、既存集落・資材置き場はグランドデザイン等を踏まえ検討、中川通りは国と連携して補修・確認を続けるとした。プールは地元町会へ説明し厳しい声と期待の声があり、グランドデザインは令和7年10月頃策定を目指し、屋外スポーツ用地取得率は約96％、そうか公園は公民連携も視野に令和8年度までに基本構想・計画を一体策定すると答えた。",
+          "answerer_role": "都市整備部長・建設部長・総合政策部長・市民生活部長・自治文化部長・市長",
+          "answerer_name": "鈴木博幸・小宮山隆・津曲幸雄・菅沼茂夫・山中崇之・山川百合子"
+        },
+        {
+          "title": "財政について",
+          "question_summary": "予算使い切り風潮と改善策、構造改革・働き方改革の財政影響、業務委託の内容・金額精査、事業総点検の財源確保目標、資金運用、水道料金収入減少と適正確保、ふるさと納税返礼品・目標・収支を尋ねた。",
+          "answer_summary": "契約差金凍結や不要不急支出の精査を全庁通知し、改革で持続可能な財政と投資余力を生むとした。業務委託は内容・金額を精査し、事業総点検に具体的目標額はないが令和7年度予算で約30億円の財源不足が見込まれるとし、資金運用利子は約83万円見込み、水道は基本水量内使用者の増加等で収入減となり料金体系を検討、ふるさと納税は令和6年度5億9,000万円を見込むと答えた。",
+          "answerer_role": "総合政策部長・上下水道部長・自治文化部長",
+          "answerer_name": "津曲幸雄・横川竜也・山中崇之"
+        },
+        {
+          "title": "危機管理について",
+          "question_summary": "夜間・休日の大規模震災時の参集見込みと初動・医療体制、配慮を要する人の避難所受入れ、市民情報の受皿と市の発信・防災行政無線の停電対応、水道管と防火水槽の耐震化、民間井戸活用、草加消防署建設入札と起債、危機管理監任用を尋ねた。",
+          "answer_summary": "勤務時間外発災時の当日参集率は約33.5％と予測し震度5強以上で全職員自動参集、医療救護所を8か所に設置するとした。福祉避難スペースや市内18か所の福祉避難所協定施設で対応し、情報は広聴担当・SNS・メール等と非常用バッテリーで72時間使える防災行政無線で扱うとした。水道管耐震化率は令和5年度末42.2％見込み、耐震性防火水槽は296基（27.5％）、民間井戸は課題を検討し、消防署は入札要件を見直して新年度に3回目入札、危機管理専門幹を配置済みで体制強化は引き続き検討すると答えた。",
+          "answerer_role": "副市長・健康福祉部長・上下水道部長・総務部長",
+          "answerer_name": "高橋理絵・坂田幸夫・横川竜也・柳川勝巳"
+        },
+        {
+          "title": "小規模工事等の請負額について",
+          "question_summary": "時間の都合により取り下げた。",
+          "answer_summary": ""
+        }
+      ],
+      "questioner_party": "SOKA新政議員団",
+      "summary": "柿木地区の周辺整備休止・土地利用・プール休止とグランドデザイン、財政運営、夜間災害時の危機管理を問い、小規模工事等の請負額は取り下げた。",
+      "source_url": "http://www.soka-shigikai.jp/g07_Shitsumon.asp?kaigi=119"
+    },
+    {
+      "id": "soka-2024-02-q-14",
+      "council_session_id": "soka-2024-02",
+      "questioner_name": "平野厚子",
+      "question_type": "general",
+      "session_day": 24,
+      "question_order": 2,
+      "publish_status": "published",
+      "topics": [
+        {
+          "title": "公共交通の充実について",
+          "question_summary": "質問順を最後に回したが、発言時間終了のため質問に至らなかった。",
+          "answer_summary": ""
+        },
+        {
+          "title": "公契約と公正な職務執行について",
+          "question_summary": "備品メーカーの仕様書作成支援件数・品目・メーカー、オカムラ製品の割合と金額、附帯決議後の見直し、市長室備品の天童木工指定と同等品確認、移転支援業務と転用・廃棄判断、落札業者、談合判断、不当要求行為への対応・対策会議事例・職員研修を尋ねた。",
+          "answer_summary": "仕様書支援は令和4年度15件・令和5年度7件で全て庁舎移転備品、受託者はオカムラとし、附帯決議後は参考例示品の安価なメーカー表記やFSC条件削除等で仕様書を改善したとした。市長室備品は意匠統一で天童木工を例示したが同等品参加も可能とし、移転支援は1,089万円と957万円でいずれも落札率99.2％、転用・廃棄は基準案を基に市が判断したとした。談合は公正取引委員会等が判断し、不当要求行為等対策会議への報告事例はなく、研修は年1回実施しマニュアル作成等を進めると答えた。",
+          "answerer_role": "総合政策部長・総務部長・市長",
+          "answerer_name": "津曲幸雄・柳川勝巳・山川百合子"
+        },
+        {
+          "title": "商工会議所所有建物に関する補助について",
+          "question_summary": "会館建て替え補助1億2,000万円と旧保健センター提供の経緯、補助理由、県内他自治体の補助事例と積算根拠、補助対象施設と会議室貸出、インキュベーション施設の確認・追加支援・補助率、他団体との公平性を尋ねた。",
+          "answer_summary": "令和4年10月の要望を受け、旧保健センターは使用料を徴して令和6年2月から貸し出し、商工会議所は特別認可法人で市内産業支援を担うため公益上必要と判断したとした。県内では越谷市・飯能市が補助し、積算は機能維持経費3億3,380万円の3分の1とインキュベーション施設2,600万円の3分の2を合算して上限1億2,000万円、会議室は有料貸出で収益施設のため対象外だが一般市民にも貸し出すとし、他団体は公益性等を個別精査して判断すると答えた。",
+          "answerer_role": "自治文化部長・市長",
+          "answerer_name": "山中崇之・山川百合子"
+        },
+        {
+          "title": "保育の充実について",
+          "question_summary": "待機・保留児童数の推移、公立保育園正規保育士採用とクラス担任配置率、認可外施設の認可移行による枠、獨協大学前駅西側地域の状況と対策、施政方針で保育士割合を示した意図、公立保育園売却発言の真偽と今後、育成保育職員配置を尋ねた。",
+          "answer_summary": "4月1日待機児童は令和3年度1人・4年度13人・5年度21人、年度末保留児童は746人・917人・令和5年度2月現在879人とした。正規保育士採用は13人・11人・5人で令和6年度見込み4人、担任配置率は令和6年度見込み71.2％、認可移行2施設で38人枠となり、駅西側では1歳児枠を10人増やしたとした。市長は保育士割合は現状共有のためで公立保育園の具体方針は示しておらず、育成保育は定数等を踏まえ総合判断すると答えた。",
+          "answerer_role": "子ども未来部長・市長",
+          "answerer_name": "杉浦めぐみ・山川百合子"
+        }
+      ],
+      "questioner_party": "会派所属なし",
+      "summary": "公共交通を最後に回し、備品購入仕様書と不当要求行為対策、商工会議所会館建て替え補助、待機・保留児童と公立保育園の今後を問うたが、公共交通には至らなかった。",
+      "source_url": "http://www.soka-shigikai.jp/g07_Shitsumon.asp?kaigi=119"
+    },
+    {
+      "id": "soka-2024-02-q-15",
+      "council_session_id": "soka-2024-02",
+      "questioner_name": "中島綾菜",
+      "question_type": "general",
+      "session_day": 24,
+      "question_order": 3,
+      "publish_status": "published",
+      "topics": [
+        {
+          "title": "障害者手帳について",
+          "question_summary": "3種手帳の交付状況と3年推移、再交付手続、申請・更新診断書費用の助成、提示で減免できる公共施設・サービスとホームページ掲載、障害者手帳アプリ「ミライロID」導入への見解を尋ねた。",
+          "answer_summary": "令和5年12月末で身体6,324人・療育1,928人・精神2,625人の計10,877人、合計は令和2年度10,052人から増加傾向とした。紛失等で基本情報に変更がなければ即時再発行可能で、診断書助成は先行事例の情報把握に努め、減免はであいの森一部施設と市立病院駐車場等で周知方法を検討し、ミライロIDは周知と登録を検討すると答えた。",
+          "answerer_role": "健康福祉部長",
+          "answerer_name": "坂田幸夫"
+        },
+        {
+          "title": "口腔ケアについて",
+          "question_summary": "口腔ケアの重要性・周知・取組、成人歯科健診の内容と受診率推移、簡易検査キットやクリーニング併用と医療費影響、乳幼児・学校健診と治療勧告・未治療・口腔崩壊、保育園・学校の歯磨きとフッ化物洗口、保護者への情報提供、通院困難な障がい者等の対応と訪問健診を尋ねた。",
+          "answer_summary": "口腔疾患は全身の健康や健康寿命に関わると認識し、妊婦・乳幼児・成人・口腔がん等の健診や啓発を行うとした。成人歯科健診受診率は令和5年12月末4.3％で過去3年も5％台、簡易キットは先行事例や関係機関の動向を情報収集し、学校の治療勧告は小学校29.9％・中学校20.7％で未治療は36.1％・47.1％、永久歯8本以上虫歯は小学校4人・中学校19人とした。公立保育園では歯磨き・フッ化物洗口を実施しておらず先行自治体等を参考に検討、学校フッ化物洗口は2校で実施校を増やすよう啓発し、訪問成人歯科健診は未実施で可能性やニーズを共有すると答えた。",
+          "answerer_role": "健康福祉部長・教育総務部長・子ども未来部長",
+          "answerer_name": "坂田幸夫・福島博行・杉浦めぐみ"
+        }
+      ],
+      "questioner_party": "立憲民主党草加市議会議員団",
+      "summary": "障害者手帳の交付・再交付・診断書助成・減免施設周知・ミライロID導入と、成人・乳幼児・学校・障がい者の口腔ケアを問うた。",
+      "source_url": "http://www.soka-shigikai.jp/g07_Shitsumon.asp?kaigi=119"
+    },
+    {
+      "id": "soka-2024-02-q-16",
+      "council_session_id": "soka-2024-02",
+      "questioner_name": "田川浩司",
+      "question_type": "general",
+      "session_day": 24,
+      "question_order": 4,
+      "publish_status": "published",
+      "topics": [
+        {
+          "title": "固定資産税及び都市計画税の誤徴収に関わる事柄について",
+          "question_summary": "追加課税の収納状況と未納件数・税額、未納者対応、還付金・還付加算金の内訳と総額、還付日程と方法、再発防止策、令和6年度予算・財政への影響を尋ねた。",
+          "answer_summary": "追加課税2億5,488万3,670円に対し収納済2億4,724万9,502円で収納率97.0％、未納は1,230件・763万4,168円で督促・催告と丁寧な説明・分割案内を行い、資力がある未納者には滞納処分も視野に入れるとした。還付総額は本税相当5億6,182万5,000円と加算金等3億5,474万7,000円の計9億1,657万2,000円で令和6年度中に概ね終える見込み、再発防止は複数人チェックと全件調査・照合を徹底し、過誤納還付金8億6,405万9,000円は全て一般財源で財政影響は非常に大きいと答えた。",
+          "answerer_role": "総務部長・総合政策部長",
+          "answerer_name": "柳川勝巳・津曲幸雄"
+        },
+        {
+          "title": "公有資産の有効活用について",
+          "question_summary": "公共施設駐車場の一般開放・有料化検討と実施できない理由、本庁舎地下駐車場とそうか公園駐車場の有料化、公民連携で想定する複合施設、公用車駐車場立体化、草加消防署跡地活用、公民連携推進室の人数・分掌・設置期間を尋ねた。",
+          "answer_summary": "本庁舎・文化会館・そうか公園等で検討したが収益見通しや受益者負担の整理不足等で未実施とし、本庁舎は条例見直しやセキュリティ等の課題、そうか公園は試行的運用を含め先行導入を検討するとした。複合施設の具体的検討はなく案件ごとに検討し、公用車駐車場立体化は費用対効果から難しいとし、消防署跡地は計画未定で消防組合・地元と協議、公民連携推進室は3名程度で少なくとも数年設置すると答えた。",
+          "answerer_role": "総合政策部長",
+          "answerer_name": "津曲幸雄"
+        },
+        {
+          "title": "SDGsへの取組について",
+          "question_summary": "SDGs未来都市エントリーの目的、選定のメリット・デメリット、選考内容、提案タイトルと主要内容、日程、選定後の実施計画、市民・ステークホルダー連携、カーボンニュートラル事業、不選定時の取組を尋ねた。",
+          "answer_summary": "「だれもが幸せなまち」を内外に示し連携を広げるため応募し、メリットは認知拡大と交付金申請枠拡大、モデル事業は初年度補助がある一方その後の財源確保が課題とした。提案は人づくりを中心に子どもの提案実践や推進協議会等を構想し、令和6年2月26日応募・5〜6月結果公表予定、選定後は未来都市計画を策定して3年間進捗評価し、不選定でもSDGs達成に取り組み再募集時は再び目指すと答えた。",
+          "answerer_role": "総合政策部長",
+          "answerer_name": "津曲幸雄"
+        },
+        {
+          "title": "市長の政治姿勢について",
+          "question_summary": "運営と経営の違い、経営理念・指針・方針、市の商品・サービス価値、人・物・金の捉え方と職員離職・職場環境・取引先・成長、設備投資と資金繰り、マネジメントの肝、事業総点検の内容・外部人材・継続性、改革の痛み、給与減額の真意、消防署入札不調と日程、給食食材費支援の継続を尋ねた。",
+          "answer_summary": "経営は地域全体を活性化し魅力を高め続けることとし、理念は「だれもが幸せなまち　草加」、指針は総合振興計画、方針は三つの考え方と五つの力とした。離職率は令和5年度見込み3.04％で働きやすい環境整備を進め、築30年超施設が約64％で長寿命化・複合化等と歳入確保・歳出削減を進め、事業総点検は一次から四次点検を経て令和7年度以降予算へ反映し継続も検討するとした。痛みは改革の市民影響を指し給与減額は姿勢を示すため、消防署供用開始は令和8年度へずれ込み、給食食材費支援は令和6年9月まで実施し以後は状況を注視すると答えた。",
+          "answerer_role": "市長",
+          "answerer_name": "山川百合子"
+        }
+      ],
+      "questioner_party": "SOKA新政議員団",
+      "summary": "固定資産税等の誤徴収の追加課税・還付・再発防止、駐車場有料化など公有資産活用、SDGs未来都市エントリー、市長の経営視点・事業総点検・給与減額等を問うた。",
+      "source_url": "http://www.soka-shigikai.jp/g07_Shitsumon.asp?kaigi=119"
+    }
+  ],
+  "committee_meetings": [
+    {
+      "id": "soka-2024-02-yosan-tokubetsu-2024-03-12",
+      "committee_slug": "yosan-tokubetsu",
+      "committee_name": "一般会計予算特別委員会",
+      "meeting_date": "2024-03-12",
+      "title": "令和6年2月定例会 一般会計予算特別委員会（付託議案2件の審査）",
+      "summary": "付託議案2件（第7号議案・第７号議案）を審査し、審査結果は原案のとおり可決1件でした（委員会会議録）。",
+      "source_url": "http://www.soka-shigikai.jp/voices/cgi/voiweb.exe?ACT=200&KENSAKU=1&SORT=0&KTYP=0,1,2,3&KGTP=3&FYY=2024&TYY=2024&TITL=%97%5C%8EZ%93%C1%95%CA&TITL_SUBT=%97%DF%98a%81@%82U%94N%81@%81@%82Q%8C%8E%81@%97%5C%8EZ%93%C1%95%CA%88%CF%88%F5%89%EF%81%7C03%8C%8E12%93%FA-06%8D%86&KGNO=797&FINO=2432&HUID=377772&UNID=K_R06031220061",
+      "publish_status": "published"
+    },
+    {
+      "id": "soka-2024-02-kensetsu-kankyo-2024-03-11",
+      "committee_slug": "kensetsu-kankyo",
+      "committee_name": "建設環境委員会",
+      "meeting_date": "2024-03-11",
+      "title": "令和6年2月定例会 建設環境委員会（付託議案16件の審査）",
+      "summary": "付託議案16件（第2号議案・第２号議案・第3号議案・第３号議案・第4号議案・第４号議案・第8号議案・第８号議案・第9号議案・第９号議案・第10号議案・第14号議案・第16号議案・第19号議案・第26号議案・第28号議案）を審査し、審査結果は原案のとおり可決11件でした（委員会会議録）。あわせて請願第1号は採択としました。",
+      "source_url": "http://www.soka-shigikai.jp/voices/cgi/voiweb.exe?ACT=200&KENSAKU=1&SORT=0&KTYP=0,1,2,3&KGTP=3&FYY=2024&TYY=2024&TITL=%8C%9A%90%DD%8A%C2%8B%AB&TITL_SUBT=%97%DF%98a%81@%82U%94N%81@%81@%82R%8C%8E%81@%8C%9A%90%DD%8A%C2%8B%AB%88%CF%88%F5%89%EF%81%7C03%8C%8E11%93%FA-01%8D%86&KGNO=800&FINO=2431&HUID=377618&UNID=K_R06031111011",
+      "publish_status": "published"
+    },
+    {
+      "id": "soka-2024-02-fukushi-kodomo-2024-03-08",
+      "committee_slug": "fukushi-kodomo",
+      "committee_name": "福祉子ども委員会",
+      "meeting_date": "2024-03-08",
+      "title": "令和6年2月定例会 福祉子ども委員会（付託議案17件の審査）",
+      "summary": "付託議案17件（第2号議案・第２号議案・第5号議案・第５号議案・第6号議案・第６号議案・第11号議案・第12号議案・第13号議案・第15号議案・第20号議案・第21号議案・第22号議案・第23号議案・第24号議案・第25号議案・第33号議案）を審査し、審査結果は原案のとおり可決14件でした（委員会会議録）。",
+      "source_url": "http://www.soka-shigikai.jp/voices/cgi/voiweb.exe?ACT=200&KENSAKU=1&SORT=0&KTYP=0,1,2,3&KGTP=3&FYY=2024&TYY=2024&TITL=%95%9F%8E%83%8Eq%82%C7%82%E0&TITL_SUBT=%97%DF%98a%81@%82U%94N%81@%81@%82R%8C%8E%81@%95%9F%8E%83%8Eq%82%C7%82%E0%88%CF%88%F5%89%EF%81%7C03%8C%8E08%93%FA-01%8D%86&KGNO=799&FINO=2430&HUID=376988&UNID=K_R06030812011",
+      "publish_status": "published"
+    },
+    {
+      "id": "soka-2024-02-somu-bunkyo-2024-03-07",
+      "committee_slug": "somu-bunkyo",
+      "committee_name": "総務文教委員会",
+      "meeting_date": "2024-03-07",
+      "title": "令和6年2月定例会 総務文教委員会（付託議案8件の審査）",
+      "summary": "付託議案8件（第2号議案・第２号議案・第17号議案・第18号議案・第27号議案・第29号議案・第30号議案・第31号議案）を審査し、審査結果は原案のとおり可決7件でした（委員会会議録）。あわせて請願第2号は不採択としました。",
+      "source_url": "http://www.soka-shigikai.jp/voices/cgi/voiweb.exe?ACT=200&KENSAKU=1&SORT=0&KTYP=0,1,2,3&KGTP=3&FYY=2024&TYY=2024&TITL=%91%8D%96%B1&TITL_SUBT=%97%DF%98a%81@%82U%94N%81@%81@%82R%8C%8E%81@%91%8D%96%B1%95%B6%8B%B3%88%CF%88%F5%89%EF%81%7C03%8C%8E07%93%FA-01%8D%86&KGNO=798&FINO=2429&HUID=376732&UNID=K_R06030710011",
+      "publish_status": "published"
+    },
+    {
+      "id": "soka-2024-02-yosan-tokubetsu-2024-03-05",
+      "committee_slug": "yosan-tokubetsu",
+      "committee_name": "一般会計予算特別委員会",
+      "meeting_date": "2024-03-05",
+      "title": "令和6年2月定例会 一般会計予算特別委員会（第7号議案の審査）",
+      "summary": "第7号議案 令和6年度草加市一般会計予算の審査を行いました。採決は最終日（2024-03-12）の委員会で行われました（委員会会議録）。",
+      "source_url": "http://www.soka-shigikai.jp/voices/cgi/voiweb.exe?ACT=200&KENSAKU=1&SORT=0&KTYP=0,1,2,3&KGTP=3&FYY=2024&TYY=2024&TITL=%97%5C%8EZ%93%C1%95%CA&TITL_SUBT=%97%DF%98a%81@%82U%94N%81@%81@%82Q%8C%8E%81@%97%5C%8EZ%93%C1%95%CA%88%CF%88%F5%89%EF%81%7C03%8C%8E05%93%FA-05%8D%86&KGNO=797&FINO=2427&HUID=376461&UNID=K_R06030520051",
+      "publish_status": "published"
+    },
+    {
+      "id": "soka-2024-02-yosan-tokubetsu-2024-03-04",
+      "committee_slug": "yosan-tokubetsu",
+      "committee_name": "一般会計予算特別委員会",
+      "meeting_date": "2024-03-04",
+      "title": "令和6年2月定例会 一般会計予算特別委員会（第7号議案の審査）",
+      "summary": "第7号議案 令和6年度草加市一般会計予算の審査を行いました。採決は最終日（2024-03-12）の委員会で行われました（委員会会議録）。",
+      "source_url": "http://www.soka-shigikai.jp/voices/cgi/voiweb.exe?ACT=200&KENSAKU=1&SORT=0&KTYP=0,1,2,3&KGTP=3&FYY=2024&TYY=2024&TITL=%97%5C%8EZ%93%C1%95%CA&TITL_SUBT=%97%DF%98a%81@%82U%94N%81@%81@%82Q%8C%8E%81@%97%5C%8EZ%93%C1%95%CA%88%CF%88%F5%89%EF%81%7C03%8C%8E04%93%FA-04%8D%86&KGNO=797&FINO=2426&HUID=375554&UNID=K_R06030420041",
+      "publish_status": "published"
+    },
+    {
+      "id": "soka-2024-02-yosan-tokubetsu-2024-03-01",
+      "committee_slug": "yosan-tokubetsu",
+      "committee_name": "一般会計予算特別委員会",
+      "meeting_date": "2024-03-01",
+      "title": "令和6年2月定例会 一般会計予算特別委員会（第7号議案の審査）",
+      "summary": "第7号議案 令和6年度草加市一般会計予算の審査を行いました。採決は最終日（2024-03-12）の委員会で行われました（委員会会議録）。",
+      "source_url": "http://www.soka-shigikai.jp/voices/cgi/voiweb.exe?ACT=200&KENSAKU=1&SORT=0&KTYP=0,1,2,3&KGTP=3&FYY=2024&TYY=2024&TITL=%97%5C%8EZ%93%C1%95%CA&TITL_SUBT=%97%DF%98a%81@%82U%94N%81@%81@%82Q%8C%8E%81@%97%5C%8EZ%93%C1%95%CA%88%CF%88%F5%89%EF%81%7C03%8C%8E01%93%FA-03%8D%86&KGNO=797&FINO=2425&HUID=374853&UNID=K_R06030120031",
+      "publish_status": "published"
+    },
+    {
+      "id": "soka-2024-02-yosan-tokubetsu-2024-02-29",
+      "committee_slug": "yosan-tokubetsu",
+      "committee_name": "一般会計予算特別委員会",
+      "meeting_date": "2024-02-29",
+      "title": "令和6年2月定例会 一般会計予算特別委員会（第7号議案の審査）",
+      "summary": "第7号議案 令和6年度草加市一般会計予算の審査を行いました。採決は最終日（2024-03-12）の委員会で行われました（委員会会議録）。",
+      "source_url": "http://www.soka-shigikai.jp/voices/cgi/voiweb.exe?ACT=200&KENSAKU=1&SORT=0&KTYP=0,1,2,3&KGTP=3&FYY=2024&TYY=2024&TITL=%97%5C%8EZ%93%C1%95%CA&TITL_SUBT=%97%DF%98a%81@%82U%94N%81@%81@%82Q%8C%8E%81@%97%5C%8EZ%93%C1%95%CA%88%CF%88%F5%89%EF%81%7C02%8C%8E29%93%FA-02%8D%86&KGNO=797&FINO=2424&HUID=374098&UNID=K_R06022920021",
+      "publish_status": "published"
+    },
+    {
+      "id": "soka-2024-02-yosan-tokubetsu-2024-02-21",
+      "committee_slug": "yosan-tokubetsu",
+      "committee_name": "一般会計予算特別委員会",
+      "meeting_date": "2024-02-21",
+      "title": "令和6年2月定例会 一般会計予算特別委員会（正・副委員長の互選）",
+      "summary": "設置に伴い正・副委員長の互選を行いました。付託議案は第7号議案です（委員会会議録）。",
+      "source_url": "http://www.soka-shigikai.jp/voices/cgi/voiweb.exe?ACT=200&KENSAKU=1&SORT=0&KTYP=0,1,2,3&KGTP=3&FYY=2024&TYY=2024&TITL=%97%5C%8EZ%93%C1%95%CA&TITL_SUBT=%97%DF%98a%81@%82U%94N%81@%81@%82Q%8C%8E%81@%97%5C%8EZ%93%C1%95%CA%88%CF%88%F5%89%EF%81%7C02%8C%8E21%93%FA-01%8D%86&KGNO=797&FINO=2421&HUID=374011&UNID=K_R06022120011",
+      "publish_status": "published"
+    }
+  ],
+  "bill_contents": [
+    {
+      "id": "soka-2024-02-bill-1-normal",
+      "bill_id": "soka-2024-02-bill-1",
+      "difficulty_level": "normal",
+      "title": "住民税均等割のみ課税世帯への給付金7.4億円",
+      "summary": "重点支援地方交付金7億3,993万2千円を財源に、住民税均等割のみ課税世帯給付金等給付事業へ同額を計上し、一般会計総額を954億3,723万6千円とした。",
+      "content": "歳入は国庫支出金の重点支援地方交付金7億3,993万2千円のみで、歳出は臨時給付費の住民税均等割のみ課税世帯給付金等給付事業に全額を充てた。補正前946億9,730万4千円から同額を増額し、補正後は954億3,723万6千円。\n\n開会日の2月21日に委員会付託を省略して採決され、原案可決となった。"
+    },
+    {
+      "id": "soka-2024-02-bill-2-normal",
+      "bill_id": "soka-2024-02-bill-2",
+      "difficulty_level": "normal",
+      "title": "年度末整理で一般会計を13億円減額",
+      "summary": "歳入歳出を13億84万9千円減額し総額941億3,638万7千円とした。スポーツ施設整備事業5億7,398万1千円や土木費の減額が大きい一方、生活保護事業は3億8,990万4千円増えた。",
+      "content": "主な歳出減は総務費6億9,574万円（うちスポーツ施設整備事業△5億7,398万1千円）、土木費5億4,269万2千円。民生費は生活保護事業3億8,990万4千円増などと幼稚園・保育関係の減が相殺し△890万2千円。歳入では財政調整基金繰入金を10億2,180万3千円、市債を6億3,690万円減らした。\n\nあわせてスポーツ施設整備事業（市民温水プール建設等）の継続費期間を令和7年度までから令和5年度までに短縮し総額2億3,089万円に変更、新田駅東口土地区画整理事業7億8,504万2千円など8事業に繰越明許費を設定した。"
+    },
+    {
+      "id": "soka-2024-02-bill-3-normal",
+      "bill_id": "soka-2024-02-bill-3",
+      "difficulty_level": "normal",
+      "title": "アコス地下駐車場へ繰越金2,424万円を追加",
+      "summary": "繰越金2,424万円をアコス地下駐車場事業費に充て、駐車場事業特別会計を2億1,562万4千円とした。受変電設備等改修の継続費総額は2億205万円。",
+      "content": "補正前1億9,138万4千円に2,424万円を増額。歳入は繰越金、歳出はアコス地下駐車場事業費で全額対応する。シティパーキングアコス維持管理事業（アコス地下駐車場受変電設備等改修工事・監理業務委託）の継続費は令和5〜6年度で総額2億205万円（令和5年度1億2,037万5千円、令和6年度8,167万5千円）と示された。"
+    },
+    {
+      "id": "soka-2024-02-bill-4-normal",
+      "bill_id": "soka-2024-02-bill-4",
+      "difficulty_level": "normal",
+      "title": "新田駅西口区画整理を3億2,700万円減額",
+      "summary": "事業費を3億2,700万円減額し総額14億3,529万7千円とした。公共施設整備等関連事業5億1,745万5千円は翌年度へ繰り越す。",
+      "content": "減額内訳は事業推進関連事業2,200万円、公共施設整備等関連事業3億500万円。財源は一般会計繰入金9,700万円と土地区画整理事業債2億3,000万円を減らした。公共施設整備等関連事業（工事請負費、補償・補填・賠償金）5億1,745万5千円に繰越明許費を設定した。"
+    },
+    {
+      "id": "soka-2024-02-bill-5-normal",
+      "bill_id": "soka-2024-02-bill-5",
+      "difficulty_level": "normal",
+      "title": "過年度補助金返納金1億4,884万1千円を計上",
+      "summary": "過年度補助金返納金1億4,884万1千円を計上し、国保特別会計を230億1,872万7千円とした。財源は県支出金5,884万2千円と財政調整基金繰入金8,999万9千円。",
+      "content": "補正前228億6,988万6千円から1億4,884万1千円増。歳出は諸支出金の過年度補助金返納金で、国民健康保険事業費納付金は保険給付費等交付金の増に伴う財源振替のみで金額は変わらない。"
+    },
+    {
+      "id": "soka-2024-02-bill-6-normal",
+      "bill_id": "soka-2024-02-bill-6",
+      "difficulty_level": "normal",
+      "title": "介護保険一般事務410万円を翌年度へ繰越",
+      "summary": "歳入歳出額の増減はなく、介護保険一般事務410万円について繰越明許費を設定する補正。",
+      "content": "議案の概要に示された内容は、通常事業（予算成立後の事由）として介護保険一般事務410万円の繰越明許費設定のみ。金額の増減を伴う補正項目は示されていない。"
+    },
+    {
+      "id": "soka-2024-02-bill-7-normal",
+      "bill_id": "soka-2024-02-bill-7",
+      "difficulty_level": "normal",
+      "title": "一般会計895億6,500万円（前年度比1.3％増）",
+      "summary": "令和6年度当初予算は895億6,500万円で、前年度当初88,426,000千円から11億3,900万円（1.3％）増えた。",
+      "content": "議案の概要の当初予算一覧（第7〜13号議案）で示された額は895億6,500万円で、前年度当初88,426,000千円から11億3,900万円（1.3％）増えた。一般会計と特別会計を合わせた合計は1,369億8,620万9千円で、前年度比13億8,571万5千円（1.0％）増。\n\n第7号議案（一般会計）は開会日に一般会計予算特別委員会へ付託され、他の当初予算とともに3月21日に原案可決となった。"
+    },
+    {
+      "id": "soka-2024-02-bill-8-normal",
+      "bill_id": "soka-2024-02-bill-8",
+      "difficulty_level": "normal",
+      "title": "新田西部区画整理4,781万5千円（31.1％減）",
+      "summary": "令和6年度当初予算は4,781万5千円で、前年度6,942万1千円から2,160万6千円（31.1％）減った。",
+      "content": "議案の概要の当初予算一覧（第7〜13号議案）で示された額は4,781万5千円で、前年度6,942万1千円から2,160万6千円（31.1％）減った。一般会計と特別会計を合わせた合計は1,369億8,620万9千円で、前年度比13億8,571万5千円（1.0％）増。\n\n第7号議案（一般会計）は開会日に一般会計予算特別委員会へ付託され、他の当初予算とともに3月21日に原案可決となった。"
+    },
+    {
+      "id": "soka-2024-02-bill-9-normal",
+      "bill_id": "soka-2024-02-bill-9",
+      "difficulty_level": "normal",
+      "title": "駐車場事業2億3,362万1千円（22.1％増）",
+      "summary": "令和6年度当初予算は2億3,362万1千円で、前年度1億9,138万4千円から4,223万7千円（22.1％）増えた。",
+      "content": "議案の概要の当初予算一覧（第7〜13号議案）で示された額は2億3,362万1千円で、前年度1億9,138万4千円から4,223万7千円（22.1％）増えた。一般会計と特別会計を合わせた合計は1,369億8,620万9千円で、前年度比13億8,571万5千円（1.0％）増。\n\n第7号議案（一般会計）は開会日に一般会計予算特別委員会へ付託され、他の当初予算とともに3月21日に原案可決となった。"
+    },
+    {
+      "id": "soka-2024-02-bill-10-normal",
+      "bill_id": "soka-2024-02-bill-10",
+      "difficulty_level": "normal",
+      "title": "新田駅西口区画整理15億6,944万6千円（10.9％減）",
+      "summary": "令和6年度当初予算は15億6,944万6千円で、前年度17億6,229万7千円から1億9,285万1千円（10.9％）減った。",
+      "content": "議案の概要の当初予算一覧（第7〜13号議案）で示された額は15億6,944万6千円で、前年度17億6,229万7千円から1億9,285万1千円（10.9％）減った。一般会計と特別会計を合わせた合計は1,369億8,620万9千円で、前年度比13億8,571万5千円（1.0％）増。\n\n第7号議案（一般会計）は開会日に一般会計予算特別委員会へ付託され、他の当初予算とともに3月21日に原案可決となった。"
+    },
+    {
+      "id": "soka-2024-02-bill-11-normal",
+      "bill_id": "soka-2024-02-bill-11",
+      "difficulty_level": "normal",
+      "title": "国民健康保険222億2,669万7千円（2.8％減）",
+      "summary": "令和6年度当初予算は222億2,669万7千円で、前年度228億7,040万5千円から6億4,370万8千円（2.8％）減った。",
+      "content": "議案の概要の当初予算一覧（第7〜13号議案）で示された額は222億2,669万7千円で、前年度228億7,040万5千円から6億4,370万8千円（2.8％）減った。一般会計と特別会計を合わせた合計は1,369億8,620万9千円で、前年度比13億8,571万5千円（1.0％）増。\n\n第7号議案（一般会計）は開会日に一般会計予算特別委員会へ付託され、他の当初予算とともに3月21日に原案可決となった。"
+    },
+    {
+      "id": "soka-2024-02-bill-12-normal",
+      "bill_id": "soka-2024-02-bill-12",
+      "difficulty_level": "normal",
+      "title": "介護保険195億3,992万9千円（4.1％増）",
+      "summary": "令和6年度当初予算は195億3,992万9千円で、前年度187億6,496万9千円から7億7,496万円（4.1％）増えた。第9期介護保険料の改定（第21号議案）と同会期の予算。",
+      "content": "議案の概要の当初予算一覧（第7〜13号議案）で示された額は195億3,992万9千円で、前年度187億6,496万9千円から7億7,496万円（4.1％）増えた。第9期介護保険料の改定（第21号議案）と同会期の予算。一般会計と特別会計を合わせた合計は1,369億8,620万9千円で、前年度比13億8,571万5千円（1.0％）増。\n\n第7号議案（一般会計）は開会日に一般会計予算特別委員会へ付託され、他の当初予算とともに3月21日に原案可決となった。"
+    },
+    {
+      "id": "soka-2024-02-bill-13-normal",
+      "bill_id": "soka-2024-02-bill-13",
+      "difficulty_level": "normal",
+      "title": "後期高齢者医療38億370万1千円（8.2％増）",
+      "summary": "令和6年度当初予算は38億370万1千円で、前年度35億1,601万8千円から2億8,768万3千円（8.2％）増えた。",
+      "content": "議案の概要の当初予算一覧（第7〜13号議案）で示された額は38億370万1千円で、前年度35億1,601万8千円から2億8,768万3千円（8.2％）増えた。一般会計と特別会計を合わせた合計は1,369億8,620万9千円で、前年度比13億8,571万5千円（1.0％）増。\n\n第7号議案（一般会計）は開会日に一般会計予算特別委員会へ付託され、他の当初予算とともに3月21日に原案可決となった。"
+    },
+    {
+      "id": "soka-2024-02-bill-14-normal",
+      "bill_id": "soka-2024-02-bill-14",
+      "difficulty_level": "normal",
+      "title": "水道事業は純損失1億216万7千円を見込む",
+      "summary": "事業収益46億1,229万8千円、事業費用47億1,446万5千円で当年度純損失1億216万7千円の見込み。給水戸数は12万9,600戸、年間総給水量2,590万㎥を想定する。",
+      "content": "営業収益は給水収益39億6,550万円を中心に43億5,120万円、営業費用46億1,703万5千円で営業損失2億6,583万5千円。資本的支出は建設改良費35億5,173万6千円など37億3,468万8千円、資本的収入8億2,564万2千円で収支不足29億904万6千円。給水戸数は前年度比1,300戸増の12万9,600戸、年間総給水量は20万㎥減の2,590万㎥。"
+    },
+    {
+      "id": "soka-2024-02-bill-15-normal",
+      "bill_id": "soka-2024-02-bill-15",
+      "difficulty_level": "normal",
+      "title": "市立病院は純損失12億376万6千円、繰入金16億円",
+      "summary": "事業収益132億7,526万9千円、事業費用144億7,903万5千円で純損失12億376万6千円の見込み。一般会計からの繰入金は16億円（前年度比1億円減）。",
+      "content": "医業収益120億1,590万1千円（入院74億7,356万9千円、外来38億3,013万4千円）、医業費用139億9,773万2千円で医業損失19億8,183万1千円、医業収支比率85.8％。病床利用率は76.0％、入院延患者数10万5,410人、外来延患者数20万4,820人を想定。資本的支出には病院改築工事費2億9,975万円、固定資産購入費4億7,504万円を含む。"
+    },
+    {
+      "id": "soka-2024-02-bill-16-normal",
+      "bill_id": "soka-2024-02-bill-16",
+      "difficulty_level": "normal",
+      "title": "下水道事業は純損失6,992万6千円、繰入金27億333万7千円",
+      "summary": "事業収益57億6,850万4千円、事業費用58億3,843万円で純損失6,992万6千円の見込み。下水道使用料は27億322万8千円、一般会計繰入金は27億333万7千円。",
+      "content": "営業収益32億9,756万4千円に対し営業費用54億461万3千円（減価償却費33億5,118万円、流域下水道維持管理負担金11億2,400万円など）で営業損失21億704万9千円、営業収支比率61.0％。資本的支出は建設改良費12億5,593万9千円と企業債償還金26億5,124万2千円。水洗化世帯数11万7,500世帯、有収水量2,474万5千㎥を想定。"
+    },
+    {
+      "id": "soka-2024-02-bill-17-normal",
+      "bill_id": "soka-2024-02-bill-17",
+      "difficulty_level": "normal",
+      "title": "地方自治法の条ずれに伴う4条例の文言整理",
+      "summary": "監査委員・公共下水道・水道事業・病院事業の4条例で引用する地方自治法の条番号を第243条の2の2から第243条の2の8へ改める。内容の変更はない。",
+      "content": "地方自治法一部改正で条番号がずれたため、同法を引用する草加市監査委員に関する条例、草加市公共下水道条例の設置等に関する条例、草加市水道事業の設置等に関する条例、草加市病院事業の設置等に関する条例の条文を整備する。施行は令和6年4月1日。"
+    },
+    {
+      "id": "soka-2024-02-bill-18-normal",
+      "bill_id": "soka-2024-02-bill-18",
+      "difficulty_level": "normal",
+      "title": "市長給料30％減額など三役給与を1年間削減",
+      "summary": "令和6年4月1日から1年間、市長の給料を30％減額して月額72万8千円、副市長を10％減額して78万7,500円、教育長を5％減額して71万2,500円とする。",
+      "content": "市の財政状況等に鑑みた特例条例。減額期間は令和6年4月1日〜令和7年3月31日で、公布日から施行し令和7年3月31日限りで失効する。議員提出の政務活動費半減（議第1号議案）と同趣旨の財政対応として同会期に可決された。"
+    },
+    {
+      "id": "soka-2024-02-bill-19-normal",
+      "bill_id": "soka-2024-02-bill-19",
+      "difficulty_level": "normal",
+      "title": "既存不適格建築物の制限緩和認定手数料2万7千円を新設",
+      "summary": "大規模修繕等に伴う接道義務・道路内建築制限の緩和認定について、審査手数料を各2万7千円と定める。令和6年4月1日施行。",
+      "content": "建築基準法等改正で創設された認定制度に対応する手数料新設。無接道敷地でも利用可能な通路で建築基準法上の道路につながる場合や、通行に支障のない庇が道路に出ている場合に、安全性確保を前提に現行基準の遡及適用を緩和する認定の審査料。あわせて引用法律名を「建築物のエネルギー消費性能の向上等に関する法律」に改める。"
+    },
+    {
+      "id": "soka-2024-02-bill-20-normal",
+      "bill_id": "soka-2024-02-bill-20",
+      "difficulty_level": "normal",
+      "title": "介護保険施設入所者へ医療費助成の住所地特例を適用",
+      "summary": "特別養護老人ホーム等の介護保険施設に入所した重度心身障害者について、入所前の市町村が医療費助成を続ける住所地特例を適用する。公布日施行。",
+      "content": "障害者総合支援法の制度に合わせ、既に適用している障害者支援施設等に加え、特別養護老人ホーム・老人保健施設・介護医療院・有料老人ホーム等への入所者にも住所地特例を広げる。あわせて、他自治体の医療費助成を現に受けている者は支給対象外であることを条文に明記する（現行でも二重支給はない）。"
+    },
+    {
+      "id": "soka-2024-02-bill-21-normal",
+      "bill_id": "soka-2024-02-bill-21",
+      "difficulty_level": "normal",
+      "title": "介護保険料基準額を月額5,980円へ改定（第9期）",
+      "summary": "第9期（令和6〜8年度）の介護保険料は13段階とし、基準額（第5段階）は月額5,980円・年額7万1,760円で、第8期より月580円上がる。",
+      "content": "介護保険法施行令改正による基準所得金額の見直しと第9期事業計画策定に伴う改定。年額保険料は第1段階3万2,650円から第13段階17万2,220円までの13段階。低所得者軽減後の額も第1段階1万9,440円→2万450円などに改める。令和6年4月1日施行、令和6年度以後の保険料に適用。"
+    },
+    {
+      "id": "soka-2024-02-bill-22-normal",
+      "bill_id": "soka-2024-02-bill-22",
+      "difficulty_level": "normal",
+      "title": "ケアマネ1人当たり取扱件数を35から44へ拡大",
+      "summary": "指定居宅介護支援事業所の介護支援専門員1人当たり取扱件数を35以下から44以下（システム利用＋事務職員配置で49以下）に拡大するなど、省令改正に合わせ基準を見直す。",
+      "content": "主な改正は、ケアマネ配置基準の拡大、管理者が兼務できる事業所を同一敷地内に限らないこと、身体的拘束等の原則禁止と記録義務の新設、要件を満たせば2月に1回のテレビ電話等モニタリングを可能とすること、重要事項のウェブサイト掲載義務（令和7年4月1日施行）。市内の指定居宅介護支援事業者は47事業所（令和6年1月現在）。施行は令和6年4月1日。"
+    },
+    {
+      "id": "soka-2024-02-bill-23-normal",
+      "bill_id": "soka-2024-02-bill-23",
+      "difficulty_level": "normal",
+      "title": "介護予防ケアプランを居宅介護支援事業者も作成可能に",
+      "summary": "要支援者の介護予防サービス計画を作成する指定介護予防支援事業者に、地域包括支援センターに加え指定居宅介護支援事業者もなれるよう人員基準等を新設する。",
+      "content": "指定を受ける居宅介護支援事業者は介護支援専門員を1人以上置き、管理者は支障がない場合に限り兼務可能。市への情報提供義務、身体的拘束等の原則禁止と記録、6月に1回のテレビ電話等モニタリング、重要事項のウェブサイト掲載義務（令和7年4月1日施行）も定める。対象は居宅介護支援事業者47・地域包括支援センター8事業所。施行は令和6年4月1日。"
+    },
+    {
+      "id": "soka-2024-02-bill-24-normal",
+      "bill_id": "soka-2024-02-bill-24",
+      "difficulty_level": "normal",
+      "title": "地域密着型サービスの協力医療機関連携と身体拘束適正化",
+      "summary": "要介護者向け地域密着型サービス（市内45事業所）について、協力医療機関との連携強化、身体的拘束等の適正化措置、管理者の兼務範囲拡大などを定める。",
+      "content": "施設内で対応可能な医療範囲を超えた場合に協力医療機関が診療体制を常時確保すること（令和9年3月31日まで努力義務）、多機能系サービスの身体拘束適正化（委員会・指針・研修）、訪問・通所系の身体拘束原則禁止と記録、安全・質確保と職員負担軽減を検討する委員会設置、重要事項のウェブサイト掲載（令和7年4月1日施行）などを新設・改正。施行は令和6年4月1日。"
+    },
+    {
+      "id": "soka-2024-02-bill-25-normal",
+      "bill_id": "soka-2024-02-bill-25",
+      "difficulty_level": "normal",
+      "title": "介護予防の地域密着型サービスにも同内容の基準改正",
+      "summary": "要支援者向け地域密着型介護予防サービス（市内20事業所）に、第24号議案と同内容の協力医療機関連携・身体拘束適正化・管理者兼務拡大等を適用する。",
+      "content": "協力医療機関との連携強化に努めること、多機能系の身体拘束適正化措置、訪問・通所系の身体拘束原則禁止と記録、安全・質・負担軽減の委員会設置、重要事項のウェブサイト掲載（令和7年4月1日施行）、管理者兼務範囲の拡大を定める。施行は令和6年4月1日。"
+    },
+    {
+      "id": "soka-2024-02-bill-26-normal",
+      "bill_id": "soka-2024-02-bill-26",
+      "difficulty_level": "normal",
+      "title": "オープンカフェや駐輪器具の道路占用料を新設",
+      "summary": "歩行者利便増進道路（ほこみち）での食事・購買施設と、自転車等の駐車器具について占用料を新設する。額は近傍類似土地の時価Aに所定率を乗じた額で、令和6年6月1日施行。",
+      "content": "にぎわい創出に向けた道路空間利活用の多様化に対応。草加市では松原団地記念公園横の市道（松原三丁目3番地先）一部を令和5年5月にほこみち指定している。占用料は1㎡・1年当たり、施設の設置場所によりA×0.004〜0.025、駐車器具はA×0.025（Aは近傍類似の土地の時価）。"
+    },
+    {
+      "id": "soka-2024-02-bill-27-normal",
+      "bill_id": "soka-2024-02-bill-27",
+      "difficulty_level": "normal",
+      "title": "DV防止法改正に伴う市営住宅条例の引用整理",
+      "summary": "配偶者暴力防止法の改正に合わせ引用条文を第10条第1項又は第10条の2とし、「婦人保護施設」を「女性自立支援施設」、「婦人相談所」を「女性相談支援センター」に改める。内容変更なし。",
+      "content": "法律改正で引用箇所が2か所に分かれたことと用語変更への対応で、制度内容は変わらない。施行は令和6年4月1日。"
+    },
+    {
+      "id": "soka-2024-02-bill-28-normal",
+      "bill_id": "soka-2024-02-bill-28",
+      "difficulty_level": "normal",
+      "title": "水道法所管移管に伴い「厚生労働省令」を「国土交通省令」へ",
+      "summary": "水道法の所管が厚生労働省から国土交通省・環境省へ移ることに伴い、給水装置に関する引用語句を改める。市の事務への影響はない。",
+      "content": "水道法第16条の2第3項の「厚生労働省令で定める給水装置」を「国土交通省令で定める給水装置」に改める文言整理。施行は令和6年4月1日。"
+    },
+    {
+      "id": "soka-2024-02-bill-29-normal",
+      "bill_id": "soka-2024-02-bill-29",
+      "difficulty_level": "normal",
+      "title": "西棟改修・機械設備工事を319万円減額変更",
+      "summary": "軽微な設計変更により契約額を1億8,370万円から1億8,051万円へ319万円減額する。相手方は竹内セントラル・正木設備特定建設工事共同企業体。",
+      "content": "草加市西棟改修工事（機械設備工事）の変更契約。原契約1億8,370万円、変更後1億8,051万円。代表構成員は竹内セントラル株式会社（草加市氷川町）、構成員は正木設備株式会社（草加市栄町）。"
+    },
+    {
+      "id": "soka-2024-02-bill-30-normal",
+      "bill_id": "soka-2024-02-bill-30",
+      "difficulty_level": "normal",
+      "title": "西棟改修・電気設備工事を物価変動で1,596万5千円増額",
+      "summary": "急激なインフレーションによる物価・賃金水準変動の精算で、契約額を2億889万円から2億2,485万5,016円へ増額する。相手方は株式会社進誠草加営業所。",
+      "content": "草加市西棟改修工事（電気設備工事）の変更契約。増額は1,596万5,016円で、工事費に対する物価・労務単価等の変動精算によるもの。"
+    },
+    {
+      "id": "soka-2024-02-bill-31-normal",
+      "bill_id": "soka-2024-02-bill-31",
+      "difficulty_level": "normal",
+      "title": "足立区立毛長公園の草加市域203.54㎡分を区域外設置協議",
+      "summary": "足立区立毛長公園（全体15,140.94㎡）のうち草加市瀬崎四丁目20番地先の203.54㎡について、足立区が設置・維持管理費用を負担する協議を議決する。",
+      "content": "地方自治法第244条の3に基づく公の施設の区域外設置協議。公園での行為制限・罰則・占用等は足立区立公園条例に基づき、整備・維持管理費用は足立区負担で草加市の費用負担はない。施設は園路兼河川管理通路、排水施設、高木植栽など。"
+    },
+    {
+      "id": "soka-2024-02-bill-32-normal",
+      "bill_id": "soka-2024-02-bill-32",
+      "difficulty_level": "normal",
+      "title": "教育長・山本好一郎氏の再任に同意",
+      "summary": "令和6年3月31日で任期満了となる教育長山本好一郎氏を引き続き任命することに議会が同意した。委員会付託を省略し3月6日に上程、3月21日に同意。",
+      "content": "地方教育行政の組織及び運営に関する法律第4条第1項に基づく同意人事。議決原文は「同意」で、Liteに同意専用のstatus値がないためstatusは空欄とし統合側判断とする。"
+    },
+    {
+      "id": "soka-2024-02-bill-33-normal",
+      "bill_id": "soka-2024-02-bill-33",
+      "difficulty_level": "normal",
+      "title": "市立病院の選定療養費を初診7,700円・再診3,300円へ",
+      "summary": "紹介受診重点医療機関として公表されることに伴い選定療養費を見直し、令和6年10月1日から医科初診7,700円・再診3,300円、歯科初診5,500円・再診2,090円とする。",
+      "content": "従来は初診2,750円のみの規定だったものを、初診・再診の額を別表で定める形に改める。2月27日提出の追加議案で、施行日以後の初診・再診に適用する。"
+    },
+    {
+      "id": "soka-2024-02-bill-34-normal",
+      "bill_id": "soka-2024-02-bill-34",
+      "difficulty_level": "normal",
+      "title": "図書館費寄附金158万2千円を中央図書館事業へ",
+      "summary": "図書館費寄附金158万2千円を受け入れ、中央図書館の図書館情報サービス・管理運営事業（使用料・賃借料48万2千円、備品購入費110万円）に充てる。一般会計総額は941億3,796万9千円。",
+      "content": "3月19日提出の追加補正。歳入は教育費寄附金（社会教育費寄附金・図書館費寄附金）158万2千円、歳出は教育費・社会教育費・図書館費の同額増。"
+    },
+    {
+      "id": "soka-2024-02-bill-35-normal",
+      "bill_id": "soka-2024-02-bill-35",
+      "difficulty_level": "normal",
+      "title": "能登半島地震の損失を令和5年分として雑損控除可能に",
+      "summary": "令和6年能登半島地震による特例損失金額を、納税者の選択で令和5年に生じた損失として個人市民税の雑損控除に適用できる特例を設ける。公布日施行。",
+      "content": "地方税法等改正に伴う追加議案（3月19日提出）。令和6年度分の申告書に適用を受ける旨の記載がある場合に限り適用し、控除した損失は令和7年度以後の市民税では生じなかったものとみなす二重控除防止の規定も置く。"
+    },
+    {
+      "id": "soka-2024-02-iinkai-1-normal",
+      "bill_id": "soka-2024-02-iinkai-1",
+      "difficulty_level": "normal",
+      "title": "委員会所管を新部局名へ、オンライン手続を可能に",
+      "summary": "福祉子ども委員会の所管を「福祉部、健康推進部及びこども未来部」に改め、公述人申出・会議録作成など委員会手続のオンライン化を可能とする。令和6年4月1日施行。",
+      "content": "議会運営委員会提出。行政組織改正に伴う所管事項の改正と、地方自治法改正に伴う委員会手続オンライン化（電子情報処理組織による申出・文書提出、電磁的記録による会議録、オンライン出席は委員長の許可制など）。現委員の任期・継続審査事件の経過措置も定める。"
+    },
+    {
+      "id": "soka-2024-02-iinkai-2-normal",
+      "bill_id": "soka-2024-02-iinkai-2",
+      "difficulty_level": "normal",
+      "title": "会議規則に目次を付け議会手続のオンライン化を整備",
+      "summary": "地方自治法改正に伴い議会手続のオンライン化規定を整備し、題名の次に目次を付するなど条文の所要の整備を行う。",
+      "content": "議会運営委員会提出。オンラインによる委員会出席・説明・意見陳述に関する許可制への文言整理、会議録の電磁的記録対応、投票効力通知に関する議長定めの追加などと、表記統一等の整備を含む。"
+    },
+    {
+      "id": "soka-2024-02-iinkai-3-normal",
+      "bill_id": "soka-2024-02-iinkai-3",
+      "difficulty_level": "normal",
+      "title": "最低賃金の地域間格差是正と中小企業支援を求める意見書",
+      "summary": "2023年度の最低賃金は加重平均1,004円となったが東京と岩手で220円の格差があるとして、引き上げと格差是正、中小企業支援策の充実を政府に求めた。",
+      "content": "建設環境委員会提出。請願第1号（最低賃金意見書提出を求める請願）の採択に対応する意見書で、内閣総理大臣・財務大臣・厚生労働大臣宛て。社会保険料事業主負担分軽減などの支援策充実も求める。"
+    },
+    {
+      "id": "soka-2024-02-gi-1-normal",
+      "bill_id": "soka-2024-02-gi-1",
+      "difficulty_level": "normal",
+      "title": "政務活動費を1年間月額5万円から2万5千円へ半減",
+      "summary": "市の財政状況等に鑑み、令和6年4月1日から1年間、会派・議員への政務活動費を月額50,000円から25,000円に減額する特例条例。",
+      "content": "公布日から施行し令和7年3月31日限りで失効。市長・副市長・教育長の給与減額（第18号議案）と並ぶ財政対応で、提出者は芝野勝利議員ほか。"
+    },
+    {
+      "id": "soka-2024-02-gi-2-normal",
+      "bill_id": "soka-2024-02-gi-2",
+      "difficulty_level": "normal",
+      "title": "クラファン型ふるさと納税の使途公開と説明責任を求める決議",
+      "summary": "令和5年12月に児童書購入で始まったクラウドファンディング型ふるさと納税について、募集内容への配慮と適切な予算措置、使途の詳細な一般公開を市に強く求めた。",
+      "content": "令和6年度以降も活用事業を多数予定していることを踏まえ、寄附者の想いを的確に反映し、使途等をその都度詳細に公開して説明責任を果たすよう求める決議。"
+    },
+    {
+      "id": "soka-2024-02-gi-3-normal",
+      "bill_id": "soka-2024-02-gi-3",
+      "difficulty_level": "normal",
+      "title": "若者の市販薬オーバードーズ防止を求める意見書",
+      "summary": "市販薬の過量服薬による救急搬送が2018〜2020年に2.3倍に増えたことなどを挙げ、販売時の副作用説明義務化、容量制限、相談窓口紹介、居場所づくりを政府に求めた。",
+      "content": "10代の薬物依存治療患者の主な薬物で市販薬が56.4％（2020年調査）、高校生の60人に1人に過去1年の濫用経験があるとの資料を引用。内閣総理大臣・厚生労働大臣・孤独・孤立対策担当大臣宛て。"
+    },
+    {
+      "id": "soka-2024-02-gi-4-normal",
+      "bill_id": "soka-2024-02-gi-4",
+      "difficulty_level": "normal",
+      "title": "地域の循環資源活用と資源循環体制強化を求める意見書",
+      "summary": "プラスチック・金属・生ごみ・下水汚泥・紙おむつ等の地域循環資源を活かす自治体と民間企業の連携支援、脱炭素で持続可能な適正処理体制への支援拡充を政府に求めた。",
+      "content": "循環型社会形成推進基本法（2000年制定）に基づく取組を踏まえ、地域特性を活かした脱炭素ビジネスやエネルギー自給率向上が新たな付加価値・雇用を生むとして推進を求める。内閣総理大臣・経済産業大臣・環境大臣宛て。"
+    },
+    {
+      "id": "soka-2024-02-seigan-1-normal",
+      "bill_id": "soka-2024-02-seigan-1",
+      "difficulty_level": "normal",
+      "title": "最低賃金意見書の提出を求める請願を採択",
+      "summary": "国への最低賃金引き上げ・格差是正の意見書提出を求める請願が採択され、同会期に建設環境委員会提出の意見書（委第3号議案）が可決された。",
+      "content": "議決結果一覧で正式名と「採択」が確認できる。請願本文は索引対象の公式PDFに含まれていないため、内容は正式名と対応する意見書（委第3号議案：加重平均1,004円、東京と岩手の220円格差是正と中小企業支援）から確認できる範囲に限る。"
+    },
+    {
+      "id": "soka-2024-02-seigan-2-normal",
+      "bill_id": "soka-2024-02-seigan-2",
+      "difficulty_level": "normal",
+      "title": "インボイス廃止意見書を求める請願は不採択",
+      "summary": "インボイス制度の廃止を国に求める意見書を政府へ送付するよう求める請願書は、3月21日の表決で不採択となった。",
+      "content": "議決結果一覧で正式名と「不採択」が確認できる。請願本文は索引対象の公式PDFに含まれていないため、請願の趣旨は正式名の範囲に限って記述する。"
+    },
+    {
+      "id": "soka-2024-02-hokoku-1-normal",
+      "bill_id": "soka-2024-02-hokoku-1",
+      "difficulty_level": "normal",
+      "title": "土地開発公社は公有地取得4,454㎡・5億円を計画",
+      "summary": "令和6年度の公有地取得事業は予定面積4,454㎡・予定事業費5億円、保有土地管理1,598万円などを計画し、収益的収入は462万9千円の予算。",
+      "content": "公有地拡大推進法等に基づく事業計画書・予算書の提出報告。附帯等事業として保有土地賃貸等462万6千円、貸付土地管理50万円を計上。議決対象ではなく報告として提出された。"
+    },
+    {
+      "id": "soka-2024-02-hokoku-2-normal",
+      "bill_id": "soka-2024-02-hokoku-2",
+      "difficulty_level": "normal",
+      "title": "スポーツ協会は市民の60％が週1回運動する目標へ重点施策",
+      "summary": "第二次草加市スポーツ推進基本方針の初年度として、新発想のスポーツカルチャー提案、情報リテラシー向上、障がい者スポーツ再編を重点施策とする。経常収益は3億9,529万6千円の予算。",
+      "content": "健康づくりスポーツ教室24事業、種目別教室38事業、キッズクラブや放課後スポーツチャレンジ27事業などを計画。令和6年度からソフトテニスコースを新設し、水泳関連は市民温水プール休止中のため小学校プールを借用して実施する。議決対象ではなく報告。"
+    },
+    {
+      "id": "soka-2024-02-hokoku-3-normal",
+      "bill_id": "soka-2024-02-hokoku-3",
+      "difficulty_level": "normal",
+      "title": "文化協会は文化芸術振興条例10周年を重点に事業展開",
+      "summary": "令和6年度は草加市文化芸術振興条例10周年の節目として市や地域団体と連携し、国際ハープフェスティバル2024（11月16・17日）などを実施する。経常収益は2億5,750万7千円の予算。",
+      "content": "重点項目は健全な協会運営、長期的視野の芸術文化振興、人材育成、働き方改革。草加市文化会館を拠点に舞台芸術鑑賞、ハープを通じた音楽事業、アウトリーチ等を行う。議決対象ではなく報告として提出された。"
+    }
+  ],
+  "faction_stances": [],
+  "bill_member_stances": [],
+  "committee_meeting_topics": [
+    {
+      "id": "soka-2024-02-yosan-tokubetsu-2024-03-12-topic-1",
+      "meeting_id": "soka-2024-02-yosan-tokubetsu-2024-03-12",
+      "title": "第7号議案 令和6年度草加市一般会計予算",
+      "summary": "審査を行いました（採決は最終日）",
+      "topic_order": 1
+    },
+    {
+      "id": "soka-2024-02-yosan-tokubetsu-2024-03-12-topic-2",
+      "meeting_id": "soka-2024-02-yosan-tokubetsu-2024-03-12",
+      "title": "第７号議案",
+      "summary": "審査結果: 原案のとおり可決（委員会会議録）",
+      "topic_order": 2
+    },
+    {
+      "id": "soka-2024-02-kensetsu-kankyo-2024-03-11-topic-1",
+      "meeting_id": "soka-2024-02-kensetsu-kankyo-2024-03-11",
+      "title": "第2号議案 令和5年度草加市一般会計補正予算（第11号）",
+      "summary": "審査を行いました",
+      "topic_order": 1
+    },
+    {
+      "id": "soka-2024-02-kensetsu-kankyo-2024-03-11-topic-2",
+      "meeting_id": "soka-2024-02-kensetsu-kankyo-2024-03-11",
+      "title": "第２号議案",
+      "summary": "審査結果: 原案のとおり可決（委員会会議録）",
+      "topic_order": 2
+    },
+    {
+      "id": "soka-2024-02-kensetsu-kankyo-2024-03-11-topic-3",
+      "meeting_id": "soka-2024-02-kensetsu-kankyo-2024-03-11",
+      "title": "第3号議案 令和5年度草加市駐車場事業特別会計補正予算（第2号）",
+      "summary": "審査を行いました",
+      "topic_order": 3
+    },
+    {
+      "id": "soka-2024-02-kensetsu-kankyo-2024-03-11-topic-4",
+      "meeting_id": "soka-2024-02-kensetsu-kankyo-2024-03-11",
+      "title": "第３号議案",
+      "summary": "審査結果: 原案のとおり可決（委員会会議録）",
+      "topic_order": 4
+    },
+    {
+      "id": "soka-2024-02-kensetsu-kankyo-2024-03-11-topic-5",
+      "meeting_id": "soka-2024-02-kensetsu-kankyo-2024-03-11",
+      "title": "第4号議案 令和5年度草加都市計画事業新田駅西口土地区画整理事業特別会計補正予算（第3号）",
+      "summary": "審査を行いました",
+      "topic_order": 5
+    },
+    {
+      "id": "soka-2024-02-kensetsu-kankyo-2024-03-11-topic-6",
+      "meeting_id": "soka-2024-02-kensetsu-kankyo-2024-03-11",
+      "title": "第４号議案",
+      "summary": "審査結果: 原案のとおり可決（委員会会議録）",
+      "topic_order": 6
+    },
+    {
+      "id": "soka-2024-02-kensetsu-kankyo-2024-03-11-topic-7",
+      "meeting_id": "soka-2024-02-kensetsu-kankyo-2024-03-11",
+      "title": "第8号議案 令和6年度草加都市計画新田西部土地区画整理事業特別会計予算",
+      "summary": "審査を行いました",
+      "topic_order": 7
+    },
+    {
+      "id": "soka-2024-02-kensetsu-kankyo-2024-03-11-topic-8",
+      "meeting_id": "soka-2024-02-kensetsu-kankyo-2024-03-11",
+      "title": "第８号議案",
+      "summary": "審査結果: 原案のとおり可決（委員会会議録）",
+      "topic_order": 8
+    },
+    {
+      "id": "soka-2024-02-kensetsu-kankyo-2024-03-11-topic-9",
+      "meeting_id": "soka-2024-02-kensetsu-kankyo-2024-03-11",
+      "title": "第9号議案 令和6年度草加市駐車場事業特別会計予算",
+      "summary": "審査を行いました",
+      "topic_order": 9
+    },
+    {
+      "id": "soka-2024-02-kensetsu-kankyo-2024-03-11-topic-10",
+      "meeting_id": "soka-2024-02-kensetsu-kankyo-2024-03-11",
+      "title": "第９号議案",
+      "summary": "審査結果: 原案のとおり可決（委員会会議録）",
+      "topic_order": 10
+    },
+    {
+      "id": "soka-2024-02-kensetsu-kankyo-2024-03-11-topic-11",
+      "meeting_id": "soka-2024-02-kensetsu-kankyo-2024-03-11",
+      "title": "第10号議案 令和6年度草加都市計画事業新田駅西口土地区画整理事業特別会計予算",
+      "summary": "審査結果: 原案のとおり可決（委員会会議録）",
+      "topic_order": 11
+    },
+    {
+      "id": "soka-2024-02-kensetsu-kankyo-2024-03-11-topic-12",
+      "meeting_id": "soka-2024-02-kensetsu-kankyo-2024-03-11",
+      "title": "第14号議案 令和6年度草加市水道事業会計予算",
+      "summary": "審査結果: 原案のとおり可決（委員会会議録）",
+      "topic_order": 12
+    },
+    {
+      "id": "soka-2024-02-kensetsu-kankyo-2024-03-11-topic-13",
+      "meeting_id": "soka-2024-02-kensetsu-kankyo-2024-03-11",
+      "title": "第16号議案 令和6年度草加市公共下水道事業会計予算",
+      "summary": "審査結果: 原案のとおり可決（委員会会議録）",
+      "topic_order": 13
+    },
+    {
+      "id": "soka-2024-02-kensetsu-kankyo-2024-03-11-topic-14",
+      "meeting_id": "soka-2024-02-kensetsu-kankyo-2024-03-11",
+      "title": "第19号議案 草加市開発・建築関係手数料徴収条例の一部を改正する条例の制定について",
+      "summary": "審査結果: 原案のとおり可決（委員会会議録）",
+      "topic_order": 14
+    },
+    {
+      "id": "soka-2024-02-kensetsu-kankyo-2024-03-11-topic-15",
+      "meeting_id": "soka-2024-02-kensetsu-kankyo-2024-03-11",
+      "title": "第26号議案 草加市道路占用料徴収条例の一部を改正する条例の制定について",
+      "summary": "審査結果: 原案のとおり可決（委員会会議録）",
+      "topic_order": 15
+    },
+    {
+      "id": "soka-2024-02-kensetsu-kankyo-2024-03-11-topic-16",
+      "meeting_id": "soka-2024-02-kensetsu-kankyo-2024-03-11",
+      "title": "第28号議案 草加市水道事業給水条例の一部を改正する条例の制定について",
+      "summary": "審査結果: 原案のとおり可決（委員会会議録）",
+      "topic_order": 16
+    },
+    {
+      "id": "soka-2024-02-kensetsu-kankyo-2024-03-11-topic-17",
+      "meeting_id": "soka-2024-02-kensetsu-kankyo-2024-03-11",
+      "title": "請願第1号 国に対して「最低賃金の引き上げと格差是正をもとめる意見書」の提出を求める請願",
+      "summary": "審査結果: 採択（委員会会議録）",
+      "topic_order": 17
+    },
+    {
+      "id": "soka-2024-02-fukushi-kodomo-2024-03-08-topic-1",
+      "meeting_id": "soka-2024-02-fukushi-kodomo-2024-03-08",
+      "title": "第2号議案 令和5年度草加市一般会計補正予算（第11号）",
+      "summary": "審査を行いました",
+      "topic_order": 1
+    },
+    {
+      "id": "soka-2024-02-fukushi-kodomo-2024-03-08-topic-2",
+      "meeting_id": "soka-2024-02-fukushi-kodomo-2024-03-08",
+      "title": "第２号議案",
+      "summary": "審査結果: 原案のとおり可決（委員会会議録）",
+      "topic_order": 2
+    },
+    {
+      "id": "soka-2024-02-fukushi-kodomo-2024-03-08-topic-3",
+      "meeting_id": "soka-2024-02-fukushi-kodomo-2024-03-08",
+      "title": "第5号議案 令和5年度草加市国民健康保険特別会計補正予算（第2号）",
+      "summary": "審査を行いました",
+      "topic_order": 3
+    },
+    {
+      "id": "soka-2024-02-fukushi-kodomo-2024-03-08-topic-4",
+      "meeting_id": "soka-2024-02-fukushi-kodomo-2024-03-08",
+      "title": "第５号議案",
+      "summary": "審査結果: 原案のとおり可決（委員会会議録）",
+      "topic_order": 4
+    },
+    {
+      "id": "soka-2024-02-fukushi-kodomo-2024-03-08-topic-5",
+      "meeting_id": "soka-2024-02-fukushi-kodomo-2024-03-08",
+      "title": "第6号議案 令和5年度草加市介護保険特別会計補正予算（第3号）",
+      "summary": "審査を行いました",
+      "topic_order": 5
+    },
+    {
+      "id": "soka-2024-02-fukushi-kodomo-2024-03-08-topic-6",
+      "meeting_id": "soka-2024-02-fukushi-kodomo-2024-03-08",
+      "title": "第６号議案",
+      "summary": "審査結果: 原案のとおり可決（委員会会議録）",
+      "topic_order": 6
+    },
+    {
+      "id": "soka-2024-02-fukushi-kodomo-2024-03-08-topic-7",
+      "meeting_id": "soka-2024-02-fukushi-kodomo-2024-03-08",
+      "title": "第11号議案 令和6年度草加市国民健康保険特別会計予算",
+      "summary": "審査結果: 原案のとおり可決（委員会会議録）",
+      "topic_order": 7
+    },
+    {
+      "id": "soka-2024-02-fukushi-kodomo-2024-03-08-topic-8",
+      "meeting_id": "soka-2024-02-fukushi-kodomo-2024-03-08",
+      "title": "第12号議案 令和6年度草加市介護保険特別会計予算",
+      "summary": "審査結果: 原案のとおり可決（委員会会議録）",
+      "topic_order": 8
+    },
+    {
+      "id": "soka-2024-02-fukushi-kodomo-2024-03-08-topic-9",
+      "meeting_id": "soka-2024-02-fukushi-kodomo-2024-03-08",
+      "title": "第13号議案 令和6年度草加市後期高齢者医療特別会計予算",
+      "summary": "審査結果: 原案のとおり可決（委員会会議録）",
+      "topic_order": 9
+    },
+    {
+      "id": "soka-2024-02-fukushi-kodomo-2024-03-08-topic-10",
+      "meeting_id": "soka-2024-02-fukushi-kodomo-2024-03-08",
+      "title": "第15号議案 令和6年度草加市立病院事業会計予算",
+      "summary": "審査結果: 原案のとおり可決（委員会会議録）",
+      "topic_order": 10
+    },
+    {
+      "id": "soka-2024-02-fukushi-kodomo-2024-03-08-topic-11",
+      "meeting_id": "soka-2024-02-fukushi-kodomo-2024-03-08",
+      "title": "第20号議案 草加市重度心身障害者医療費支給に関する条例の一部を改正する条例の制定について",
+      "summary": "審査結果: 原案のとおり可決（委員会会議録）",
+      "topic_order": 11
+    },
+    {
+      "id": "soka-2024-02-fukushi-kodomo-2024-03-08-topic-12",
+      "meeting_id": "soka-2024-02-fukushi-kodomo-2024-03-08",
+      "title": "第21号議案 草加市介護保険条例の一部を改正する条例の制定について",
+      "summary": "審査結果: 原案のとおり可決（委員会会議録）",
+      "topic_order": 12
+    },
+    {
+      "id": "soka-2024-02-fukushi-kodomo-2024-03-08-topic-13",
+      "meeting_id": "soka-2024-02-fukushi-kodomo-2024-03-08",
+      "title": "第22号議案 草加市指定居宅介護支援等の事業の人員及び運営に関する基準等を定める条例の一部を改正する条例の制定について",
+      "summary": "審査結果: 原案のとおり可決（委員会会議録）",
+      "topic_order": 13
+    },
+    {
+      "id": "soka-2024-02-fukushi-kodomo-2024-03-08-topic-14",
+      "meeting_id": "soka-2024-02-fukushi-kodomo-2024-03-08",
+      "title": "第23号議案 草加市指定介護予防支援等の事業の人員及び運営並びに指定介護予防支援等に係る介護予防のための効果的な支援の方法に関する基準等を定める条例の一部を改正する条例の制定について",
+      "summary": "審査結果: 原案のとおり可決（委員会会議録）",
+      "topic_order": 14
+    },
+    {
+      "id": "soka-2024-02-fukushi-kodomo-2024-03-08-topic-15",
+      "meeting_id": "soka-2024-02-fukushi-kodomo-2024-03-08",
+      "title": "第24号議案 草加市指定地域密着型サービスの事業の人員、設備及び運営に関する基準等を定める条例の一部を改正する条例の制定について",
+      "summary": "審査結果: 原案のとおり可決（委員会会議録）",
+      "topic_order": 15
+    },
+    {
+      "id": "soka-2024-02-fukushi-kodomo-2024-03-08-topic-16",
+      "meeting_id": "soka-2024-02-fukushi-kodomo-2024-03-08",
+      "title": "第25号議案 草加市指定地域密着型介護予防サービスの事業の人員、設備及び運営並びに指定地域密着型介護予防サービスに係る介護予防のための効果的な支援の方法に関する基準等を定める条例の一部を改正する条例の制定について",
+      "summary": "審査結果: 原案のとおり可決（委員会会議録）",
+      "topic_order": 16
+    },
+    {
+      "id": "soka-2024-02-fukushi-kodomo-2024-03-08-topic-17",
+      "meeting_id": "soka-2024-02-fukushi-kodomo-2024-03-08",
+      "title": "第33号議案 草加市立病院使用料及び手数料条例の一部を改正する条例の制定について",
+      "summary": "審査結果: 原案のとおり可決（委員会会議録）",
+      "topic_order": 17
+    },
+    {
+      "id": "soka-2024-02-somu-bunkyo-2024-03-07-topic-1",
+      "meeting_id": "soka-2024-02-somu-bunkyo-2024-03-07",
+      "title": "第2号議案 令和5年度草加市一般会計補正予算（第11号）",
+      "summary": "審査を行いました",
+      "topic_order": 1
+    },
+    {
+      "id": "soka-2024-02-somu-bunkyo-2024-03-07-topic-2",
+      "meeting_id": "soka-2024-02-somu-bunkyo-2024-03-07",
+      "title": "第２号議案",
+      "summary": "審査結果: 原案のとおり可決（委員会会議録）",
+      "topic_order": 2
+    },
+    {
+      "id": "soka-2024-02-somu-bunkyo-2024-03-07-topic-3",
+      "meeting_id": "soka-2024-02-somu-bunkyo-2024-03-07",
+      "title": "第17号議案 地方自治法の一部を改正する法律の施行に伴う関係条例の整理に関する条例の制定について",
+      "summary": "審査結果: 原案のとおり可決（委員会会議録）",
+      "topic_order": 3
+    },
+    {
+      "id": "soka-2024-02-somu-bunkyo-2024-03-07-topic-4",
+      "meeting_id": "soka-2024-02-somu-bunkyo-2024-03-07",
+      "title": "第18号議案 市長、副市長及び教育長の給与の特例に関する条例の制定について",
+      "summary": "審査結果: 原案のとおり可決（委員会会議録）",
+      "topic_order": 4
+    },
+    {
+      "id": "soka-2024-02-somu-bunkyo-2024-03-07-topic-5",
+      "meeting_id": "soka-2024-02-somu-bunkyo-2024-03-07",
+      "title": "第27号議案 草加市市営住宅設置及び管理条例の一部を改正する条例の制定について",
+      "summary": "審査結果: 原案のとおり可決（委員会会議録）",
+      "topic_order": 5
+    },
+    {
+      "id": "soka-2024-02-somu-bunkyo-2024-03-07-topic-6",
+      "meeting_id": "soka-2024-02-somu-bunkyo-2024-03-07",
+      "title": "第29号議案 草加市西棟改修工事（機械設備工事）請負契約の変更契約の締結について",
+      "summary": "審査結果: 原案のとおり可決（委員会会議録）",
+      "topic_order": 6
+    },
+    {
+      "id": "soka-2024-02-somu-bunkyo-2024-03-07-topic-7",
+      "meeting_id": "soka-2024-02-somu-bunkyo-2024-03-07",
+      "title": "第30号議案 草加市西棟改修工事（電気設備工事）請負契約の変更契約の締結について",
+      "summary": "審査結果: 原案のとおり可決（委員会会議録）",
+      "topic_order": 7
+    },
+    {
+      "id": "soka-2024-02-somu-bunkyo-2024-03-07-topic-8",
+      "meeting_id": "soka-2024-02-somu-bunkyo-2024-03-07",
+      "title": "第31号議案 公の施設の区域外設置に関する協議について",
+      "summary": "審査結果: 原案のとおり可決（委員会会議録）",
+      "topic_order": 8
+    },
+    {
+      "id": "soka-2024-02-somu-bunkyo-2024-03-07-topic-9",
+      "meeting_id": "soka-2024-02-somu-bunkyo-2024-03-07",
+      "title": "請願第2号 インボイス廃止を国に求める意見書を政府に送付することを求める請願書",
+      "summary": "審査結果: 不採択（委員会会議録）",
+      "topic_order": 9
+    },
+    {
+      "id": "soka-2024-02-yosan-tokubetsu-2024-03-05-topic-1",
+      "meeting_id": "soka-2024-02-yosan-tokubetsu-2024-03-05",
+      "title": "第7号議案 令和6年度草加市一般会計予算",
+      "summary": "審査を行いました（採決は最終日）",
+      "topic_order": 1
+    },
+    {
+      "id": "soka-2024-02-yosan-tokubetsu-2024-03-04-topic-1",
+      "meeting_id": "soka-2024-02-yosan-tokubetsu-2024-03-04",
+      "title": "第7号議案 令和6年度草加市一般会計予算",
+      "summary": "審査を行いました（採決は最終日）",
+      "topic_order": 1
+    },
+    {
+      "id": "soka-2024-02-yosan-tokubetsu-2024-03-01-topic-1",
+      "meeting_id": "soka-2024-02-yosan-tokubetsu-2024-03-01",
+      "title": "第7号議案 令和6年度草加市一般会計予算",
+      "summary": "審査を行いました（採決は最終日）",
+      "topic_order": 1
+    },
+    {
+      "id": "soka-2024-02-yosan-tokubetsu-2024-02-29-topic-1",
+      "meeting_id": "soka-2024-02-yosan-tokubetsu-2024-02-29",
+      "title": "第7号議案 令和6年度草加市一般会計予算",
+      "summary": "審査を行いました（採決は最終日）",
+      "topic_order": 1
+    },
+    {
+      "id": "soka-2024-02-yosan-tokubetsu-2024-02-21-topic-1",
+      "meeting_id": "soka-2024-02-yosan-tokubetsu-2024-02-21",
+      "title": "第7号議案 令和6年度草加市一般会計予算",
+      "summary": "審査を行いました（採決は最終日）",
+      "topic_order": 1
+    }
+  ]
+}

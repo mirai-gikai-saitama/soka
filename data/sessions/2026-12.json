@@ -1,0 +1,973 @@
+{
+  "session": {
+    "id": "soka-2026-12",
+    "slug": "soka-2026-12",
+    "name": "令和8年12月定例会",
+    "start_date": "2026-12-03",
+    "end_date": "2026-12-21",
+    "council_url": "http://www.soka-shigikai.jp/g07_gian_shosai.asp?KaigiID=135"
+  },
+  "bills": [
+    {
+      "id": "soka-2026-12-bill-67",
+      "council_session_id": "soka-2026-12",
+      "bill_number": "議案第67号",
+      "name": "令和8年度草加市一般会計補正予算（第4号）",
+      "status": "plenary_session",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg612_R0812_67.pdf"
+    },
+    {
+      "id": "soka-2026-12-bill-68",
+      "council_session_id": "soka-2026-12",
+      "bill_number": "議案第68号",
+      "name": "令和8年度草加市駐車場事業特別会計補正予算（第1号）",
+      "status": "plenary_session",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg613_R0812_68.pdf"
+    },
+    {
+      "id": "soka-2026-12-bill-69",
+      "council_session_id": "soka-2026-12",
+      "bill_number": "議案第69号",
+      "name": "令和8年度草加都市計画事業新田駅西口土地区画整理事業特別会計補正予算（第2号）",
+      "status": "plenary_session",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg614_R0812_69.pdf"
+    },
+    {
+      "id": "soka-2026-12-bill-70",
+      "council_session_id": "soka-2026-12",
+      "bill_number": "議案第70号",
+      "name": "令和8年度草加市国民健康保険特別会計補正予算（第2号）",
+      "status": "plenary_session",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg615_R0812_70.pdf"
+    },
+    {
+      "id": "soka-2026-12-bill-71",
+      "council_session_id": "soka-2026-12",
+      "bill_number": "議案第71号",
+      "name": "令和8年度草加市介護保険特別会計補正予算（第2号）",
+      "status": "plenary_session",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg616_R0812_71.pdf"
+    },
+    {
+      "id": "soka-2026-12-bill-72",
+      "council_session_id": "soka-2026-12",
+      "bill_number": "議案第72号",
+      "name": "令和8年度草加市後期高齢者医療特別会計補正予算（第2号）",
+      "status": "plenary_session",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg617_R0812_72.pdf"
+    },
+    {
+      "id": "soka-2026-12-bill-73",
+      "council_session_id": "soka-2026-12",
+      "bill_number": "議案第73号",
+      "name": "令和8年度草加市水道事業会計補正予算（第1号）",
+      "status": "plenary_session",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg618_R0812_73.pdf"
+    },
+    {
+      "id": "soka-2026-12-bill-74",
+      "council_session_id": "soka-2026-12",
+      "bill_number": "議案第74号",
+      "name": "令和8年度草加市立病院事業会計補正予算（第2号）",
+      "status": "plenary_session",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg619_R0812_74.pdf"
+    },
+    {
+      "id": "soka-2026-12-bill-75",
+      "council_session_id": "soka-2026-12",
+      "bill_number": "議案第75号",
+      "name": "令和8年度草加市公共下水道事業会計補正予算（第1号）",
+      "status": "plenary_session",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg620_R0812_75.pdf"
+    },
+    {
+      "id": "soka-2026-12-bill-76",
+      "council_session_id": "soka-2026-12",
+      "bill_number": "議案第76号",
+      "name": "草加市監査委員に関する条例の一部を改正する条例の制定について",
+      "status": "plenary_session",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg623_R0812_gian.pdf"
+    },
+    {
+      "id": "soka-2026-12-bill-77",
+      "council_session_id": "soka-2026-12",
+      "bill_number": "議案第77号",
+      "name": "市長等の給与等に関する条例及び議会の議員の議員報酬及び費用弁償等に関する条例の一部を改正する条例の制定について",
+      "status": "plenary_session",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg623_R0812_gian.pdf"
+    },
+    {
+      "id": "soka-2026-12-bill-78",
+      "council_session_id": "soka-2026-12",
+      "bill_number": "議案第78号",
+      "name": "職員の給与に関する条例等の一部を改正する条例の制定について",
+      "status": "plenary_session",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg623_R0812_gian.pdf"
+    },
+    {
+      "id": "soka-2026-12-bill-79",
+      "council_session_id": "soka-2026-12",
+      "bill_number": "議案第79号",
+      "name": "草加市会計年度任用職員の給与及び費用弁償に関する条例等の一部を改正する条例の制定について",
+      "status": "plenary_session",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg623_R0812_gian.pdf"
+    },
+    {
+      "id": "soka-2026-12-bill-80",
+      "council_session_id": "soka-2026-12",
+      "bill_number": "議案第80号",
+      "name": "草加市体育施設設置及び管理条例の一部を改正する条例の制定について",
+      "status": "plenary_session",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg623_R0812_gian.pdf"
+    },
+    {
+      "id": "soka-2026-12-bill-81",
+      "council_session_id": "soka-2026-12",
+      "bill_number": "議案第81号",
+      "name": "草加市放課後児童健全育成事業の設備及び運営に関する基準を定める条例の一部を改正する条例の制定について",
+      "status": "plenary_session",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg623_R0812_gian.pdf"
+    },
+    {
+      "id": "soka-2026-12-bill-82",
+      "council_session_id": "soka-2026-12",
+      "bill_number": "議案第82号",
+      "name": "草加市障害福祉サービス事業所設置及び管理条例の一部を改正する条例の制定について",
+      "status": "plenary_session",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg623_R0812_gian.pdf"
+    },
+    {
+      "id": "soka-2026-12-bill-83",
+      "council_session_id": "soka-2026-12",
+      "bill_number": "議案第83号",
+      "name": "草加市道路占用料徴収条例の一部を改正する条例の制定について",
+      "status": "plenary_session",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg623_R0812_gian.pdf"
+    },
+    {
+      "id": "soka-2026-12-bill-84",
+      "council_session_id": "soka-2026-12",
+      "bill_number": "議案第84号",
+      "name": "草加市下水道条例及び草加市水洗便所改造資金融資条例の一部を改正する条例の制定について",
+      "status": "plenary_session",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg623_R0812_gian.pdf"
+    },
+    {
+      "id": "soka-2026-12-bill-85",
+      "council_session_id": "soka-2026-12",
+      "bill_number": "議案第85号",
+      "name": "西町職員住宅解体工事請負契約の締結について",
+      "status": "plenary_session",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg623_R0812_gian.pdf"
+    },
+    {
+      "id": "soka-2026-12-bill-86",
+      "council_session_id": "soka-2026-12",
+      "bill_number": "議案第86号",
+      "name": "新田駅東口地区新田東口交通広場整備工事請負契約の締結について",
+      "status": "plenary_session",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg623_R0812_gian.pdf"
+    },
+    {
+      "id": "soka-2026-12-bill-87",
+      "council_session_id": "soka-2026-12",
+      "bill_number": "議案第87号",
+      "name": "財産の取得の変更について",
+      "status": "plenary_session",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg623_R0812_gian.pdf"
+    },
+    {
+      "id": "soka-2026-12-bill-88",
+      "council_session_id": "soka-2026-12",
+      "bill_number": "議案第88号",
+      "name": "指定管理者の指定について",
+      "status": "plenary_session",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg623_R0812_gian.pdf"
+    },
+    {
+      "id": "soka-2026-12-bill-89",
+      "council_session_id": "soka-2026-12",
+      "bill_number": "議案第89号",
+      "name": "指定管理者の指定について",
+      "status": "plenary_session",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg623_R0812_gian.pdf"
+    },
+    {
+      "id": "soka-2026-12-bill-90",
+      "council_session_id": "soka-2026-12",
+      "bill_number": "議案第90号",
+      "name": "指定管理者の指定について",
+      "status": "plenary_session",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg623_R0812_gian.pdf"
+    },
+    {
+      "id": "soka-2026-12-bill-91",
+      "council_session_id": "soka-2026-12",
+      "bill_number": "議案第91号",
+      "name": "指定管理者の指定について",
+      "status": "plenary_session",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg623_R0812_gian.pdf"
+    },
+    {
+      "id": "soka-2026-12-bill-92",
+      "council_session_id": "soka-2026-12",
+      "bill_number": "議案第92号",
+      "name": "指定管理者の指定について",
+      "status": "plenary_session",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg623_R0812_gian.pdf"
+    },
+    {
+      "id": "soka-2026-12-bill-93",
+      "council_session_id": "soka-2026-12",
+      "bill_number": "議案第93号",
+      "name": "指定管理者の指定について",
+      "status": "plenary_session",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg623_R0812_gian.pdf"
+    },
+    {
+      "id": "soka-2026-12-bill-94",
+      "council_session_id": "soka-2026-12",
+      "bill_number": "議案第94号",
+      "name": "指定管理者の指定について",
+      "status": "plenary_session",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg623_R0812_gian.pdf"
+    },
+    {
+      "id": "soka-2026-12-bill-95",
+      "council_session_id": "soka-2026-12",
+      "bill_number": "議案第95号",
+      "name": "指定管理者の指定について",
+      "status": "plenary_session",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg623_R0812_gian.pdf"
+    },
+    {
+      "id": "soka-2026-12-bill-96",
+      "council_session_id": "soka-2026-12",
+      "bill_number": "議案第96号",
+      "name": "指定管理者の指定について",
+      "status": "plenary_session",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg623_R0812_gian.pdf"
+    },
+    {
+      "id": "soka-2026-12-bill-97",
+      "council_session_id": "soka-2026-12",
+      "bill_number": "議案第97号",
+      "name": "指定管理者の指定について",
+      "status": "plenary_session",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg623_R0812_gian.pdf"
+    },
+    {
+      "id": "soka-2026-12-bill-98",
+      "council_session_id": "soka-2026-12",
+      "bill_number": "議案第98号",
+      "name": "指定管理者の指定について",
+      "status": "plenary_session",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg623_R0812_gian.pdf"
+    },
+    {
+      "id": "soka-2026-12-bill-99",
+      "council_session_id": "soka-2026-12",
+      "bill_number": "議案第99号",
+      "name": "埼玉県市町村総合事務組合を組織する地方公共団体の数の減少及び同組合の規約の変更について",
+      "status": "plenary_session",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg623_R0812_gian.pdf"
+    },
+    {
+      "id": "soka-2026-12-bill-100",
+      "council_session_id": "soka-2026-12",
+      "bill_number": "議案第100号",
+      "name": "市道路線の廃止について",
+      "status": "plenary_session",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg623_R0812_gian.pdf"
+    },
+    {
+      "id": "soka-2026-12-bill-101",
+      "council_session_id": "soka-2026-12",
+      "bill_number": "議案第101号",
+      "name": "市道路線の認定について",
+      "status": "plenary_session",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg623_R0812_gian.pdf"
+    },
+    {
+      "id": "soka-2026-12-bill-102",
+      "council_session_id": "soka-2026-12",
+      "bill_number": "議案第102号",
+      "name": "教育委員会委員の任命につき同意を求めることについて",
+      "status": "plenary_session",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg623_R0812_gian.pdf"
+    },
+    {
+      "id": "soka-2026-12-bill-103",
+      "council_session_id": "soka-2026-12",
+      "bill_number": "議案第103号",
+      "name": "人権擁護委員の推薦につき意見を求めることについて",
+      "status": "plenary_session",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg623_R0812_gian.pdf"
+    },
+    {
+      "id": "soka-2026-12-hokoku-27",
+      "council_session_id": "soka-2026-12",
+      "bill_number": "第27号報告",
+      "name": "専決処分の報告について（公務の事故による損害賠償）",
+      "status": "reported",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg623_R0812_gian.pdf"
+    },
+    {
+      "id": "soka-2026-12-hokoku-28",
+      "council_session_id": "soka-2026-12",
+      "bill_number": "第28号報告",
+      "name": "専決処分の報告について（市の管理瑕疵による事故の損害賠償）",
+      "status": "reported",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg623_R0812_gian.pdf"
+    }
+  ],
+  "general_questions": [],
+  "committee_meetings": [
+    {
+      "id": "soka-2026-12-kensetsu-kankyo-2026-12-10",
+      "committee_slug": "kensetsu-kankyo",
+      "committee_name": "建設環境委員会",
+      "meeting_date": "2026-12-10",
+      "title": "令和8年12月定例会 建設環境委員会（付託議案12件の審査）",
+      "summary": "付託議案12件（第67号議案・第68号議案・第69号議案・第73号議案・第75号議案・第83号議案・第84号議案・第86号議案・第87号議案・第98号議案・第100号議案・第101号議案）を審査しました。審査結果は12月21日の各常任委員長報告で確定します。",
+      "source_url": "https://smart.discussvision.net/smart/tenant/soka/WebView/rd/speech.html?year=2026&council_id=102&schedule_id=5&playlist_id=1&speaker_id=0",
+      "publish_status": "published"
+    },
+    {
+      "id": "soka-2026-12-fukushi-kodomo-2026-12-09",
+      "committee_slug": "fukushi-kodomo",
+      "committee_name": "福祉子ども委員会",
+      "meeting_date": "2026-12-09",
+      "title": "令和8年12月定例会 福祉子ども委員会（付託議案13件の審査）",
+      "summary": "付託議案13件（第67号議案・第70号議案・第71号議案・第72号議案・第74号議案・第81号議案・第82号議案・第92号議案・第93号議案・第94号議案・第95号議案・第96号議案・第97号議案）を審査しました。審査結果は12月21日の各常任委員長報告で確定します。",
+      "source_url": "https://smart.discussvision.net/smart/tenant/soka/WebView/rd/speech.html?year=2026&council_id=102&schedule_id=4&playlist_id=1&speaker_id=0",
+      "publish_status": "published"
+    },
+    {
+      "id": "soka-2026-12-somu-bunkyo-2026-12-08",
+      "committee_slug": "somu-bunkyo",
+      "committee_name": "総務文教委員会",
+      "meeting_date": "2026-12-08",
+      "title": "令和8年12月定例会 総務文教委員会（付託議案12件の審査）",
+      "summary": "付託議案12件（第67号議案・第76号議案・第77号議案・第78号議案・第79号議案・第80号議案・第85号議案・第88号議案・第89号議案・第90号議案・第91号議案・第99号議案）を審査しました。審査結果は12月21日の各常任委員長報告で確定します。",
+      "source_url": "https://smart.discussvision.net/smart/tenant/soka/WebView/rd/speech.html?year=2026&council_id=102&schedule_id=3&playlist_id=1&speaker_id=0",
+      "publish_status": "published"
+    }
+  ],
+  "bill_contents": [
+    {
+      "id": "soka-2026-12-bill-67-normal",
+      "bill_id": "soka-2026-12-bill-67",
+      "difficulty_level": "normal",
+      "title": "一般会計に10億3,494万円を追加、障害福祉の給付が中心",
+      "summary": "歳入・歳出をそれぞれ10億3,493万5千円増やし、補正後の総額は973億6,136万6千円になります。増額の中心は自立支援給付事業7億8,799万8千円です。",
+      "content": "補正額は10億3,493万5千円で、補正後の歳入・歳出総額は973億6,136万6千円です。\n\n歳出で最も大きいのは民生費の増額10億6,944万3千円で、内訳の主なものは自立支援給付事業（障害者介護給付・訓練等給付）7億8,799万8千円、生活保護事業1億1,567万1千円、後期高齢者医療広域連合事務事業5,724万6千円です。このほか商工費で企業支援・育成事業6,158万5千円、教育費全体で7,994万5千円を増やす一方、総務費は財政調整基金積立金の減額1億4,284万6千円などにより1億9,685万1千円の減額です。\n\n歳入は国庫支出金4億8,130万5千円、県支出金1億9,699万9千円、ふるさと納税寄附金1億9,000万円、財政調整基金繰入金1億6,663万1千円などで賄います。あわせて観光推進事業5,200万円と小学校の屋内運動場床等改修工事6,860万7千円を翌年度へ繰り越す繰越明許費、指定管理など令和13年度までの債務負担行為、地方債の利率上限を4.0％以内から5.0％以内へ改める変更も含まれます。"
+    },
+    {
+      "id": "soka-2026-12-bill-68-normal",
+      "bill_id": "soka-2026-12-bill-68",
+      "difficulty_level": "normal",
+      "title": "駐車場会計は総額据え置き、アコス地下駐車場の消火設備改修に継続費4億2,000万円",
+      "summary": "歳入・歳出の補正額は0円で、総額は1億4,356万4千円のままです。代わりにアコス地下駐車場泡消火設備改修工事（駅前広場・北館）に令和8〜10年度の継続費総額4億2,000万円を設定します。",
+      "content": "今年度の歳入・歳出予算額は変わらず、補正後も1億4,356万4千円です。\n\n中心はアコス地下駐車場泡消火設備改修工事（駅前広場・北館）の継続費設定で、総額4億2,000万円を令和8年度0円、令和9年度2億9,400万円、令和10年度1億2,600万円に割り振ります。あわせてアコス連絡通路外壁修繕負担金の債務負担行為を、限度額5,500万円（令和8〜9年度）から1億3,500万円（令和8〜10年度）へ変更します。"
+    },
+    {
+      "id": "soka-2026-12-bill-69-normal",
+      "bill_id": "soka-2026-12-bill-69",
+      "difficulty_level": "normal",
+      "title": "新田駅西口区画整理は地方債の利率上限だけを変更（4.0％→5.0％）",
+      "summary": "歳入・歳出の増減はなく、土地区画整理事業に充てる地方債の利率上限を年4.0％以内から5.0％以内へ改めるだけの補正です。",
+      "content": "この補正は地方債の変更のみで、歳入・歳出予算額の増減はありません。対象は土地区画整理事業の起債で、利率の上限を4.0％以内から5.0％以内に改めます。利率見直し方式で借り入れる政府資金と地方公共団体金融機構資金については、見直し後の利率による旨のただし書きは変わりません。"
+    },
+    {
+      "id": "soka-2026-12-bill-70-normal",
+      "bill_id": "soka-2026-12-bill-70",
+      "difficulty_level": "normal",
+      "title": "国民健康保険に169万円を追加、特定健診と事務管理へ",
+      "summary": "歳入・歳出を169万1千円増やし、補正後の総額は223億9,475万5千円になります。財源は一般会計からの事務費等繰入金です。",
+      "content": "補正額は169万1千円で、補正後の歳入・歳出総額は223億9,475万5千円です。歳出は特定健康診査・保健指導事業94万7千円と国民健康保険共通事務管理74万4千円で、財源は事務費等繰入金169万1千円です。"
+    },
+    {
+      "id": "soka-2026-12-bill-71-normal",
+      "bill_id": "soka-2026-12-bill-71",
+      "difficulty_level": "normal",
+      "title": "介護保険に1,152万円を追加、全額を一般事務費へ",
+      "summary": "歳入・歳出を1,152万円増やし、補正後の総額は221億8,269万5千円になります。増額分は全て介護保険一般事務に充てられます。",
+      "content": "補正額は1,152万円で、補正後の歳入・歳出総額は221億8,269万5千円です。歳出は介護保険一般事務1,152万円で、財源は国庫支出金（介護保険事業費補助金）514万1千円と事務費等繰入金637万9千円です。給付費そのものの増額は含まれていません。"
+    },
+    {
+      "id": "soka-2026-12-bill-72-normal",
+      "bill_id": "soka-2026-12-bill-72",
+      "difficulty_level": "normal",
+      "title": "後期高齢者医療に58万5千円を追加、一般管理費へ",
+      "summary": "歳入・歳出を58万5千円増やし、補正後の総額は45億3,030万5千円になります。財源は事務費繰入金です。",
+      "content": "補正額は58万5千円で、補正後の歳入・歳出総額は45億3,030万5千円です。歳出は一般管理費58万5千円で、財源は事務費繰入金58万5千円です。"
+    },
+    {
+      "id": "soka-2026-12-bill-73-normal",
+      "bill_id": "soka-2026-12-bill-73",
+      "difficulty_level": "normal",
+      "title": "水道は施設改良事業に債務負担行為3億5,900万7千円を設定",
+      "summary": "今年度の収入・支出の増減はなく、施設改良事業について令和8〜9年度、限度額3億5,900万7千円の債務負担行為を新たに設定します。支払いは令和9年度の予定です。",
+      "content": "この補正は債務負担行為の新規設定のみで、今年度の水道事業会計の収入・支出額は変わりません。対象は施設改良事業で、期間は令和8年度から令和9年度まで、限度額は3億5,900万7千円です。債務負担行為に関する調書では、令和9年度に同額の支払いが発生する見込みで、財源は過年度分損益勘定留保資金とされています。"
+    },
+    {
+      "id": "soka-2026-12-bill-74-normal",
+      "bill_id": "soka-2026-12-bill-74",
+      "difficulty_level": "normal",
+      "title": "市立病院は給与・材料費など2億4,175万円と、病院改築工事1億1,770万円を増額",
+      "summary": "収益的支出を2億4,174万7千円増やして151億6,741万8千円に、資本的支出も工事請負費1億1,770万円を増やして13億6,059万6千円にします。工事費は企業債で賄います。",
+      "content": "収益的支出（病院事業費用）は2億4,174万7千円の増額で、補正後は151億6,741万8千円です。内訳は給与費8,972万9千円、材料費（診療材料費）9,202万7千円、経費（賃借料・委託料）5,104万3千円、雑損失894万8千円です。\n\n資本的収支では、病院改築工事費1億1,770万円を増額し、資本的支出は13億6,059万6千円、財源の企業債も同額増えて資本的収入は8億3,975万9千円になります。主要な建設改良事業である病院改築工事は2億2,440万円から3億4,210万円への増額です。概要資料では、非常用自家発電設備のガスタービンに係る工事請負費は調達に時間を要し、令和9年度への予算繰越が見込まれると説明されています。"
+    },
+    {
+      "id": "soka-2026-12-bill-75-normal",
+      "bill_id": "soka-2026-12-bill-75",
+      "difficulty_level": "normal",
+      "title": "下水道は建設改良事業（汚水・雨水）に債務負担行為3,038万円を設定",
+      "summary": "今年度の収入・支出の増減はなく、建設改良事業の汚水分1,188万円と雨水分1,850万円、合わせて3,038万円の債務負担行為（令和8〜9年度）を追加します。",
+      "content": "この補正は債務負担行為の追加のみで、今年度の公共下水道事業会計の収入・支出額は変わりません。対象は建設改良事業で、公共下水道事業（汚水）1,188万円と公共下水道事業（雨水）1,850万円、いずれも期間は令和8年度から令和9年度までです。調書では支払いは令和9年度で、財源は下水道事業収益とされています。"
+    },
+    {
+      "id": "soka-2026-12-bill-76-normal",
+      "bill_id": "soka-2026-12-bill-76",
+      "difficulty_level": "normal",
+      "title": "人口25万人到達で常勤監査委員を1人置く",
+      "summary": "令和7年国勢調査で市の人口が25万人に達したことに伴い、識見を有する者から選ぶ常勤監査委員1人と、議員から選ぶ監査委員1人を条例で定め、代表監査委員は監査委員の合議で決めることにします。施行は令和9年4月1日です。",
+      "content": "令和7年国勢調査の人口集計で草加市の人口が25万人に達したことが改正の理由です。これに伴い、監査委員に関する条例に、議員のうちから選任される監査委員の数を1人とする規定、識見を有する者のうちから選任される常勤監査委員の数を1人とする規定を新たに置きます。\n\n代表監査委員は、監査委員の合議によって定めることとします。あわせて、草加市特別職報酬等審議会条例の対象に常勤監査委員を加える改正を公布の日から施行し、本体の改正は令和9年4月1日から施行します。"
+    },
+    {
+      "id": "soka-2026-12-bill-77-normal",
+      "bill_id": "soka-2026-12-bill-77",
+      "difficulty_level": "normal",
+      "title": "市長・議員らの期末手当を年4.65月分から4.7月分へ",
+      "summary": "特別職報酬等審議会の答申を受け、市長・副市長・病院事業管理者・教育長と議長・副議長・議員の期末手当の支給率を年4.65月分から4.7月分へ引き上げます。令和8年12月1日から適用し、令和9年4月1日に支給率を組み替えます。",
+      "content": "令和8年11月4日付けの草加市特別職報酬等審議会の答申に鑑み、市長、副市長、病院事業管理者、教育長、議会の議長・副議長・議員の期末手当を引き上げる改正です。支給率は年4.65月分から4.7月分になります。\n\n条文上は、期末手当の率を100分の232.5から100分の237.5へ改めて令和8年12月1日から適用し、令和9年4月1日からは100分の235に組み替えます。既に支給された期末手当は改正後の内払とみなす経過措置があります。"
+    },
+    {
+      "id": "soka-2026-12-bill-78-normal",
+      "bill_id": "soka-2026-12-bill-78",
+      "difficulty_level": "normal",
+      "title": "人事院勧告で職員給与を引き上げ（行政職平均3.34％）",
+      "summary": "令和8年人事院勧告を受け、一般職の給料月額を行政職給料表で実質平均3.34％（11,083円）引き上げ、期末・勤勉手当を年4.65月分から4.7月分にします。給料表の改定は令和8年4月1日から適用します。",
+      "content": "令和8年人事院勧告に鑑み、一般職職員、特定任期付職員、会計年度任用職員の給与を引き上げる改正です。一般職の給料月額は行政職給料表の場合で実質平均3.34％、11,083円の引上げで、期末手当・勤勉手当は年4.65月分から4.7月分になります。特定任期付職員は給料月額が実質平均3.32％（18,333円）、期末・勤勉手当が年3.5月分から3.55月分へ引き上げられます。会計年度任用職員にも改定後の給料表を適用し、期末・勤勉手当は年4.7月分になります。\n\n宿日直手当の上限も、1回4,700円から5,000円へ、常直的な勤務の月額上限が23,500円から25,000円へ改められます。給料表や宿日直手当は令和8年4月1日から、期末・勤勉手当の率の改定は同年12月1日から適用し、一部の規定は令和9年4月1日から施行します。"
+    },
+    {
+      "id": "soka-2026-12-bill-79-normal",
+      "bill_id": "soka-2026-12-bill-79",
+      "difficulty_level": "normal",
+      "title": "会計年度任用職員に扶養手当と住居手当を新設",
+      "summary": "国の非常勤職員の給与制度改正に合わせ、フルタイム・パートタイムの会計年度任用職員に扶養手当と住居手当（パートタイムは相当する報酬）を支給できるようにします。施行は令和9年4月1日です。",
+      "content": "国の非常勤職員の給与制度の改正に鑑み、これまで支給対象でなかった会計年度任用職員に扶養手当と住居手当を支給する改正です。フルタイム会計年度任用職員には、一般職職員の例により扶養手当と住居手当を支給します。パートタイム会計年度任用職員には、それぞれ扶養手当に相当する報酬、住居手当に相当する報酬を支給します。いずれも規則で定める職員は除きます。\n\n扶養手当の支給に伴い、期末手当・勤勉手当の算定基礎にも扶養手当（相当報酬）が含まれるよう改めます。現業職員、水道事業・病院事業の企業職員の給与の種類にも扶養手当と住居手当を加えます。施行は令和9年4月1日です。"
+    },
+    {
+      "id": "soka-2026-12-bill-80-normal",
+      "bill_id": "soka-2026-12-bill-80",
+      "difficulty_level": "normal",
+      "title": "空調新設に伴い市民体育館の使用料を約2.1倍に改定",
+      "summary": "草加市民体育館（マルシンスポーツセンターSOKA）に空調設備を新設したことに伴い、競技場の施設使用料などを改定します。例えば1,850円の区分は3,890円、個人使用200円は420円となり、令和9年4月1日以後の使用から適用します。",
+      "content": "草加市民体育館（マルシンスポーツセンターSOKA）に空調設備を新設したことに伴い、同体育館の施設使用料を改定する改正です。競技場の施設使用料は、区分により1,850円が3,890円、920円が1,940円、3,700円が7,780円、460円が970円、610円が1,290円、300円が640円になります。個人使用は200円が420円、100円が210円になります。\n\n改正後の使用料は令和9年4月1日以後の使用に適用し、それ以前の使用は従前の例によります。徴収のための準備行為は施行日前にも行えます。"
+    },
+    {
+      "id": "soka-2026-12-bill-81-normal",
+      "bill_id": "soka-2026-12-bill-81",
+      "difficulty_level": "normal",
+      "title": "放課後児童支援員の資格要件に2つの道を追加",
+      "summary": "放課後児童支援員の基礎資格に、こども家庭ソーシャルワーカーの資格を持つ者と、大学・大学院などを卒業し1年以上児童福祉事業に従事した者を追加します。施行は令和9年4月1日です。",
+      "content": "国の放課後児童健全育成事業の設備及び運営に関する基準の改正に鑑み、放課後児童支援員の基礎資格要件を拡充する改正です。新たに、児童福祉法施行規則に規定するこども家庭ソーシャルワーカーの資格を有する者が対象になります。\n\nあわせて、大学を卒業した者、優秀な成績で単位を修得して大学院への入学が認められた者、大学院を卒業した者、外国の大学を卒業した者のうち、1年以上児童福祉事業に従事したものも対象に加えます。施行は令和9年4月1日です。"
+    },
+    {
+      "id": "soka-2026-12-bill-82-normal",
+      "bill_id": "soka-2026-12-bill-82",
+      "difficulty_level": "normal",
+      "title": "つばさの森で日中一時支援（預かり）を開始",
+      "summary": "草加市障害福祉サービス事業所つばさの森の事業に、障がい者等の預かりを行う日中一時支援を追加します。利用には事業利用登録証が必要で、利用料は市長が定める基準で算定し、令和9年1月1日から施行します。",
+      "content": "草加市障害福祉サービス事業所つばさの森では、これまで生活介護と就労継続支援を行ってきました。この改正で、障がい者等の預かりを行う日中一時支援を事業に追加します。\n\n日中一時支援の利用対象者は、市内に住所があり、市長が別に定める要件により事業利用登録証の交付を受けている者です。市外の者でも、住所を有する市町村の日中一時支援の事業利用登録証等の交付を受けていれば、指定管理者が支障がないと認める場合に利用できます。利用料は、支援に通常要する費用について市長が定める基準により算定した額です。あわせて条文中の「入所」を「利用」に改めるなどの整備を行い、令和9年1月1日から施行します。"
+    },
+    {
+      "id": "soka-2026-12-bill-83-normal",
+      "bill_id": "soka-2026-12-bill-83",
+      "difficulty_level": "normal",
+      "title": "国の改定に合わせ道路占用料を引き上げ",
+      "summary": "道路法施行令の改正で国の道路占用料が改定されたことに合わせ、市の占用料の単価を引き上げます。例えば工作物の1,900円は2,200円、4,900円は5,500円となり、令和9年4月1日から施行します（経過措置あり）。",
+      "content": "道路法施行令の一部改正により国の道路占用料が改定されたことに鑑み、草加市の道路占用料を改定する改正です。別表の単価は、工作物では1,900円が2,200円、2,900円が3,400円、3,900円が4,600円、4,900円が5,500円になるなど、物件・施設の区分ごとに引き上げられます。\n\n施行は令和9年4月1日です。施行日前に許可等を受けた1年未満の占用は従前の例によるほか、施行日前から占用を続けている物件については、改正後の年間占用料が前年度の120％を超える場合にその額を上限とする経過措置があります。公共物の占用料や公共下水道の敷地等の占用料にも同じ経過措置が適用されます。"
+    },
+    {
+      "id": "soka-2026-12-bill-84-normal",
+      "bill_id": "soka-2026-12-bill-84",
+      "difficulty_level": "normal",
+      "title": "下水道法改正に伴う区域の定義などの条文整備",
+      "summary": "下水道法の一部改正に伴い、公共下水道の区域の定義から法第9条の2の規定により公示された区域を除くなど、引用条文の整備を行います。施行は改正法の施行日か条例公布日の遅い方です。",
+      "content": "下水道法の一部改正に伴い、草加市下水道条例と草加市水洗便所改造資金融資条例の条文を整備する改正です。下水道条例では、公共下水道の「設置区域」を「区域」に改め、法第9条により公示された区域から、法第9条の2第4項等により公示された区域を除くこととします。公共下水道の構造の技術上の基準の引用も、法第7条第2項から第3項へ改めます。\n\n水洗便所改造資金融資条例では、処理区域の定義から、法第9条の2第5項で準用する同条第2項により公示された区域を除きます。施行は、下水道法等の一部を改正する法律（令和8年法律第65号）の施行日か、この条例の公布日のいずれか遅い日からです。"
+    },
+    {
+      "id": "soka-2026-12-bill-85-normal",
+      "bill_id": "soka-2026-12-bill-85",
+      "difficulty_level": "normal",
+      "title": "西町職員住宅の解体工事を2億2,508万円で契約",
+      "summary": "（仮称）市営西町住宅の建設に向けて西町職員住宅（西町1400番地1）を解体する工事を、一般競争入札により大土建・大翔特定建設工事共同企業体と2億2,508万1,840円で契約します。工期は本契約締結日から270日間です。",
+      "content": "（仮称）市営西町住宅の建設に向けて、既存建物である西町職員住宅（草加市西町1400番地1）を解体する工事の請負契約です。契約方法は一般競争入札で、契約金額は2億2,508万1,840円（うち消費税等2,046万1,840円）です。\n\n契約の相手方は大土建・大翔特定建設工事共同企業体で、代表構成員は大土建工業株式会社、構成員は株式会社大翔建設です。工期は本契約締結日から270日間です。入札は令和8年10月1日に開札され、4共同企業体が参加して同企業体が税抜2億462万円で落札しました。"
+    },
+    {
+      "id": "soka-2026-12-bill-86-normal",
+      "bill_id": "soka-2026-12-bill-86",
+      "difficulty_level": "normal",
+      "title": "新田東口交通広場の整備工事を6億7,825万円で契約",
+      "summary": "新田駅東口の交通広場（金明町地内）を整備する工事を、一般競争入札により大土建・祝設備特定建設工事共同企業体と6億7,825万2,300円で契約します。工期は本契約締結日から令和10年3月31日までです。",
+      "content": "新田東口交通広場の整備により利便性、安全性、快適性の向上を図るための工事の請負契約です。工事場所は草加市金明町地内で、契約方法は一般競争入札、契約金額は6億7,825万2,300円（うち消費税等6,165万9,300円）です。\n\n契約の相手方は大土建・祝設備特定建設工事共同企業体で、代表構成員は大土建工業株式会社、構成員は有限会社祝設備工業所です。工期は本契約締結日から令和10年3月31日までです。入札は令和8年11月9日に開札され、税抜6億1,659万3,000円で同額入札が並び、くじにより同企業体が落札しました。"
+    },
+    {
+      "id": "soka-2026-12-bill-87-normal",
+      "bill_id": "soka-2026-12-bill-87",
+      "difficulty_level": "normal",
+      "title": "公園LED照明器具の取得価格を54万円減額",
+      "summary": "公園・広場等で使うLED照明器具の取得について、調査で器具の種類変更と台数減少が生じたため、取得価格を2,952万9,654円から2,898万6,749円へ54万2,905円減額します。相手方は株式会社サクノ電気です。",
+      "content": "市内の公園、広場等で使用するLED照明器具の取得は、令和8年9月16日に議決を得ていました。その後、公園施設の調査を実施したところ、取得する器具の種類の変更と台数の減少により価格に減額が生じたため、取得の変更について議決を求めるものです。\n\n取得価格は変更前の2,952万9,654円から、変更後の2,898万6,749円となり、減額は54万2,905円です。契約の相手方は株式会社サクノ電気です。"
+    },
+    {
+      "id": "soka-2026-12-bill-88-normal",
+      "bill_id": "soka-2026-12-bill-88",
+      "difficulty_level": "normal",
+      "title": "コミュニティセンター13館の指定管理者を指定",
+      "summary": "原町・稲荷・氷川など12館は一般社団法人草加市コミュニティ協議会、瀬崎コミュニティセンターは谷塚東部ブロック瀬崎まちづくり市民会議を指定し、期間はいずれも令和9年4月1日から令和14年3月31日までの5年間です。",
+      "content": "令和9年3月31日をもって現在の指定管理期間が満了となる市立コミュニティセンター13館について、次期指定管理者を指定する議案です。\n\n指定先は施設により2団体で、指定期間は令和9年4月1日から令和14年3月31日まで（5年間）です。原町・稲荷・氷川・柳島・八幡・高砂・草加南ミニ・草加北ミニ・松原ミニ・新田ミニ・谷塚ミニ・谷塚南ミニの12館は一般社団法人草加市コミュニティ協議会（会長・榎本武彦氏）、瀬崎コミュニティセンターは谷塚東部ブロック瀬崎まちづくり市民会議（会長・福田誠一氏）が担います。\n\n指定管理者の指定は地方自治法第244条の2第3項に基づくもので、同条第6項により議会の議決が必要です。議案は令和8年12月3日に提出され、12月21日の本会議で表決される予定です。"
+    },
+    {
+      "id": "soka-2026-12-bill-89-normal",
+      "bill_id": "soka-2026-12-bill-89",
+      "difficulty_level": "normal",
+      "title": "アコスホールの指定管理者をアコス株式会社に指定",
+      "summary": "アコスホールの次期指定管理者にアコス株式会社を指定し、期間は令和9年4月1日から令和14年3月31日まで（5年間）です。",
+      "content": "令和9年3月31日をもって現在の指定管理期間が満了となるアコスホールについて、次期指定管理者を指定する議案です。\n\n指定先はアコス株式会社（代表取締役専務・吉野悠介氏）で、指定期間は令和9年4月1日から令和14年3月31日まで（5年間）です。\n\n指定管理者の指定は地方自治法第244条の2第3項に基づくもので、同条第6項により議会の議決が必要です。議案は令和8年12月3日に提出され、12月21日の本会議で表決される予定です。"
+    },
+    {
+      "id": "soka-2026-12-bill-90-normal",
+      "bill_id": "soka-2026-12-bill-90",
+      "difficulty_level": "normal",
+      "title": "草加市文化会館の指定管理者を草加市文化協会に指定",
+      "summary": "草加市文化会館の次期指定管理者に公益財団法人草加市文化協会を指定し、期間は令和9年4月1日から令和14年3月31日まで（5年間）です。",
+      "content": "令和9年3月31日をもって現在の指定管理期間が満了となる草加市文化会館について、次期指定管理者を指定する議案です。\n\n指定先は公益財団法人草加市文化協会（理事長・山本好志氏）で、指定期間は令和9年4月1日から令和14年3月31日まで（5年間）です。\n\n指定管理者の指定は地方自治法第244条の2第3項に基づくもので、同条第6項により議会の議決が必要です。議案は令和8年12月3日に提出され、12月21日の本会議で表決される予定です。"
+    },
+    {
+      "id": "soka-2026-12-bill-91-normal",
+      "bill_id": "soka-2026-12-bill-91",
+      "difficulty_level": "normal",
+      "title": "体育施設9施設の指定管理者を草加市スポーツ協会に指定",
+      "summary": "スポーツ健康都市記念体育館・市民体育館・市営総合運動場・テニスコート3か所・そうか公園多目的運動広場・キャンプ場・工業団地公園野球場の9施設を、公益財団法人草加市スポーツ協会が令和9年4月から5年間管理します。",
+      "content": "令和9年3月31日をもって現在の指定管理期間が満了となる草加市体育施設9施設について、次期指定管理者を指定する議案です。\n\n指定先は公益財団法人草加市スポーツ協会（会長・並木正成氏）で、指定期間は令和9年4月1日から令和14年3月31日まで（5年間）です。対象は草加市スポーツ健康都市記念体育館、草加市民体育館、草加市営総合運動場、草加市営吉町テニスコート、松原テニスコート、そうか公園テニスコート、そうか公園多目的運動広場、そうか公園キャンプ場、工業団地公園野球場です。\n\n指定管理者の指定は地方自治法第244条の2第3項に基づくもので、同条第6項により議会の議決が必要です。議案は令和8年12月3日に提出され、12月21日の本会議で表決される予定です。"
+    },
+    {
+      "id": "soka-2026-12-bill-92-normal",
+      "bill_id": "soka-2026-12-bill-92",
+      "difficulty_level": "normal",
+      "title": "社会福祉活動センターの指定管理者をシルバー人材センターに指定",
+      "summary": "草加市立社会福祉活動センターの次期指定管理者に公益社団法人草加市シルバー人材センターを指定し、期間は令和9年4月1日から令和14年3月31日まで（5年間）です。",
+      "content": "令和9年3月31日をもって現在の指定管理期間が満了となる草加市立社会福祉活動センターについて、次期指定管理者を指定する議案です。\n\n指定先は公益社団法人草加市シルバー人材センター（理事長・田口儀一氏）で、指定期間は令和9年4月1日から令和14年3月31日まで（5年間）です。\n\n指定管理者の指定は地方自治法第244条の2第3項に基づくもので、同条第6項により議会の議決が必要です。議案は令和8年12月3日に提出され、12月21日の本会議で表決される予定です。"
+    },
+    {
+      "id": "soka-2026-12-bill-93-normal",
+      "bill_id": "soka-2026-12-bill-93",
+      "difficulty_level": "normal",
+      "title": "総合福祉センターであいの森の指定管理者を社会福祉事業団に指定",
+      "summary": "草加市総合福祉センターであいの森の次期指定管理者に社会福祉法人草加市社会福祉事業団を指定し、期間は令和9年4月1日から令和14年3月31日まで（5年間）です。",
+      "content": "令和9年3月31日をもって現在の指定管理期間が満了となる草加市総合福祉センターであいの森について、次期指定管理者を指定する議案です。\n\n指定先は社会福祉法人草加市社会福祉事業団（理事長・瀨戸百合子氏）で、指定期間は令和9年4月1日から令和14年3月31日まで（5年間）です。\n\n指定管理者の指定は地方自治法第244条の2第3項に基づくもので、同条第6項により議会の議決が必要です。議案は令和8年12月3日に提出され、12月21日の本会議で表決される予定です。"
+    },
+    {
+      "id": "soka-2026-12-bill-94-normal",
+      "bill_id": "soka-2026-12-bill-94",
+      "difficulty_level": "normal",
+      "title": "松原児童クラブの指定管理者を日本保育サービスに指定",
+      "summary": "草加市立松原児童クラブの次期指定管理者に株式会社日本保育サービスを指定し、期間は令和9年4月1日から令和14年3月31日まで（5年間）です。",
+      "content": "令和9年3月31日をもって現在の指定管理期間が満了となる草加市立松原児童クラブについて、次期指定管理者を指定する議案です。\n\n指定先は株式会社日本保育サービス（代表取締役・坂井徹氏）で、指定期間は令和9年4月1日から令和14年3月31日まで（5年間）です。\n\n指定管理者の指定は地方自治法第244条の2第3項に基づくもので、同条第6項により議会の議決が必要です。議案は令和8年12月3日に提出され、12月21日の本会議で表決される予定です。"
+    },
+    {
+      "id": "soka-2026-12-bill-95-normal",
+      "bill_id": "soka-2026-12-bill-95",
+      "difficulty_level": "normal",
+      "title": "松原児童青少年交流センターの指定管理者を日本保育サービスに指定",
+      "summary": "草加市立松原児童青少年交流センターの次期指定管理者に株式会社日本保育サービスを指定し、期間は令和9年4月1日から令和14年3月31日まで（5年間）です。",
+      "content": "令和9年3月31日をもって現在の指定管理期間が満了となる草加市立松原児童青少年交流センターについて、次期指定管理者を指定する議案です。\n\n指定先は株式会社日本保育サービス（代表取締役・坂井徹氏）で、指定期間は令和9年4月1日から令和14年3月31日まで（5年間）です。\n\n指定管理者の指定は地方自治法第244条の2第3項に基づくもので、同条第6項により議会の議決が必要です。議案は令和8年12月3日に提出され、12月21日の本会議で表決される予定です。"
+    },
+    {
+      "id": "soka-2026-12-bill-96-normal",
+      "bill_id": "soka-2026-12-bill-96",
+      "difficulty_level": "normal",
+      "title": "保育ステーションの指定管理者をNPO法人さくらんぼに指定",
+      "summary": "草加市保育ステーションの次期指定管理者に特定非営利活動法人さくらんぼを指定し、期間は令和9年4月1日から令和14年3月31日まで（5年間）です。",
+      "content": "令和9年3月31日をもって現在の指定管理期間が満了となる草加市保育ステーションについて、次期指定管理者を指定する議案です。\n\n指定先は特定非営利活動法人さくらんぼ（理事長・檜森淑子氏）で、指定期間は令和9年4月1日から令和14年3月31日まで（5年間）です。\n\n指定管理者の指定は地方自治法第244条の2第3項に基づくもので、同条第6項により議会の議決が必要です。議案は令和8年12月3日に提出され、12月21日の本会議で表決される予定です。"
+    },
+    {
+      "id": "soka-2026-12-bill-97-normal",
+      "bill_id": "soka-2026-12-bill-97",
+      "difficulty_level": "normal",
+      "title": "養護老人ホーム松楽苑の指定管理者を社会福祉事業団に指定",
+      "summary": "草加市立養護老人ホーム松楽苑の次期指定管理者に社会福祉法人草加市社会福祉事業団を指定し、期間は令和9年4月1日から令和14年3月31日まで（5年間）です。",
+      "content": "令和9年3月31日をもって現在の指定管理期間が満了となる草加市立養護老人ホーム松楽苑について、次期指定管理者を指定する議案です。\n\n指定先は社会福祉法人草加市社会福祉事業団（理事長・瀨戸百合子氏）で、指定期間は令和9年4月1日から令和14年3月31日まで（5年間）です。\n\n指定管理者の指定は地方自治法第244条の2第3項に基づくもので、同条第6項により議会の議決が必要です。議案は令和8年12月3日に提出され、12月21日の本会議で表決される予定です。"
+    },
+    {
+      "id": "soka-2026-12-bill-98-normal",
+      "bill_id": "soka-2026-12-bill-98",
+      "difficulty_level": "normal",
+      "title": "シティパーキングアコスの指定管理者をタイムズ24共同事業体に指定",
+      "summary": "シティパーキングアコスの次期指定管理者にタイムズ24株式会社共同事業体を指定します。他の指定管理議案と違い、期間は令和9年4月1日から令和12年3月31日までの3年間です。",
+      "content": "令和9年3月31日をもって現在の指定管理期間が満了となるシティパーキングアコスについて、次期指定管理者を指定する議案です。\n\n指定先はタイムズ24株式会社共同事業体（代表者・タイムズ24株式会社、代表取締役・渡邉英一氏）で、指定期間は令和9年4月1日から令和12年3月31日まで（3年間）です。共同事業体は代表団体のタイムズ24株式会社と構成団体のタイムズサービス株式会社（代表取締役・堀川志郎氏）からなります。\n\n指定管理者の指定は地方自治法第244条の2第3項に基づくもので、同条第6項により議会の議決が必要です。議案は令和8年12月3日に提出され、12月21日の本会議で表決される予定です。"
+    },
+    {
+      "id": "soka-2026-12-bill-99-normal",
+      "bill_id": "soka-2026-12-bill-99",
+      "difficulty_level": "normal",
+      "title": "久喜宮代衛生組合の脱退に伴う総合事務組合規約の変更",
+      "summary": "埼玉県市町村総合事務組合から久喜宮代衛生組合が令和9年3月31日をもって脱退することに伴い、同組合規約の別表から同組合の名称を削除します。変更規約は令和9年4月1日に施行されます。",
+      "content": "埼玉県市町村総合事務組合は、県内市町村などが事務を共同処理するための一部事務組合です。構成団体である久喜宮代衛生組合が令和9年3月31日をもって脱退するため、組合を組織する地方公共団体の数が減少します。\n\nこれに伴い、組合規約の別表第1と、別表第2の第4条第1号に掲げる事務の項の組合市町村欄から「久喜宮代衛生組合」の記載を削除します。変更規約の施行は令和9年4月1日です。\n\n規約変更の協議には地方自治法第290条により関係地方公共団体の議会の議決が必要なため、草加市議会にも議決が求められています。議案は令和8年12月3日に提出され、12月21日の本会議で表決される予定です。"
+    },
+    {
+      "id": "soka-2026-12-bill-100-normal",
+      "bill_id": "soka-2026-12-bill-100",
+      "difficulty_level": "normal",
+      "title": "市道11路線を廃止",
+      "summary": "一般交通の用に供する必要がなくなった2路線、新田駅西口土地区画整理事業による3路線、路線延長に伴う6路線の合計11路線を廃止します。",
+      "content": "道路法第10条第3項で準用する同法第8条第2項に基づき、市道路線11路線を廃止する議案です。\n\n内訳は、一般交通の用に供する必要がなくなった市道10229号線ほか1路線、新田駅西口土地区画整理事業による市道10287号線ほか2路線、路線を延長するための市道10280号線ほか5路線です。路線延長に伴う分は、第101号議案で延長後の路線として改めて認定されます。\n\n議案書には廃止する11路線（10229・10280・10287・10288・11144・11400・30449・31016・31579・31632・40300号線）の起点・終点が一覧で示されています。議案は令和8年12月3日に提出され、12月21日の本会議で表決される予定です。"
+    },
+    {
+      "id": "soka-2026-12-bill-101-normal",
+      "bill_id": "soka-2026-12-bill-101",
+      "difficulty_level": "normal",
+      "title": "市道29路線を新たに認定",
+      "summary": "県道からの引継ぎ1路線、新田駅西口土地区画整理事業1路線、用地買収1路線、寄附を受けた20路線、路線延長6路線の合計29路線を市道として認定します。",
+      "content": "道路法第8条第2項に基づき、市道路線29路線を認定する議案です。\n\n内訳は、県道から路線の引継ぎを受ける市道1058号線、新田駅西口土地区画整理事業による市道11400号線、道路整備に係る用地買収による市道40828号線、寄附を受けた市道11708号線ほか19路線、路線を延長する市道10280号線ほか5路線です。\n\n議案書には認定する29路線の起点・終点が一覧で示されています。第100号議案の廃止と対になる路線延長分が含まれます。議案は令和8年12月3日に提出され、12月21日の本会議で表決される予定です。"
+    },
+    {
+      "id": "soka-2026-12-bill-102-normal",
+      "bill_id": "soka-2026-12-bill-102",
+      "difficulty_level": "normal",
+      "title": "教育委員会委員に嶋田弘之氏を任命（新規）",
+      "summary": "令和9年1月24日に任期満了となる教育委員会委員の後任として、嶋田弘之氏を新たに任命することへの同意を求めます。嶋田氏は草加市立小学校の校長などを歴任し、現在は共栄大学教育学部の教授です。",
+      "content": "教育委員会委員の任命には、地方教育行政の組織及び運営に関する法律第4条第2項により議会の同意が必要です。現委員が令和9年1月24日をもって任期満了となるため、その後任として嶋田弘之氏を新たに任命する議案です。\n\n議案書の経歴によると、嶋田氏は草加市立稲荷小学校教諭・主幹教諭、草加市教育委員会の指導主事・子ども教育連携推進室長、草加市立草加小学校・高砂小学校の教頭を経て、長栄小学校・新田小学校の校長を務め、令和8年3月に新田小学校を退職、同年4月から共栄大学教育学部教育学科の教授に就任しています。\n\n議案は令和8年12月3日に提出され、12月21日の本会議で表決される予定です。"
+    },
+    {
+      "id": "soka-2026-12-bill-103-normal",
+      "bill_id": "soka-2026-12-bill-103",
+      "difficulty_level": "normal",
+      "title": "人権擁護委員に河内紀恵氏を再推薦（継続）",
+      "summary": "令和9年3月31日に任期満了となる人権擁護委員の河内紀恵氏を引き続き推薦することについて、議会の意見を求めます。河内氏は令和3年4月から人権擁護委員を務めています。",
+      "content": "人権擁護委員の推薦には、人権擁護委員法第6条第3項により議会の意見を聴く手続が必要です。現委員の河内紀恵氏が令和9年3月31日をもって任期満了となるため、引き続き同氏を推薦する議案です。\n\n議案書の経歴によると、河内氏は声楽家として活動し、草加市演奏家協会会長、草加市文化協会副会長などを務め、令和3年4月に人権擁護委員に就任して現在に至ります。\n\n議案は令和8年12月3日に提出され、12月21日の本会議で表決される予定です。"
+    },
+    {
+      "id": "soka-2026-12-hokoku-27-normal",
+      "bill_id": "soka-2026-12-hokoku-27",
+      "difficulty_level": "normal",
+      "title": "公用車と自転車の接触事故で4,000円を賠償",
+      "summary": "令和7年9月24日に公用車と自転車が接触して自転車が損傷し、賠償額4,000円を自動車共済で全額補填しました。",
+      "content": "令和7年9月24日、公務中の公用車と自転車が接触し、自転車が損傷しました。市は損害賠償額4,000円を令和8年9月15日に専決処分し、自動車共済で全額が補填されます。専決処分は議会の議決を経ずに市長が先に決定する手続で、この報告はその内容を議会に知らせるものです。"
+    },
+    {
+      "id": "soka-2026-12-hokoku-28-normal",
+      "bill_id": "soka-2026-12-hokoku-28",
+      "difficulty_level": "normal",
+      "title": "栄小学校校庭のボールで自動車が損傷、15万3,494円を賠償",
+      "summary": "令和8年9月18日に栄小学校校庭のボールが自動車に当たって損傷し、賠償額153,494円を保険で全額補填しました。",
+      "content": "令和8年9月18日、栄小学校の校庭から出たボールが自動車に当たり、車体が損傷しました。市の管理瑕疵による事故として、損害賠償額153,494円を令和8年11月13日に専決処分し、保険で全額が補填されます。"
+    }
+  ],
+  "faction_stances": [],
+  "bill_member_stances": [],
+  "committee_meeting_topics": [
+    {
+      "id": "soka-2026-12-kensetsu-kankyo-2026-12-10-topic-1",
+      "meeting_id": "soka-2026-12-kensetsu-kankyo-2026-12-10",
+      "title": "第67号議案 令和8年度草加市一般会計補正予算（第4号）",
+      "summary": "審査結果は未確定（12月21日の委員長報告待ち）",
+      "topic_order": 1
+    },
+    {
+      "id": "soka-2026-12-kensetsu-kankyo-2026-12-10-topic-2",
+      "meeting_id": "soka-2026-12-kensetsu-kankyo-2026-12-10",
+      "title": "第68号議案 令和8年度草加市駐車場事業特別会計補正予算（第1号）",
+      "summary": "審査結果は未確定（12月21日の委員長報告待ち）",
+      "topic_order": 2
+    },
+    {
+      "id": "soka-2026-12-kensetsu-kankyo-2026-12-10-topic-3",
+      "meeting_id": "soka-2026-12-kensetsu-kankyo-2026-12-10",
+      "title": "第69号議案 令和8年度草加都市計画事業新田駅西口土地区画整理事業特別会計補正予算（第2号）",
+      "summary": "審査結果は未確定（12月21日の委員長報告待ち）",
+      "topic_order": 3
+    },
+    {
+      "id": "soka-2026-12-kensetsu-kankyo-2026-12-10-topic-4",
+      "meeting_id": "soka-2026-12-kensetsu-kankyo-2026-12-10",
+      "title": "第73号議案 令和8年度草加市水道事業会計補正予算（第1号）",
+      "summary": "審査結果は未確定（12月21日の委員長報告待ち）",
+      "topic_order": 4
+    },
+    {
+      "id": "soka-2026-12-kensetsu-kankyo-2026-12-10-topic-5",
+      "meeting_id": "soka-2026-12-kensetsu-kankyo-2026-12-10",
+      "title": "第75号議案 令和8年度草加市公共下水道事業会計補正予算（第1号）",
+      "summary": "審査結果は未確定（12月21日の委員長報告待ち）",
+      "topic_order": 5
+    },
+    {
+      "id": "soka-2026-12-kensetsu-kankyo-2026-12-10-topic-6",
+      "meeting_id": "soka-2026-12-kensetsu-kankyo-2026-12-10",
+      "title": "第83号議案 草加市道路占用料徴収条例の一部を改正する条例の制定について",
+      "summary": "審査結果は未確定（12月21日の委員長報告待ち）",
+      "topic_order": 6
+    },
+    {
+      "id": "soka-2026-12-kensetsu-kankyo-2026-12-10-topic-7",
+      "meeting_id": "soka-2026-12-kensetsu-kankyo-2026-12-10",
+      "title": "第84号議案 草加市下水道条例及び草加市水洗便所改造資金融資条例の一部を改正する条例の制定について",
+      "summary": "審査結果は未確定（12月21日の委員長報告待ち）",
+      "topic_order": 7
+    },
+    {
+      "id": "soka-2026-12-kensetsu-kankyo-2026-12-10-topic-8",
+      "meeting_id": "soka-2026-12-kensetsu-kankyo-2026-12-10",
+      "title": "第86号議案 新田駅東口地区新田東口交通広場整備工事請負契約の締結について",
+      "summary": "審査結果は未確定（12月21日の委員長報告待ち）",
+      "topic_order": 8
+    },
+    {
+      "id": "soka-2026-12-kensetsu-kankyo-2026-12-10-topic-9",
+      "meeting_id": "soka-2026-12-kensetsu-kankyo-2026-12-10",
+      "title": "第87号議案 財産の取得の変更について",
+      "summary": "審査結果は未確定（12月21日の委員長報告待ち）",
+      "topic_order": 9
+    },
+    {
+      "id": "soka-2026-12-kensetsu-kankyo-2026-12-10-topic-10",
+      "meeting_id": "soka-2026-12-kensetsu-kankyo-2026-12-10",
+      "title": "第98号議案 指定管理者の指定について",
+      "summary": "審査結果は未確定（12月21日の委員長報告待ち）",
+      "topic_order": 10
+    },
+    {
+      "id": "soka-2026-12-kensetsu-kankyo-2026-12-10-topic-11",
+      "meeting_id": "soka-2026-12-kensetsu-kankyo-2026-12-10",
+      "title": "第100号議案 市道路線の廃止について",
+      "summary": "審査結果は未確定（12月21日の委員長報告待ち）",
+      "topic_order": 11
+    },
+    {
+      "id": "soka-2026-12-kensetsu-kankyo-2026-12-10-topic-12",
+      "meeting_id": "soka-2026-12-kensetsu-kankyo-2026-12-10",
+      "title": "第101号議案 市道路線の認定について",
+      "summary": "審査結果は未確定（12月21日の委員長報告待ち）",
+      "topic_order": 12
+    },
+    {
+      "id": "soka-2026-12-fukushi-kodomo-2026-12-09-topic-1",
+      "meeting_id": "soka-2026-12-fukushi-kodomo-2026-12-09",
+      "title": "第67号議案 令和8年度草加市一般会計補正予算（第4号）",
+      "summary": "審査結果は未確定（12月21日の委員長報告待ち）",
+      "topic_order": 1
+    },
+    {
+      "id": "soka-2026-12-fukushi-kodomo-2026-12-09-topic-2",
+      "meeting_id": "soka-2026-12-fukushi-kodomo-2026-12-09",
+      "title": "第70号議案 令和8年度草加市国民健康保険特別会計補正予算（第2号）",
+      "summary": "審査結果は未確定（12月21日の委員長報告待ち）",
+      "topic_order": 2
+    },
+    {
+      "id": "soka-2026-12-fukushi-kodomo-2026-12-09-topic-3",
+      "meeting_id": "soka-2026-12-fukushi-kodomo-2026-12-09",
+      "title": "第71号議案 令和8年度草加市介護保険特別会計補正予算（第2号）",
+      "summary": "審査結果は未確定（12月21日の委員長報告待ち）",
+      "topic_order": 3
+    },
+    {
+      "id": "soka-2026-12-fukushi-kodomo-2026-12-09-topic-4",
+      "meeting_id": "soka-2026-12-fukushi-kodomo-2026-12-09",
+      "title": "第72号議案 令和8年度草加市後期高齢者医療特別会計補正予算（第2号）",
+      "summary": "審査結果は未確定（12月21日の委員長報告待ち）",
+      "topic_order": 4
+    },
+    {
+      "id": "soka-2026-12-fukushi-kodomo-2026-12-09-topic-5",
+      "meeting_id": "soka-2026-12-fukushi-kodomo-2026-12-09",
+      "title": "第74号議案 令和8年度草加市立病院事業会計補正予算（第2号）",
+      "summary": "審査結果は未確定（12月21日の委員長報告待ち）",
+      "topic_order": 5
+    },
+    {
+      "id": "soka-2026-12-fukushi-kodomo-2026-12-09-topic-6",
+      "meeting_id": "soka-2026-12-fukushi-kodomo-2026-12-09",
+      "title": "第81号議案 草加市放課後児童健全育成事業の設備及び運営に関する基準を定める条例の一部を改正する条例の制定について",
+      "summary": "審査結果は未確定（12月21日の委員長報告待ち）",
+      "topic_order": 6
+    },
+    {
+      "id": "soka-2026-12-fukushi-kodomo-2026-12-09-topic-7",
+      "meeting_id": "soka-2026-12-fukushi-kodomo-2026-12-09",
+      "title": "第82号議案 草加市障害福祉サービス事業所設置及び管理条例の一部を改正する条例の制定について",
+      "summary": "審査結果は未確定（12月21日の委員長報告待ち）",
+      "topic_order": 7
+    },
+    {
+      "id": "soka-2026-12-fukushi-kodomo-2026-12-09-topic-8",
+      "meeting_id": "soka-2026-12-fukushi-kodomo-2026-12-09",
+      "title": "第92号議案 指定管理者の指定について",
+      "summary": "審査結果は未確定（12月21日の委員長報告待ち）",
+      "topic_order": 8
+    },
+    {
+      "id": "soka-2026-12-fukushi-kodomo-2026-12-09-topic-9",
+      "meeting_id": "soka-2026-12-fukushi-kodomo-2026-12-09",
+      "title": "第93号議案 指定管理者の指定について",
+      "summary": "審査結果は未確定（12月21日の委員長報告待ち）",
+      "topic_order": 9
+    },
+    {
+      "id": "soka-2026-12-fukushi-kodomo-2026-12-09-topic-10",
+      "meeting_id": "soka-2026-12-fukushi-kodomo-2026-12-09",
+      "title": "第94号議案 指定管理者の指定について",
+      "summary": "審査結果は未確定（12月21日の委員長報告待ち）",
+      "topic_order": 10
+    },
+    {
+      "id": "soka-2026-12-fukushi-kodomo-2026-12-09-topic-11",
+      "meeting_id": "soka-2026-12-fukushi-kodomo-2026-12-09",
+      "title": "第95号議案 指定管理者の指定について",
+      "summary": "審査結果は未確定（12月21日の委員長報告待ち）",
+      "topic_order": 11
+    },
+    {
+      "id": "soka-2026-12-fukushi-kodomo-2026-12-09-topic-12",
+      "meeting_id": "soka-2026-12-fukushi-kodomo-2026-12-09",
+      "title": "第96号議案 指定管理者の指定について",
+      "summary": "審査結果は未確定（12月21日の委員長報告待ち）",
+      "topic_order": 12
+    },
+    {
+      "id": "soka-2026-12-fukushi-kodomo-2026-12-09-topic-13",
+      "meeting_id": "soka-2026-12-fukushi-kodomo-2026-12-09",
+      "title": "第97号議案 指定管理者の指定について",
+      "summary": "審査結果は未確定（12月21日の委員長報告待ち）",
+      "topic_order": 13
+    },
+    {
+      "id": "soka-2026-12-somu-bunkyo-2026-12-08-topic-1",
+      "meeting_id": "soka-2026-12-somu-bunkyo-2026-12-08",
+      "title": "第67号議案 令和8年度草加市一般会計補正予算（第4号）",
+      "summary": "審査結果は未確定（12月21日の委員長報告待ち）",
+      "topic_order": 1
+    },
+    {
+      "id": "soka-2026-12-somu-bunkyo-2026-12-08-topic-2",
+      "meeting_id": "soka-2026-12-somu-bunkyo-2026-12-08",
+      "title": "第76号議案 草加市監査委員に関する条例の一部を改正する条例の制定について",
+      "summary": "審査結果は未確定（12月21日の委員長報告待ち）",
+      "topic_order": 2
+    },
+    {
+      "id": "soka-2026-12-somu-bunkyo-2026-12-08-topic-3",
+      "meeting_id": "soka-2026-12-somu-bunkyo-2026-12-08",
+      "title": "第77号議案 市長等の給与等に関する条例及び議会の議員の議員報酬及び費用弁償等に関する条例の一部を改正する条例の制定について",
+      "summary": "審査結果は未確定（12月21日の委員長報告待ち）",
+      "topic_order": 3
+    },
+    {
+      "id": "soka-2026-12-somu-bunkyo-2026-12-08-topic-4",
+      "meeting_id": "soka-2026-12-somu-bunkyo-2026-12-08",
+      "title": "第78号議案 職員の給与に関する条例等の一部を改正する条例の制定について",
+      "summary": "審査結果は未確定（12月21日の委員長報告待ち）",
+      "topic_order": 4
+    },
+    {
+      "id": "soka-2026-12-somu-bunkyo-2026-12-08-topic-5",
+      "meeting_id": "soka-2026-12-somu-bunkyo-2026-12-08",
+      "title": "第79号議案 草加市会計年度任用職員の給与及び費用弁償に関する条例等の一部を改正する条例の制定について",
+      "summary": "審査結果は未確定（12月21日の委員長報告待ち）",
+      "topic_order": 5
+    },
+    {
+      "id": "soka-2026-12-somu-bunkyo-2026-12-08-topic-6",
+      "meeting_id": "soka-2026-12-somu-bunkyo-2026-12-08",
+      "title": "第80号議案 草加市体育施設設置及び管理条例の一部を改正する条例の制定について",
+      "summary": "審査結果は未確定（12月21日の委員長報告待ち）",
+      "topic_order": 6
+    },
+    {
+      "id": "soka-2026-12-somu-bunkyo-2026-12-08-topic-7",
+      "meeting_id": "soka-2026-12-somu-bunkyo-2026-12-08",
+      "title": "第85号議案 西町職員住宅解体工事請負契約の締結について",
+      "summary": "審査結果は未確定（12月21日の委員長報告待ち）",
+      "topic_order": 7
+    },
+    {
+      "id": "soka-2026-12-somu-bunkyo-2026-12-08-topic-8",
+      "meeting_id": "soka-2026-12-somu-bunkyo-2026-12-08",
+      "title": "第88号議案 指定管理者の指定について",
+      "summary": "審査結果は未確定（12月21日の委員長報告待ち）",
+      "topic_order": 8
+    },
+    {
+      "id": "soka-2026-12-somu-bunkyo-2026-12-08-topic-9",
+      "meeting_id": "soka-2026-12-somu-bunkyo-2026-12-08",
+      "title": "第89号議案 指定管理者の指定について",
+      "summary": "審査結果は未確定（12月21日の委員長報告待ち）",
+      "topic_order": 9
+    },
+    {
+      "id": "soka-2026-12-somu-bunkyo-2026-12-08-topic-10",
+      "meeting_id": "soka-2026-12-somu-bunkyo-2026-12-08",
+      "title": "第90号議案 指定管理者の指定について",
+      "summary": "審査結果は未確定（12月21日の委員長報告待ち）",
+      "topic_order": 10
+    },
+    {
+      "id": "soka-2026-12-somu-bunkyo-2026-12-08-topic-11",
+      "meeting_id": "soka-2026-12-somu-bunkyo-2026-12-08",
+      "title": "第91号議案 指定管理者の指定について",
+      "summary": "審査結果は未確定（12月21日の委員長報告待ち）",
+      "topic_order": 11
+    },
+    {
+      "id": "soka-2026-12-somu-bunkyo-2026-12-08-topic-12",
+      "meeting_id": "soka-2026-12-somu-bunkyo-2026-12-08",
+      "title": "第99号議案 埼玉県市町村総合事務組合を組織する地方公共団体の数の減少及び同組合の規約の変更について",
+      "summary": "審査結果は未確定（12月21日の委員長報告待ち）",
+      "topic_order": 12
+    }
+  ]
+}

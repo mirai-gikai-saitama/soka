@@ -1,0 +1,10 @@
+{
+  "name": "みらい議会＠草加市",
+  "cityName": "草加市",
+  "preparing": false,
+  "councilUrl": "https://www.city.soka.saitama.jp/cont/s1102/010/010/01.html",
+  "contactUrl": "https://github.com/mirai-gikai-saitama/soka/issues",
+  "operator": "mirai-gikai-saitama",
+  "updated": "2026-12-15",
+  "sourceCodeUrl": "https://github.com/mirai-gikai-lite/local-mirai-gikai/tree/4af7e8bd2167c027d13c71969ef612df5f5d8d39"
+}

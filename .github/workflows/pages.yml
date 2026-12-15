@@ -2,20 +2,25 @@ name: Publish Soka
 on:
   push:
     branches: [main]
-    paths: [data.json, .github/workflows/pages.yml]
+    paths: ['data/**/*.json', .github/workflows/pages.yml]
+  pull_request:
+    branches: [main]
+    paths: ['data/**/*.json', .github/workflows/pages.yml]
   workflow_dispatch:
 
 permissions:
   contents: read
 
 concurrency:
-  group: pages
+  group: pages-${{ github.ref }}
   cancel-in-progress: false
 
 jobs:
   build:
-    if: github.ref == 'refs/heads/main'
+    if: github.event_name == 'pull_request' || github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
+    env:
+      GIKAI_JSON: ${{ github.workspace }}/data
     steps:
       - uses: actions/checkout@v6
         with:
@@ -23,7 +28,7 @@ jobs:
       - uses: actions/checkout@v6
         with:
           repository: mirai-gikai-lite/local-mirai-gikai
-          ref: 6ef1c04bc338867c56f3f21a8788df4fbfb5e804
+          ref: 4af7e8bd2167c027d13c71969ef612df5f5d8d39
           path: lite
           persist-credentials: false
       - uses: actions/setup-node@v6
@@ -34,16 +39,21 @@ jobs:
           version: 11.25.0
       - run: pnpm install --frozen-lockfile --ignore-scripts
         working-directory: lite
+      - run: pnpm check:json
+        if: github.event_name == 'pull_request'
+        working-directory: lite
       - run: pnpm build:json
+        if: github.ref == 'refs/heads/main'
         working-directory: lite
         env:
           GIKAI_URL: https://mirai-gikai-saitama.github.io/soka/
-          GIKAI_JSON: ${{ github.workspace }}/data.json
       - uses: actions/upload-pages-artifact@v4
+        if: github.ref == 'refs/heads/main'
         with:
           path: lite/web/out-json
 
   deploy:
+    if: github.ref == 'refs/heads/main'
     needs: build
     runs-on: ubuntu-latest
     permissions:

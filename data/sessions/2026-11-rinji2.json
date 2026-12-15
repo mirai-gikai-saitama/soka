@@ -1,0 +1,36 @@
+{
+  "session": {
+    "id": "soka-2026-11-rinji2",
+    "slug": "soka-2026-11-rinji2",
+    "name": "令和8年第2回臨時会",
+    "start_date": "2026-11-02",
+    "end_date": "2026-11-02",
+    "council_url": "http://www.soka-shigikai.jp/g07_gian_shosai.asp?KaigiID=134"
+  },
+  "bills": [
+    {
+      "id": "soka-2026-11-rinji2-bill-66",
+      "council_session_id": "soka-2026-11-rinji2",
+      "bill_number": "議案第66号",
+      "name": "監査委員の選任につき同意を求めることについて",
+      "status": "consented",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg608_R081102gian.pdf"
+    }
+  ],
+  "general_questions": [],
+  "committee_meetings": [],
+  "bill_contents": [
+    {
+      "id": "soka-2026-11-rinji2-bill-66-normal",
+      "bill_id": "soka-2026-11-rinji2-bill-66",
+      "difficulty_level": "normal",
+      "title": "欠員の監査委員に並木正成議員を選任、同意",
+      "summary": "現在欠員となっている監査委員について、議員のうちから並木正成氏を選任することに同意を求めるものです。地方自治法第196条第1項に基づき、令和8年11月2日の第2回臨時会で同意されました。",
+      "content": "現在欠員となっている監査委員について、議員のうちから並木正成氏を選任したく、地方自治法第196条第1項の規定により議会の同意を求めるものです。令和8年11月2日提出、同日の第2回臨時会で同意されました。\n\n監査委員の選任に関する議案のため、当事者である並木議員は表決に加わっていません（除斥）。"
+    }
+  ],
+  "faction_stances": [],
+  "bill_member_stances": [],
+  "committee_meeting_topics": []
+}

@@ -1,13 +1,22 @@
 # みらい議会 Lite 草加市版
 
-[公開サイト](https://mirai-gikai-saitama.github.io/soka/) ・ [公開履歴](https://github.com/mirai-gikai-saitama/soka/actions/workflows/pages.yml)
+[公開サイト](https://mirai-gikai-saitama.github.io/soka/) ・ [検証と公開の履歴](https://github.com/mirai-gikai-saitama/soka/actions/workflows/pages.yml) ・ [Lite 入力仕様](https://github.com/mirai-gikai-lite/local-mirai-gikai/blob/4af7e8bd2167c027d13c71969ef612df5f5d8d39/web/lite/README.md)
 
-草加市議会の情報を紹介する非公式サイトです。表示用コードは [Lite](https://github.com/mirai-gikai-lite/local-mirai-gikai/tree/07ed4acdb4cc28bcdc5aab1daa94e406763f52a5/web/lite) から取得します。
+草加市議会の情報を紹介する非公式サイトです。UTF-8（BOMなし）の公開用データを [data](data) に保存します。ファイルと履歴は公開されるため、非公開資料や秘密情報は入れないでください。
 
-## 更新手順
+## 更新するファイル
 
-1. [入力仕様](https://github.com/mirai-gikai-lite/local-mirai-gikai/blob/07ed4acdb4cc28bcdc5aab1daa94e406763f52a5/web/lite/README.md) を確認し、[data.json](data.json) を編集します。過去の会期を残し、原資料と照合した公開用データを追加してください。ファイルと履歴は公開されます。下書きや秘密情報は入れないでください。
-2. 初回掲載時は site.preparing を false にし、更新のたびに site.updated を YYYY-MM-DD で設定します。UTF-8（BOMなし）で保存し main に反映します。
-3. Actions の Publish Soka で build と deploy の完了を確認します。入力エラー時は公開中のページが維持されます。直して再度コミットしてください。再配信は Run workflow から main を選びます。
+| 用途 | ファイル |
+| --- | --- |
+| 会期・議案・解説・質問・答弁・委員会・賛否 | [data/sessions](data/sessions) の対象会期1ファイル |
+| 議員名簿 | [data/members.json](data/members.json) |
+| 会派 | [data/factions.json](data/factions.json) |
+| サイト情報と更新日 | [data/site.json](data/site.json) |
 
-復旧時は動作していた版の data.json を新しいコミットで戻します。Lite の更新時のみ [ワークフロー](.github/workflows/pages.yml) の ref と site.sourceCodeUrl、説明内のリンクを同じ検証済みコミットに揃えます。
+1. 原資料と照合し、対象会期のファイルを編集します。新しい定例会は `YYYY-MM.json`、臨時会は `YYYY-MM-rinjiN.json` を作成します。Nは臨時会の回次です。例は [2026年12月定例会](data/sessions/2026-12.json) と [2026年第2回臨時会](data/sessions/2026-11-rinji2.json) です。
+2. 1ファイルに `session` を1件と、その会期に属する配列を置きます。会期IDにはファイル名の拡張子を除いて `soka-` を付けます。議案と質問の `council_session_id` はこのIDに合わせます。議案と解説・賛否、委員会と議題はそれぞれ同じファイルに置いてください。既存のIDとslugは変更せず、過去の議員や会派も参照が残る間は削除しません。
+3. `data/site.json` の `updated` を更新日（YYYY-MM-DD）にします。リポジトリ直下の旧 `data.json` は使いません。
+4. PRを作成し、Actions の Publish Soka で品質チェックを確認します。警告は対象IDから原資料を確認してください。取り下げなどで答弁がない場合に内容を補う必要はありません。入力エラーは修正して再度コミットします。
+5. mainへの反映後、再検証・ビルド・公開が自動で実行されます。失敗時は公開中のページが維持されます。再配信は Run workflow で main を選びます。
+
+会期の内容を戻すときは対象ファイルを動作していた版に戻し、新しいコミットを作ります。単一JSON形式に戻す場合は移行コミット全体を取り消し、移行後の追記分も戻し先に反映してください。Lite本体を更新するときは [配信設定](.github/workflows/pages.yml) の Lite の ref、site.json の sourceCodeUrl、このREADMEの入力仕様リンクを同じ検証済みコミットに揃えます。

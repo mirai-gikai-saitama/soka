@@ -1,0 +1,53 @@
+{
+  "session": {
+    "id": "soka-2026-02-rinji1",
+    "slug": "soka-2026-02-rinji1",
+    "name": "令和8年第1回臨時会",
+    "start_date": "2026-02-04",
+    "end_date": "2026-02-04",
+    "council_url": "http://www.soka-shigikai.jp/g07_gian_shosai.asp?KaigiID=130"
+  },
+  "bills": [
+    {
+      "id": "soka-2026-02-rinji1-bill-1",
+      "council_session_id": "soka-2026-02-rinji1",
+      "bill_number": "議案第1号",
+      "name": "専決処分の承認を求めることについて［令和7年度草加市一般会計補正予算（第9号）］",
+      "status": "ratified",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg545_01gian.pdf"
+    },
+    {
+      "id": "soka-2026-02-rinji1-bill-2",
+      "council_session_id": "soka-2026-02-rinji1",
+      "bill_number": "議案第2号",
+      "name": "令和7年度草加市一般会計補正予算（第10号）",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg548_02gian.pdf"
+    }
+  ],
+  "general_questions": [],
+  "committee_meetings": [],
+  "bill_contents": [
+    {
+      "id": "soka-2026-02-rinji1-bill-1-normal",
+      "bill_id": "soka-2026-02-rinji1-bill-1",
+      "difficulty_level": "normal",
+      "title": "衆議院議員総選挙の執行経費1億2,694万3千円を専決処分、承認を求める",
+      "summary": "議会を招集する時間的余裕がないとして令和8年1月19日に専決処分した一般会計補正予算（第9号）の承認を求めるものです。衆議院議員総選挙の執行経費1億2,694万3千円を計上し、補正後の総額は957億2,378万7千円になります。",
+      "content": "地方自治法第179条第1項の規定により、議会を招集する時間的余裕がないことが明らかであるとして、令和8年1月19日に専決処分した令和7年度草加市一般会計補正予算（第9号）について、同条第3項により議会に報告し承認を求めるものです。\n\n補正額は1億2,263万1千円で、補正後の歳入・歳出総額は957億2,378万7千円です。歳出は衆議院議員総選挙執行経費1億2,694万3千円の追加と財政調整基金積立金431万2千円の減額で、歳入は衆議院議員選挙費委託金1億2,263万1千円（国庫支出金）です。"
+    },
+    {
+      "id": "soka-2026-02-rinji1-bill-2-normal",
+      "bill_id": "soka-2026-02-rinji1-bill-2",
+      "difficulty_level": "normal",
+      "title": "物価高騰対応給付金など7億1,185万1千円を追加、重点支援地方交付金が財源",
+      "summary": "歳入・歳出をそれぞれ7億1,185万1千円増やし、補正後の総額は964億3,563万8千円になります。中心は草加市物価高騰対応給付金・外出促進支援金給付事業6億396万5千円で、財源は重点支援地方交付金など国庫支出金7億650万8千円が大半です。",
+      "content": "補正額は7億1,185万1千円で、補正後の歳入・歳出総額は964億3,563万8千円です。歳出の中心は民生費の草加市物価高騰対応給付金・外出促進支援金給付事業6億396万5千円で、このほか環境施策推進事業5,979万1千円、生活安全推進事業1,492万円、バス路線網整備推進事業1,239万円、民間保育推進事業1,068万7千円、食糧支援団体活動応援事業500万円などを計上します。\n\n財源は重点支援地方交付金を中心とする国庫支出金7億650万8千円と、保育所等物価高騰対策給付事業補助金534万3千円の県支出金です。計上した各事業には翌年度へ繰り越す繰越明許費が設定されています。"
+    }
+  ],
+  "faction_stances": [],
+  "bill_member_stances": [],
+  "committee_meeting_topics": []
+}

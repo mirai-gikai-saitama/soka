@@ -1,0 +1,140 @@
+{
+  "session": {
+    "id": "soka-2024-11-rinji1",
+    "slug": "soka-2024-11-rinji1",
+    "name": "令和6年第1回臨時会",
+    "start_date": "2024-11-01",
+    "end_date": "2024-11-01",
+    "council_url": "http://www.soka-shigikai.jp/g07_gian_shosai.asp?KaigiID=122"
+  },
+  "bills": [
+    {
+      "id": "soka-2024-11-rinji1-bill-85",
+      "council_session_id": "soka-2024-11-rinji1",
+      "bill_number": "議案第85号",
+      "name": "専決処分の承認を求めることについて［令和6年度草加市一般会計補正予算（第5号）］",
+      "status": "ratified",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg422_kg85.pdf"
+    },
+    {
+      "id": "soka-2024-11-rinji1-bill-86",
+      "council_session_id": "soka-2024-11-rinji1",
+      "bill_number": "議案第86号",
+      "name": "令和6年度草加市一般会計補正予算（第6号）",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg423_kg86.pdf"
+    },
+    {
+      "id": "soka-2024-11-rinji1-bill-87",
+      "council_session_id": "soka-2024-11-rinji1",
+      "bill_number": "議案第87号",
+      "name": "監査委員の選任につき同意を求めることについて",
+      "status": "consented",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg427_kg424_kg87.pdf"
+    },
+    {
+      "id": "soka-2024-11-rinji1-iinkai-5",
+      "council_session_id": "soka-2024-11-rinji1",
+      "bill_number": "委第5号議案",
+      "name": "草加市議会委員会条例の一部を改正する条例の制定について",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg426_Kg426_iinkai5.pdf"
+    }
+  ],
+  "general_questions": [],
+  "committee_meetings": [
+    {
+      "id": "soka-2024-11-rinji1-fukushi-kodomo-2024-11-01",
+      "committee_slug": "fukushi-kodomo",
+      "committee_name": "福祉子ども委員会",
+      "meeting_date": "2024-11-01",
+      "title": "令和6年11月臨時会（第1回） 福祉子ども委員会（正・副委員長の互選）",
+      "summary": "正・副委員長の互選を行いました。付託議案の審査はありません（委員会会議録）。",
+      "source_url": "http://www.soka-shigikai.jp/voices/cgi/voiweb.exe?ACT=200&KENSAKU=1&SORT=0&KTYP=0,1,2,3&KGTP=3&FYY=2024&TYY=2024&TITL=%95%9F%8E%83%8Eq%82%C7%82%E0&TITL_SUBT=%97%DF%98a%81@%82U%94N%81@%82P%82P%8C%8E%81@%95%9F%8E%83%8Eq%82%C7%82%E0%88%CF%88%F5%89%EF%81%7C11%8C%8E01%93%FA-04%8D%86&KGNO=817&FINO=2477&HUID=384407&UNID=K_R06110112041",
+      "publish_status": "published"
+    },
+    {
+      "id": "soka-2024-11-rinji1-kensetsu-kankyo-2024-11-01",
+      "committee_slug": "kensetsu-kankyo",
+      "committee_name": "建設環境委員会",
+      "meeting_date": "2024-11-01",
+      "title": "令和6年11月臨時会（第1回） 建設環境委員会（正・副委員長の互選）",
+      "summary": "正・副委員長の互選を行いました。付託議案の審査はありません（委員会会議録）。",
+      "source_url": "http://www.soka-shigikai.jp/voices/cgi/voiweb.exe?ACT=200&KENSAKU=1&SORT=0&KTYP=0,1,2,3&KGTP=3&FYY=2024&TYY=2024&TITL=%8C%9A%90%DD%8A%C2%8B%AB&TITL_SUBT=%97%DF%98a%81@%82U%94N%81@%82P%82P%8C%8E%81@%8C%9A%90%DD%8A%C2%8B%AB%88%CF%88%F5%89%EF%81%7C11%8C%8E01%93%FA-04%8D%86&KGNO=816&FINO=2476&HUID=384386&UNID=K_R06110111041",
+      "publish_status": "published"
+    },
+    {
+      "id": "soka-2024-11-rinji1-somu-bunkyo-2024-11-01",
+      "committee_slug": "somu-bunkyo",
+      "committee_name": "総務文教委員会",
+      "meeting_date": "2024-11-01",
+      "title": "令和6年11月臨時会（第1回） 総務文教委員会（正・副委員長の互選）",
+      "summary": "正・副委員長の互選を行いました。付託議案の審査はありません（委員会会議録）。",
+      "source_url": "http://www.soka-shigikai.jp/voices/cgi/voiweb.exe?ACT=200&KENSAKU=1&SORT=0&KTYP=0,1,2,3&KGTP=3&FYY=2024&TYY=2024&TITL=%91%8D%96%B1&TITL_SUBT=%97%DF%98a%81@%82U%94N%81@%82P%82P%8C%8E%81@%91%8D%96%B1%95%B6%8B%B3%88%CF%88%F5%89%EF%81%7C11%8C%8E01%93%FA-04%8D%86&KGNO=815&FINO=2475&HUID=384365&UNID=K_R06110110041",
+      "publish_status": "published"
+    }
+  ],
+  "bill_contents": [
+    {
+      "id": "soka-2024-11-rinji1-bill-85-normal",
+      "bill_id": "soka-2024-11-rinji1-bill-85",
+      "difficulty_level": "normal",
+      "title": "衆議院議員総選挙の執行経費1億3,543万4千円を専決処分、承認を求める",
+      "summary": "議会を招集する時間的余裕がないとして令和6年10月3日に専決処分した一般会計補正予算（第5号）の承認を求めるものです。衆議院議員総選挙の執行経費1億3,543万4千円を計上し、補正後の総額は925億5,602万9千円になります。",
+      "content": "地方自治法第179条第1項の規定により、令和6年10月3日に専決処分した令和6年度草加市一般会計補正予算（第5号）について、同条第3項により議会に報告し承認を求めるものです。\n\n補正額は1億3,543万4千円で、補正後の歳入・歳出総額は925億5,602万9千円です。歳出は総務費の衆議院議員総選挙執行経費1億3,543万4千円で、歳入は衆議院議員選挙費委託金1億2,108万円（国庫支出金）と財政調整基金繰入金1,435万4千円です。"
+    },
+    {
+      "id": "soka-2024-11-rinji1-bill-86-normal",
+      "bill_id": "soka-2024-11-rinji1-bill-86",
+      "difficulty_level": "normal",
+      "title": "農業用水路の整備工事に487万3千円を追加",
+      "summary": "歳入・歳出をそれぞれ487万3千円増やし、補正後の総額は925億6,090万2千円になります。増額分は農業用水路維持管理事業の用水路整備工事費で、財源は財政調整基金繰入金です。",
+      "content": "補正額は487万3千円で、補正後の歳入・歳出総額は925億6,090万2千円です。\n\n歳出は農林水産業費の農業用水路維持管理事業（都市農業振興課）に係る用水路整備工事費487万3千円の追加で、歳入は同額を財政調整基金繰入金で賄います。"
+    },
+    {
+      "id": "soka-2024-11-rinji1-bill-87-normal",
+      "bill_id": "soka-2024-11-rinji1-bill-87",
+      "difficulty_level": "normal",
+      "title": "監査委員に齋藤雄二氏を選任、関一幸氏の退職に伴う後任",
+      "summary": "監査委員・関一幸氏の退職に伴い、新たに齋藤雄二氏を監査委員に選任するため、地方自治法第196条第1項の規定により議会の同意を求めるものです。",
+      "content": "監査委員関一幸氏が退職したため、新たに齋藤雄二氏を監査委員に選任しようとするものです。選任には地方自治法第196条第1項の規定により議会の同意が必要で、令和6年11月1日に提出されました。\n\n審議結果一覧では、当事者である議員は除斥として表決に加わらなかったことが注記されています。"
+    },
+    {
+      "id": "soka-2024-11-rinji1-iinkai-5-normal",
+      "bill_id": "soka-2024-11-rinji1-iinkai-5",
+      "difficulty_level": "normal",
+      "title": "議会運営委員会の委員定数を9人から10人へ",
+      "summary": "議会運営委員会の委員の定数を9人から10人に改める条例改正で、公布の日から施行します。議会運営委員会が提出しました。",
+      "content": "草加市議会委員会条例第4条第2項を改正し、議会運営委員会の委員の定数を9人から10人に改めるものです。提案理由は「諸般の事情により、議会運営委員会の委員の定数を改める必要を認めた」とされています。\n\n地方自治法第109条第6項及び草加市議会会議規則第14条第2項の規定により、議会運営委員会（委員長・石川祐一氏）が令和6年11月1日に提出し、公布の日から施行します。"
+    }
+  ],
+  "faction_stances": [],
+  "bill_member_stances": [],
+  "committee_meeting_topics": [
+    {
+      "id": "soka-2024-11-rinji1-fukushi-kodomo-2024-11-01-topic-1",
+      "meeting_id": "soka-2024-11-rinji1-fukushi-kodomo-2024-11-01",
+      "title": "正・副委員長の互選について",
+      "summary": "委員の所属変更等に伴う正・副委員長の互選を行いました（委員会会議録）",
+      "topic_order": 1
+    },
+    {
+      "id": "soka-2024-11-rinji1-kensetsu-kankyo-2024-11-01-topic-1",
+      "meeting_id": "soka-2024-11-rinji1-kensetsu-kankyo-2024-11-01",
+      "title": "正・副委員長の互選について",
+      "summary": "委員の所属変更等に伴う正・副委員長の互選を行いました（委員会会議録）",
+      "topic_order": 1
+    },
+    {
+      "id": "soka-2024-11-rinji1-somu-bunkyo-2024-11-01-topic-1",
+      "meeting_id": "soka-2024-11-rinji1-somu-bunkyo-2024-11-01",
+      "title": "正・副委員長の互選について",
+      "summary": "委員の所属変更等に伴う正・副委員長の互選を行いました（委員会会議録）",
+      "topic_order": 1
+    }
+  ]
+}

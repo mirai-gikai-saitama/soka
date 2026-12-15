@@ -1,0 +1,104 @@
+{
+  "session": {
+    "id": "soka-2023-04-rinji2",
+    "slug": "soka-2023-04-rinji2",
+    "name": "令和5年第2回臨時会",
+    "start_date": "2023-04-27",
+    "end_date": "2023-04-27",
+    "council_url": "http://www.soka-shigikai.jp/g07_gian_shosai.asp?KaigiID=114"
+  },
+  "bills": [
+    {
+      "id": "soka-2023-04-rinji2-bill-31",
+      "council_session_id": "soka-2023-04-rinji2",
+      "bill_number": "議案第31号",
+      "name": "専決処分の承認を求めることについて[草加市税条例の一部を改正する条例]",
+      "status": "ratified",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg349_R0504_gian.pdf"
+    },
+    {
+      "id": "soka-2023-04-rinji2-bill-32",
+      "council_session_id": "soka-2023-04-rinji2",
+      "bill_number": "議案第32号",
+      "name": "専決処分の承認を求めることについて[草加市国民健康保険税条例の一部を改正する条例]",
+      "status": "ratified",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg349_R0504_gian.pdf"
+    },
+    {
+      "id": "soka-2023-04-rinji2-bill-33",
+      "council_session_id": "soka-2023-04-rinji2",
+      "bill_number": "議案第33号",
+      "name": "令和５年度草加市一般会計補正予算（第１号）",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg349_R0504_gian.pdf"
+    },
+    {
+      "id": "soka-2023-04-rinji2-bill-34",
+      "council_session_id": "soka-2023-04-rinji2",
+      "bill_number": "議案第34号",
+      "name": "草加市西棟改修工事（電気設備工事）請負契約の締結について",
+      "status": "approved",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg349_R0504_gian.pdf"
+    },
+    {
+      "id": "soka-2023-04-rinji2-bill-35",
+      "council_session_id": "soka-2023-04-rinji2",
+      "bill_number": "議案第35号",
+      "name": "固定資産評価員の選任につき同意を求めることについて",
+      "status": "consented",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg349_R0504_gian.pdf"
+    }
+  ],
+  "general_questions": [],
+  "committee_meetings": [],
+  "bill_contents": [
+    {
+      "id": "soka-2023-04-rinji2-bill-31-normal",
+      "bill_id": "soka-2023-04-rinji2-bill-31",
+      "difficulty_level": "normal",
+      "title": "市税条例の引用項ずれを直す専決処分を承認",
+      "summary": "地方税法附則第15条第4項の削除で生じた引用条文の項ずれを整える条例改正で、令和5年3月31日に専決処分され、4月1日から施行されました。引用する内容自体に変更はなく、税負担への影響はありません。",
+      "content": "地方税法等の一部改正で地方税法附則第15条第4項が削除され、以後の項が繰り上げられたため、同条を引用する市税条例の条文に項ずれが生じました。これを整えるため令和5年3月31日に専決処分で条例を改正し、4月1日に施行しました。\n\n項ずれの解消のみで引用内容に変更はないため、条例改正による影響はないとされています。臨時会ではこの専決処分の承認が求められました。"
+    },
+    {
+      "id": "soka-2023-04-rinji2-bill-32-normal",
+      "bill_id": "soka-2023-04-rinji2-bill-32",
+      "difficulty_level": "normal",
+      "title": "国保税の軽減判定所得を引き上げ、166世帯が新たに対象見込み",
+      "summary": "国民健康保険税の5割軽減の判定所得を「43万円＋29万円×被保険者数」、2割軽減を「43万円＋53.5万円×被保険者数」に引き上げる専決処分の承認です。新たに5割軽減73世帯・2割軽減93世帯が対象となり、軽減額は約322万円増える見込みです。",
+      "content": "地方税法施行令の一部改正に伴い、低所得世帯の国民健康保険税（被保険者均等割額）の軽減判定所得を見直しました。5割軽減は基礎控除43万円に加える額が被保険者1人当たり28.5万円から29万円へ、2割軽減は52万円から53.5万円へ引き上げられました。あわせて、非自発的失業者に係る申告時の提示書類として雇用保険受給資格通知を明記するなど条文を整えています。\n\n令和5年3月31日に専決処分され、4月1日施行、令和5年度以後の国保税に適用されます。影響は5割軽減対象が73世帯（118人）、2割軽減対象が93世帯（138人）増え、軽減額は約322万円の増（うち市負担約80万円）で、軽減分の4分の3は県、4分の1は市が負担します。"
+    },
+    {
+      "id": "soka-2023-04-rinji2-bill-33-normal",
+      "bill_id": "soka-2023-04-rinji2-bill-33",
+      "difficulty_level": "normal",
+      "title": "一般会計に15億4,617万円を追加、非課税世帯・ひとり親への給付が中心",
+      "summary": "歳入・歳出をそれぞれ15億4,617万円増やし、補正後の総額は899億7,217万円になります。歳出は住民税非課税世帯給付金8億7,819万8千円、ひとり親家庭等支援2億8,762万2千円、緊急経済対策3億8,000万円が主なものです。",
+      "content": "補正額は15億4,617万円で、補正後の歳入・歳出総額は899億7,217万円です。民生費11億6,582万円の内訳は、住民税非課税世帯給付金給付事業8億7,819万8千円とひとり親家庭等支援事業2億8,762万2千円です。商工費には緊急経済対策事業3億8,000万円、総務費には表彰事業35万円が計上されています。\n\n歳入は新型コロナウイルス感染症対応地方創生臨時交付金12億2,454万5千円とセーフティネット強化交付金2億8,762万2千円を合わせた国庫支出金15億1,216万7千円が中心で、不足分3,400万3千円は財政調整基金繰入金で賄います。"
+    },
+    {
+      "id": "soka-2023-04-rinji2-bill-34-normal",
+      "bill_id": "soka-2023-04-rinji2-bill-34",
+      "difficulty_level": "normal",
+      "title": "市役所西棟の電気設備工事を2億889万円で進誠と契約",
+      "summary": "新庁舎と一体利用するため西棟のレイアウトを変更する電気設備工事一式を、一般競争入札により株式会社進誠草加営業所と2億889万円で契約します。工期は契約締結日から令和6年4月30日までです。",
+      "content": "市役所本庁舎西棟（高砂一丁目1番1号、鉄骨造一部鉄骨鉄筋コンクリート造・地上5階建、延床面積3,484.70㎡）のレイアウト変更に伴う電気設備工事一式の請負契約です。\n\n契約方法は一般競争入札（公告令和5年2月3日、開札3月7日）で、契約金額は2億889万円、相手方は株式会社進誠草加営業所です。工期は本契約締結の日から令和6年4月30日までとされています。"
+    },
+    {
+      "id": "soka-2023-04-rinji2-bill-35-normal",
+      "bill_id": "soka-2023-04-rinji2-bill-35",
+      "difficulty_level": "normal",
+      "title": "資産税課長の飯野光政氏を固定資産評価員に選任",
+      "summary": "新たに資産税課長の職にある飯野光政氏を固定資産評価員に選任するため、地方税法第404条第2項に基づき議会の同意を求める人事案件です。",
+      "content": "固定資産評価員は固定資産の評価に関する事務を担う職で、選任には議会の同意が必要です。今回は新たに資産税課長となった飯野光政氏を選任するもので、地方税法第404条第2項の規定により同意が求められました。"
+    }
+  ],
+  "faction_stances": [],
+  "bill_member_stances": [],
+  "committee_meeting_topics": []
+}
