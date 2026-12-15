@@ -1,6 +1,6 @@
 # みらい議会 Lite 草加市版
 
-[公開サイト](https://mirai-gikai-saitama.github.io/soka/) ・ [検証と公開の履歴](https://github.com/mirai-gikai-saitama/soka/actions/workflows/pages.yml) ・ [Lite 入力仕様](https://github.com/mirai-gikai-lite/local-mirai-gikai/blob/4bbd5fae5e806394593f0bcd2245432c4ff2911b/web/lite/README.md)
+[公開サイト](https://mirai-gikai-saitama.github.io/soka/) ・ [検証と公開の履歴](https://github.com/mirai-gikai-saitama/soka/actions/workflows/pages.yml) ・ [Lite 入力仕様](https://github.com/mirai-gikai-lite/local-mirai-gikai/blob/829197a9f62352767f2230c1b1aba6044b06f72a/web/lite/README.md)
 
 草加市議会の情報を紹介する非公式サイトです。UTF-8（BOMなし）の公開用データを [data](data) に保存します。ファイルと履歴は公開されるため、非公開資料や秘密情報は入れないでください。
 
@@ -8,10 +8,16 @@
 
 | 用途 | ファイル |
 | --- | --- |
+| 一般会計の当初予算（年度別・千円単位） | [data/budgets.json](data/budgets.json) |
+| 会期をまたいだ議論の経過 | [data/themes.json](data/themes.json) |
 | 会期・議案・解説・質問・答弁・委員会・賛否 | [data/sessions](data/sessions) の対象会期1ファイル |
 | 議員名簿 | [data/members.json](data/members.json) |
 | 会派 | [data/factions.json](data/factions.json) |
 | サイト情報と更新日 | [data/site.json](data/site.json) |
+
+予算とテーマは任意です。各ファイルを省略するか空配列 `[]` にすると、次回ビルドでそのページと入口が消えます。
+初期データは[草加市のMuse版](https://mirai-gikai-soka-shi.vercel.app/)から移しました。予算は令和5〜8年度、テーマの記録は令和8年9月定例会までです。
+新しい当初予算では年度、総額、費目別金額と原資料を追記し、テーマに進展があれば該当する `steps` に会期IDと説明を加えます。集計・要約は自動生成されません。更新にCodexやAPIキーは不要です。
 
 1. 原資料と照合し、対象会期のファイルを編集します。新しい定例会は `YYYY-MM.json`、臨時会は `YYYY-MM-rinjiN.json` を作成します。Nは臨時会の回次です。例は [2026年12月定例会](data/sessions/2026-12.json) と [2026年第2回臨時会](data/sessions/2026-11-rinji2.json) です。
 2. 1ファイルに `session` を1件と、その会期に属する配列を置きます。会期IDにはファイル名の拡張子を除いて `soka-` を付けます。議案と質問の `council_session_id` はこのIDに合わせます。議案と解説・賛否、委員会と議題はそれぞれ同じファイルに置いてください。既存のIDとslugは変更せず、過去の議員や会派も参照が残る間は削除しません。
