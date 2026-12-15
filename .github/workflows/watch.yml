@@ -1,0 +1,72 @@
+name: Watch official sources
+
+# 公式録画と議決結果の公開を見張り、変化があったらIssueを立てる。
+# 中身の作成は担当者（人またはエージェント）が行い、このワークフローは検知だけを担う。
+# 対象は令和8年12月定例会。会期が終わったら対象を更新するか、このファイルを削除する。
+
+on:
+  schedule:
+    - cron: "30 0 * * *" # 毎日 09:30 JST
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check recordings and results
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          python3 - <<'PY'
+          import json, subprocess, urllib.request
+
+          def open_issue(title, body):
+              existing = subprocess.run(
+                  ["gh", "issue", "list", "--state", "open", "--search", title, "--json", "title"],
+                  capture_output=True, text=True)
+              if title in existing.stdout:
+                  print(f"already open: {title}")
+                  return
+              subprocess.run(["gh", "issue", "create", "--title", title, "--body", body], check=True)
+              print(f"created: {title}")
+
+          # 録画の公開状況（DiscussVision API、令和8年12月定例会 council_id=102）
+          url = "https://smart.discussvision.net/dvsapi/councilrd/all?tenant_id=15&council_id=102"
+          try:
+              data = json.load(urllib.request.urlopen(url, timeout=30))
+              for schedule in data[0]["schedules"]:
+                  if schedule["schedule_id"] not in {"7", "8", "9", "10"}:
+                      continue
+                  released = [p for p in schedule["playlist"] if p.get("movie_released") == "2"]
+                  if released:
+                      open_issue(
+                          f"録画公開: {schedule['label']}",
+                          f"{schedule['label']} の録画が公開されました（{len(released)}件）。\n\n"
+                          "data/flash.json への速報追加を検討してください。手順は docs/sources.md と README を参照。\n\n"
+                          "録画一覧: https://smart.discussvision.net/smart/tenant/soka/WebView/rd/council_1.html")
+                  else:
+                      print(f"not released: {schedule['label']}")
+          except Exception as e:
+              print(f"recording check failed: {e}")
+
+          # 議決結果ページの掲載（令和8年12月定例会 KaigiID=135）
+          try:
+              req = urllib.request.Request(
+                  "http://www.soka-shigikai.jp/g07_gian_sanpi.asp?KaigiID=135",
+                  headers={"User-Agent": "Mozilla/5.0"})
+              html = urllib.request.urlopen(req, timeout=30).read().decode("shift_jis", errors="replace")
+              if ".pdf" in html.lower():
+                  open_issue(
+                      "議決結果PDF掲載: 令和8年12月定例会",
+                      "議決結果ページにPDFが掲載されました。data/sessions/2026-12.json への反映を検討してください。\n\n"
+                      "http://www.soka-shigikai.jp/g07_gian_sanpi.asp?KaigiID=135")
+              else:
+                  print("result pdf not yet published")
+          except Exception as e:
+              print(f"result check failed: {e}")
+          PY
