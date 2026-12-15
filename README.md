@@ -1,6 +1,6 @@
 # みらい議会 Lite 草加市版
 
-[公開サイト](https://mirai-gikai-saitama.github.io/soka/) ・ [検証と公開の履歴](https://github.com/mirai-gikai-saitama/soka/actions/workflows/pages.yml) ・ [Lite 入力仕様](https://github.com/mirai-gikai-lite/local-mirai-gikai/blob/0d676ba5b05c57c4d51ada79104bb1609dbe2e4b/web/lite/README.md)
+[公開サイト](https://mirai-gikai-saitama.github.io/soka/) ・ [検証と公開の履歴](https://github.com/mirai-gikai-saitama/soka/actions/workflows/pages.yml) ・ [Lite 入力仕様](https://github.com/mirai-gikai-lite/local-mirai-gikai/blob/159dcd0fbd4fd171681a145326585766499fc2dc/web/lite/README.md)
 
 草加市議会の情報を紹介する非公式サイトです。UTF-8（BOMなし）の公開用データを [data](data) に保存します。ファイルと履歴は公開されるため、非公開資料や秘密情報は入れないでください。
 
@@ -10,6 +10,7 @@
 | --- | --- |
 | 一般会計の当初予算（年度別・千円単位） | [data/budgets.json](data/budgets.json) |
 | 会期をまたいだ議論の経過 | [data/themes.json](data/themes.json) |
+| 録画をもとにした議会速報 | [data/flash.json](data/flash.json) |
 | 会期・議案・解説・質問・答弁・委員会・賛否 | [data/sessions](data/sessions) の対象会期1ファイル |
 | 議員名簿 | [data/members.json](data/members.json) |
 | 会派 | [data/factions.json](data/factions.json) |
@@ -31,6 +32,10 @@
 5. mainへの反映後、再検証・ビルド・公開が自動で実行されます。失敗時は公開中のページが維持されます。再配信は Run workflow で main を選びます。
 
 会期の内容を戻すときは対象ファイルを動作していた版に戻し、新しいコミットを作ります。単一JSON形式に戻す場合は移行コミット全体を取り消し、移行後の追記分も戻し先に反映してください。Lite本体を更新するときは [配信設定](.github/workflows/pages.yml) の Lite の ref、site.json の sourceCodeUrl、このREADMEの入力仕様リンクを同じ検証済みコミットに揃えます。
+
+## 議会速報
+
+12月8日・9日・10日の委員会は、[みえるみらい草加市版の速報](https://mirai-gikai-soka-shi.vercel.app/flash/dec8.json)の録画版から発言要旨と進行メモを引き継ぎました。要確認の注記も残しています。公式会議録の公開後は内容を照合し、正式版に移した会議を flash.json から削除します。全件を外す場合は空配列にします。
 
 ## 質問の状況と要約の確認（2026年12月15日）
 
