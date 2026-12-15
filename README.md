@@ -1,6 +1,6 @@
 # みらい議会 Lite 草加市版
 
-[公開サイト](https://mirai-gikai-saitama.github.io/soka/) ・ [検証と公開の履歴](https://github.com/mirai-gikai-saitama/soka/actions/workflows/pages.yml) ・ [Lite 入力仕様](https://github.com/mirai-gikai-lite/local-mirai-gikai/blob/829197a9f62352767f2230c1b1aba6044b06f72a/web/lite/README.md)
+[公開サイト](https://mirai-gikai-saitama.github.io/soka/) ・ [検証と公開の履歴](https://github.com/mirai-gikai-saitama/soka/actions/workflows/pages.yml) ・ [Lite 入力仕様](https://github.com/mirai-gikai-lite/local-mirai-gikai/blob/dde6cfa177ac6bec97953a47c4d2d1030e40c56e/web/lite/README.md)
 
 草加市議会の情報を紹介する非公式サイトです。UTF-8（BOMなし）の公開用データを [data](data) に保存します。ファイルと履歴は公開されるため、非公開資料や秘密情報は入れないでください。
 
@@ -14,6 +14,11 @@
 | 議員名簿 | [data/members.json](data/members.json) |
 | 会派 | [data/factions.json](data/factions.json) |
 | サイト情報と更新日 | [data/site.json](data/site.json) |
+| 自治体トップの風景画像・ロゴ | [hero.webp](data/hero.webp) ・ [logo.svg](data/logo.svg) |
+
+トップの設定は site.json の home にあります。画像は草加市のMuse版で使用したもの、松と川のロゴは草加市版用の独自デザインです。公式の市章ではありません。
+日程は会期ファイルの session.schedule と session.scheduleUrl、注目議案の順序は各議案の featureOrder、変更前後の比較は comparison で更新できます。[12月定例会の例](data/sessions/2026-12.json)を参照してください。
+議決結果が出たら、比較カードの「改定案」などの文言も見直してください。新しい会期で日程や注目議案の指定を省略すると、開閉会日と通常の議案一覧が表示されます。
 
 予算とテーマは任意です。各ファイルを省略するか空配列 `[]` にすると、次回ビルドでそのページと入口が消えます。
 初期データは[草加市のMuse版](https://mirai-gikai-soka-shi.vercel.app/)から移しました。予算は令和5〜8年度、テーマの記録は令和8年9月定例会までです。

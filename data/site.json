@@ -1,6 +1,10 @@
 {
   "name": "みらい議会＠草加市",
   "cityName": "草加市",
+  "home": {
+    "region": "埼玉県",
+    "caption": "草加松原・綾瀬川のイメージ"
+  },
   "preparing": false,
   "councilUrl": "https://www.city.soka.saitama.jp/cont/s1102/010/010/01.html",
   "contactUrl": "https://github.com/mirai-gikai-saitama/soka/issues",
@@ -8,5 +12,5 @@
   "dataSourceUrl": "https://github.com/mirai-gikai-saitama/soka",
   "usesAI": true,
   "updated": "2026-12-15",
-  "sourceCodeUrl": "https://github.com/mirai-gikai-lite/local-mirai-gikai/tree/829197a9f62352767f2230c1b1aba6044b06f72a"
+  "sourceCodeUrl": "https://github.com/mirai-gikai-lite/local-mirai-gikai/tree/dde6cfa177ac6bec97953a47c4d2d1030e40c56e"
 }

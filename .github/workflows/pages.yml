@@ -2,10 +2,10 @@ name: Publish Soka
 on:
   push:
     branches: [main]
-    paths: ['data/**/*.json', .github/workflows/pages.yml]
+    paths: ['data/**/*.json', 'data/hero.webp', 'data/logo.svg', .github/workflows/pages.yml]
   pull_request:
     branches: [main]
-    paths: ['data/**/*.json', .github/workflows/pages.yml]
+    paths: ['data/**/*.json', 'data/hero.webp', 'data/logo.svg', .github/workflows/pages.yml]
   workflow_dispatch:
 
 permissions:
@@ -28,7 +28,7 @@ jobs:
       - uses: actions/checkout@v6
         with:
           repository: mirai-gikai-lite/local-mirai-gikai
-          ref: 829197a9f62352767f2230c1b1aba6044b06f72a
+          ref: dde6cfa177ac6bec97953a47c4d2d1030e40c56e
           path: lite
           persist-credentials: false
       - uses: actions/setup-node@v6

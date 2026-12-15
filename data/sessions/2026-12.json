@@ -5,11 +5,20 @@
     "name": "令和8年12月定例会",
     "start_date": "2026-12-03",
     "end_date": "2026-12-21",
+    "scheduleUrl": "https://www.soka-shigikai.jp/g07_Nittei_Kaigi.asp?KaigiID=135",
+    "schedule": [
+      {"start":"2026-12-03","label":"開会・議案上程"},
+      {"start":"2026-12-07","label":"議案質疑"},
+      {"start":"2026-12-08","end":"2026-12-10","label":"常任委員会"},
+      {"start":"2026-12-14","end":"2026-12-16","label":"一般質問"},
+      {"start":"2026-12-21","label":"討論・表決、閉会"}
+    ],
     "council_url": "http://www.soka-shigikai.jp/g07_gian_shosai.asp?KaigiID=135"
   },
   "bills": [
     {
       "id": "soka-2026-12-bill-67",
+      "featureOrder": 4,
       "council_session_id": "soka-2026-12",
       "bill_number": "議案第67号",
       "name": "令和8年度草加市一般会計補正予算（第4号）",
@@ -127,6 +136,14 @@
     },
     {
       "id": "soka-2026-12-bill-80",
+      "featureOrder": 1,
+      "comparison": {
+        "label":"個人使用料の例",
+        "before":"200円",
+        "after":"420円",
+        "badge":"改定案",
+        "note":"可決された場合、令和9年4月1日以降の利用から適用されます。"
+      },
       "council_session_id": "soka-2026-12",
       "bill_number": "議案第80号",
       "name": "草加市体育施設設置及び管理条例の一部を改正する条例の制定について",
@@ -145,6 +162,7 @@
     },
     {
       "id": "soka-2026-12-bill-82",
+      "featureOrder": 3,
       "council_session_id": "soka-2026-12",
       "bill_number": "議案第82号",
       "name": "草加市障害福祉サービス事業所設置及び管理条例の一部を改正する条例の制定について",
@@ -181,6 +199,7 @@
     },
     {
       "id": "soka-2026-12-bill-86",
+      "featureOrder": 2,
       "council_session_id": "soka-2026-12",
       "bill_number": "議案第86号",
       "name": "新田駅東口地区新田東口交通広場整備工事請負契約の締結について",
