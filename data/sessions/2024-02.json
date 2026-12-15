@@ -1334,7 +1334,9 @@
         {
           "title": "小規模工事等の請負額について",
           "question_summary": "時間の都合により取り下げた。",
-          "answer_summary": ""
+          "answer_summary": "",
+          "outcome": "withdrawn",
+          "record_url": "http://www.soka-shigikai.jp/voices/cgi/voiweb.exe?ACT=200&KENSAKU=0&SORT=0&KTYP=0,1,2,3&KGTP=1&TITL_SUBT=%97%DF%98a%81@%82U%94N%81@%81@%82Q%8C%8E%81@%92%E8%97%E1%89%EF%81%7C03%8C%8E15%93%FA-07%8D%86&KGNO=796&FINO=2435&UNID=K_R06031500071"
         }
       ],
       "questioner_party": "SOKA新政議員団",
@@ -1353,7 +1355,9 @@
         {
           "title": "公共交通の充実について",
           "question_summary": "質問順を最後に回したが、発言時間終了のため質問に至らなかった。",
-          "answer_summary": ""
+          "answer_summary": "",
+          "outcome": "time_expired",
+          "record_url": "http://www.soka-shigikai.jp/voices/cgi/voiweb.exe?ACT=200&KENSAKU=0&SORT=0&KTYP=0,1,2,3&KGTP=1&TITL_SUBT=%97%DF%98a%81@%82U%94N%81@%81@%82Q%8C%8E%81@%92%E8%97%E1%89%EF%81%7C03%8C%8E15%93%FA-07%8D%86&KGNO=796&FINO=2435&UNID=K_R06031500071"
         },
         {
           "title": "公契約と公正な職務執行について",

@@ -716,7 +716,9 @@
         {
           "title": "市長の政治姿勢について",
           "question_summary": "通告項目として挙げられたが、独立した項目としての質問は行われず、市長の判断や調査の要否をめぐる追及は財政・会計の再質問の中で行われた。",
-          "answer_summary": ""
+          "answer_summary": "",
+          "outcome": "covered_elsewhere",
+          "record_url": "http://www.soka-shigikai.jp/voices/cgi/voiweb.exe?ACT=200&KENSAKU=0&SORT=0&KTYP=0,1,2,3&KGTP=1&TITL_SUBT=%97%DF%98a%81@%82V%94N%81@%81@%82X%8C%8E%81@%92%E8%97%E1%89%EF%81%7C09%8C%8E24%93%FA-04%8D%86&KGNO=840&FINO=2541&UNID=K_R07092400041"
         }
       ],
       "questioner_party": "無所属",

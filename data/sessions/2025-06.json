@@ -340,7 +340,9 @@
         {
           "title": "公共発注について",
           "question_summary": "通告されていたが、保育に関する再質問の途中で発言時間が終了し、質問は行われなかった。",
-          "answer_summary": ""
+          "answer_summary": "",
+          "outcome": "time_expired",
+          "record_url": "http://www.soka-shigikai.jp/voices/cgi/voiweb.exe?ACT=200&KENSAKU=0&SORT=0&KTYP=0,1,2,3&KGTP=1&TITL_SUBT=%97%DF%98a%81@%82V%94N%81@%81@%82U%8C%8E%81@%92%E8%97%E1%89%EF%81%7C06%8C%8E16%93%FA-03%8D%86&KGNO=833&FINO=2523&UNID=K_R07061600031"
         }
       ],
       "questioner_party": "市民共同",
@@ -366,7 +368,9 @@
         {
           "title": "公園に関する事柄について",
           "question_summary": "時間がないとして取り下げ、質問は行われなかった。",
-          "answer_summary": ""
+          "answer_summary": "",
+          "outcome": "withdrawn",
+          "record_url": "http://www.soka-shigikai.jp/voices/cgi/voiweb.exe?ACT=200&KENSAKU=0&SORT=0&KTYP=0,1,2,3&KGTP=1&TITL_SUBT=%97%DF%98a%81@%82V%94N%81@%81@%82U%8C%8E%81@%92%E8%97%E1%89%EF%81%7C06%8C%8E16%93%FA-03%8D%86&KGNO=833&FINO=2523&UNID=K_R07061600031"
         }
       ],
       "questioner_party": "草加自民党・無所属の会",
@@ -483,7 +487,9 @@
         {
           "title": "街灯の設置及び地域の安全対策について",
           "question_summary": "冒頭で取り下げ、質問は行われなかった。",
-          "answer_summary": ""
+          "answer_summary": "",
+          "outcome": "withdrawn",
+          "record_url": "http://www.soka-shigikai.jp/voices/cgi/voiweb.exe?ACT=200&KENSAKU=0&SORT=0&KTYP=0,1,2,3&KGTP=1&TITL_SUBT=%97%DF%98a%81@%82V%94N%81@%81@%82U%8C%8E%81@%92%E8%97%E1%89%EF%81%7C06%8C%8E16%93%FA-03%8D%86&KGNO=833&FINO=2523&UNID=K_R07061600031"
         },
         {
           "title": "公共工事に関わる事柄について",
@@ -719,7 +725,9 @@
         {
           "title": "市長の政治姿勢について",
           "question_summary": "発言時間終了のため、この項目の質問には至らなかった。",
-          "answer_summary": ""
+          "answer_summary": "",
+          "outcome": "time_expired",
+          "record_url": "http://www.soka-shigikai.jp/voices/cgi/voiweb.exe?ACT=200&KENSAKU=0&SORT=0&KTYP=0,1,2,3&KGTP=1&TITL_SUBT=%97%DF%98a%81@%82V%94N%81@%81@%82U%8C%8E%81@%92%E8%97%E1%89%EF%81%7C06%8C%8E17%93%FA-04%8D%86&KGNO=833&FINO=2524&UNID=K_R07061700041"
         }
       ],
       "questioner_party": "無所属",

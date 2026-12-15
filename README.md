@@ -1,6 +1,6 @@
 # みらい議会 Lite 草加市版
 
-[公開サイト](https://mirai-gikai-saitama.github.io/soka/) ・ [検証と公開の履歴](https://github.com/mirai-gikai-saitama/soka/actions/workflows/pages.yml) ・ [Lite 入力仕様](https://github.com/mirai-gikai-lite/local-mirai-gikai/blob/dde6cfa177ac6bec97953a47c4d2d1030e40c56e/web/lite/README.md)
+[公開サイト](https://mirai-gikai-saitama.github.io/soka/) ・ [検証と公開の履歴](https://github.com/mirai-gikai-saitama/soka/actions/workflows/pages.yml) ・ [Lite 入力仕様](https://github.com/mirai-gikai-lite/local-mirai-gikai/blob/0d676ba5b05c57c4d51ada79104bb1609dbe2e4b/web/lite/README.md)
 
 草加市議会の情報を紹介する非公式サイトです。UTF-8（BOMなし）の公開用データを [data](data) に保存します。ファイルと履歴は公開されるため、非公開資料や秘密情報は入れないでください。
 
@@ -31,6 +31,21 @@
 5. mainへの反映後、再検証・ビルド・公開が自動で実行されます。失敗時は公開中のページが維持されます。再配信は Run workflow で main を選びます。
 
 会期の内容を戻すときは対象ファイルを動作していた版に戻し、新しいコミットを作ります。単一JSON形式に戻す場合は移行コミット全体を取り消し、移行後の追記分も戻し先に反映してください。Lite本体を更新するときは [配信設定](.github/workflows/pages.yml) の Lite の ref、site.json の sourceCodeUrl、このREADMEの入力仕様リンクを同じ検証済みコミットに揃えます。
+
+## 質問の状況と要約の確認（2026年12月15日）
+
+通告一覧は general_questions の source_url に残します。独立した答弁がない場合は、本会議の会議録で確認できた経緯を各項目の question_summary に、会議録を record_url に記録します。answer_summary は空文字にし、答弁者は記入しません。調査中の項目には outcome を付けず、品質チェックの警告を残します。
+
+今回確認した16件の質問記録に含まれる23項目の内訳です。
+
+- 取り下げ（withdrawn）12件。時間を理由に取り下げると発言した場合も含みます。
+- 時間切れ（time_expired）10件。発言時間が終了し、質問に至らなかった項目です。
+- 別の項目で質問（covered_elsewhere）1件。2025年9月の市長の政治姿勢については、財政・会計の再質問で扱われました。
+
+同文だった議案・報告3組は、次の資料を基に6件の要約を修正しました。
+
+- 2023年2月定例会の委第1号・第2号は、[3月23日の本会議録](http://www.soka-shigikai.jp/voices/cgi/voiweb.exe?ACT=200&KENSAKU=0&SORT=0&KTYP=0,1,2,3&KGTP=1&TITL_SUBT=%97%DF%98a%81@%82T%94N%81@%81@%82Q%8C%8E%81@%92%E8%97%E1%89%EF%81%7C03%8C%8E23%93%FA-07%8D%86&KGNO=774&FINO=2365&UNID=K_R05032300071)の提案理由と[議決結果](http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg348_R050323kekka.pdf)を確認しました。
+- 新田西部と新田駅西口の資金不足比率は、[2024年9月の議案書](http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg401_gian.pdf#page=61)（PDFの61・63ページ）と[2026年9月の報告書](http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg596_R0809_19-24houkoku.pdf#page=22)（PDFの22・23ページ）を確認しました。公表値の「－」をそのまま記載し、経営健全化基準の20.0％と区別しています。
 
 ## 県内の別の市町村に展開するとき
 

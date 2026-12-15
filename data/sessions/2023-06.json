@@ -379,8 +379,10 @@
       "topics": [
         {
           "title": "図書館行政について",
-          "question_summary": "図書館通帳、中央図書館、図書館分館について通告した。",
-          "answer_summary": ""
+          "question_summary": "図書館通帳、中央図書館、図書館分館について通告したが、質問の冒頭で取り下げた。",
+          "answer_summary": "",
+          "outcome": "withdrawn",
+          "record_url": "http://www.soka-shigikai.jp/voices/cgi/voiweb.exe?ACT=200&KENSAKU=0&SORT=0&KTYP=0,1,2,3&KGTP=1&TITL_SUBT=%97%DF%98a%81@%82T%94N%81@%81@%82U%8C%8E%81@%92%E8%97%E1%89%EF%81%7C06%8C%8E12%93%FA-04%8D%86&KGNO=780&FINO=2377&UNID=K_R05061200041"
         },
         {
           "title": "市立小・中学校における制服等の物品購入に関わる事柄について",

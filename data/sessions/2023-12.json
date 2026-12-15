@@ -490,7 +490,9 @@
         {
           "title": "自衛官の募集について",
           "question_summary": "議員は通告していた自衛官の募集について、質問を取り下げると述べた。",
-          "answer_summary": ""
+          "answer_summary": "",
+          "outcome": "withdrawn",
+          "record_url": "http://www.soka-shigikai.jp/voices/cgi/voiweb.exe?ACT=200&KENSAKU=0&SORT=0&KTYP=0,1,2,3&KGTP=1&TITL_SUBT=%97%DF%98a%81@%82T%94N%81@%82P%82Q%8C%8E%81@%92%E8%97%E1%89%EF%81%7C12%8C%8E18%93%FA-03%8D%86&KGNO=793&FINO=2413&UNID=K_R05121800031"
         }
       ],
       "questioner_party": "会派所属なし",
@@ -619,9 +621,11 @@
           "answerer_name": "菅沼茂夫"
         },
         {
-          "title": "地域包括ケアシステムの構築について（取り下げ）",
+          "title": "地域包括ケアシステムの構築について",
           "question_summary": "通告していたが、質問冒頭で取り下げた。",
-          "answer_summary": ""
+          "answer_summary": "",
+          "outcome": "withdrawn",
+          "record_url": "http://www.soka-shigikai.jp/voices/cgi/voiweb.exe?ACT=200&KENSAKU=0&SORT=0&KTYP=0,1,2,3&KGTP=1&TITL_SUBT=%97%DF%98a%81@%82T%94N%81@%82P%82Q%8C%8E%81@%92%E8%97%E1%89%EF%81%7C12%8C%8E19%93%FA-04%8D%86&KGNO=793&FINO=2414&UNID=K_R05121900041"
         }
       ],
       "questioner_party": "会派所属なし",
@@ -757,9 +761,11 @@
           "answerer_name": "津曲幸雄・山中崇之・柳川勝巳"
         },
         {
-          "title": "獨協大学前＜草加松原＞駅西側地域のまちづくりについて（取り下げ）",
+          "title": "獨協大学前＜草加松原＞駅西側地域のまちづくりについて",
           "question_summary": "小・中学校、保育園・学童保育、公共交通について通告していたが、時間の関係で質問冒頭に取り下げた。",
-          "answer_summary": ""
+          "answer_summary": "",
+          "outcome": "withdrawn",
+          "record_url": "http://www.soka-shigikai.jp/voices/cgi/voiweb.exe?ACT=200&KENSAKU=0&SORT=0&KTYP=0,1,2,3&KGTP=1&TITL_SUBT=%97%DF%98a%81@%82T%94N%81@%82P%82Q%8C%8E%81@%92%E8%97%E1%89%EF%81%7C12%8C%8E19%93%FA-04%8D%86&KGNO=793&FINO=2414&UNID=K_R05121900041"
         }
       ],
       "questioner_party": "会派所属なし",
@@ -846,14 +852,18 @@
           "answerer_name": "杉浦めぐみ・柳川勝巳"
         },
         {
-          "title": "都市計画マスタープランについて（取り下げ）",
+          "title": "都市計画マスタープランについて",
           "question_summary": "通告していたが、保育行政の質問後に時間がないとして取り下げた。",
-          "answer_summary": ""
+          "answer_summary": "",
+          "outcome": "withdrawn",
+          "record_url": "http://www.soka-shigikai.jp/voices/cgi/voiweb.exe?ACT=200&KENSAKU=0&SORT=0&KTYP=0,1,2,3&KGTP=1&TITL_SUBT=%97%DF%98a%81@%82T%94N%81@%82P%82Q%8C%8E%81@%92%E8%97%E1%89%EF%81%7C12%8C%8E20%93%FA-05%8D%86&KGNO=793&FINO=2415&UNID=K_R05122000051"
         },
         {
-          "title": "草加松原太鼓橋ロードレース大会について（取り下げ）",
+          "title": "草加松原太鼓橋ロードレース大会について",
           "question_summary": "通告していたが、保育行政の質問後に時間がないとして取り下げた。",
-          "answer_summary": ""
+          "answer_summary": "",
+          "outcome": "withdrawn",
+          "record_url": "http://www.soka-shigikai.jp/voices/cgi/voiweb.exe?ACT=200&KENSAKU=0&SORT=0&KTYP=0,1,2,3&KGTP=1&TITL_SUBT=%97%DF%98a%81@%82T%94N%81@%82P%82Q%8C%8E%81@%92%E8%97%E1%89%EF%81%7C12%8C%8E20%93%FA-05%8D%86&KGNO=793&FINO=2415&UNID=K_R05122000051"
         }
       ],
       "questioner_party": "市民共同議員団",
@@ -963,12 +973,16 @@
         {
           "title": "ごみ処理行政について",
           "question_summary": "通告していたが、発言時間終了のため質問に至らなかった。",
-          "answer_summary": ""
+          "answer_summary": "",
+          "outcome": "time_expired",
+          "record_url": "http://www.soka-shigikai.jp/voices/cgi/voiweb.exe?ACT=200&KENSAKU=0&SORT=0&KTYP=0,1,2,3&KGTP=1&TITL_SUBT=%97%DF%98a%81@%82T%94N%81@%82P%82Q%8C%8E%81@%92%E8%97%E1%89%EF%81%7C12%8C%8E20%93%FA-05%8D%86&KGNO=793&FINO=2415&UNID=K_R05122000051"
         },
         {
           "title": "下水道について",
           "question_summary": "通告していたが、発言時間終了のため質問に至らなかった。",
-          "answer_summary": ""
+          "answer_summary": "",
+          "outcome": "time_expired",
+          "record_url": "http://www.soka-shigikai.jp/voices/cgi/voiweb.exe?ACT=200&KENSAKU=0&SORT=0&KTYP=0,1,2,3&KGTP=1&TITL_SUBT=%97%DF%98a%81@%82T%94N%81@%82P%82Q%8C%8E%81@%92%E8%97%E1%89%EF%81%7C12%8C%8E20%93%FA-05%8D%86&KGNO=793&FINO=2415&UNID=K_R05122000051"
         }
       ],
       "questioner_party": "市民共同議員団",
