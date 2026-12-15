@@ -5,6 +5,8 @@
   "councilUrl": "https://www.city.soka.saitama.jp/cont/s1102/010/010/01.html",
   "contactUrl": "https://github.com/mirai-gikai-saitama/soka/issues",
   "operator": "mirai-gikai-saitama",
+  "dataSourceUrl": "https://github.com/mirai-gikai-saitama/soka",
+  "usesAI": true,
   "updated": "2026-12-15",
-  "sourceCodeUrl": "https://github.com/mirai-gikai-lite/local-mirai-gikai/tree/4af7e8bd2167c027d13c71969ef612df5f5d8d39"
+  "sourceCodeUrl": "https://github.com/mirai-gikai-lite/local-mirai-gikai/tree/4bbd5fae5e806394593f0bcd2245432c4ff2911b"
 }

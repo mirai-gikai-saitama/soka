@@ -1,6 +1,6 @@
 # みらい議会 Lite 草加市版
 
-[公開サイト](https://mirai-gikai-saitama.github.io/soka/) ・ [検証と公開の履歴](https://github.com/mirai-gikai-saitama/soka/actions/workflows/pages.yml) ・ [Lite 入力仕様](https://github.com/mirai-gikai-lite/local-mirai-gikai/blob/4af7e8bd2167c027d13c71969ef612df5f5d8d39/web/lite/README.md)
+[公開サイト](https://mirai-gikai-saitama.github.io/soka/) ・ [検証と公開の履歴](https://github.com/mirai-gikai-saitama/soka/actions/workflows/pages.yml) ・ [Lite 入力仕様](https://github.com/mirai-gikai-lite/local-mirai-gikai/blob/4bbd5fae5e806394593f0bcd2245432c4ff2911b/web/lite/README.md)
 
 草加市議会の情報を紹介する非公式サイトです。UTF-8（BOMなし）の公開用データを [data](data) に保存します。ファイルと履歴は公開されるため、非公開資料や秘密情報は入れないでください。
 
@@ -20,3 +20,12 @@
 5. mainへの反映後、再検証・ビルド・公開が自動で実行されます。失敗時は公開中のページが維持されます。再配信は Run workflow で main を選びます。
 
 会期の内容を戻すときは対象ファイルを動作していた版に戻し、新しいコミットを作ります。単一JSON形式に戻す場合は移行コミット全体を取り消し、移行後の追記分も戻し先に反映してください。Lite本体を更新するときは [配信設定](.github/workflows/pages.yml) の Lite の ref、site.json の sourceCodeUrl、このREADMEの入力仕様リンクを同じ検証済みコミットに揃えます。
+
+## 県内の別の市町村に展開するとき
+
+共通フッターのHTMLはLiteが生成します。自治体ごとのコピーや編集は不要です。
+
+1. 新しいリポジトリに配信設定とデータの構成を用意します。草加市の名簿・会期・問い合わせ先を流用せず、新しい自治体の公開用データを用意します。
+2. site.json の name、cityName、councilUrl、operator、contactUrl、dataSourceUrl、updated を変更します。dataSourceUrl は新しい自治体の公開リポジトリです。sourceCodeUrl は同じLiteを使う限り共通です。運営者の立場を補足する場合は operatorDisclosure に公開文を記載します。AIを使わない場合は usesAI を false にします。
+3. pages.yml の GIKAI_URL を新しい公開先に変更します。ワークフロー名とREADMEの自治体名・リンクも確認してください。
+4. 公開前に免責文、2つのソースリンク、自治体の公式サイトと連絡先、画像や利用規約を確認します。

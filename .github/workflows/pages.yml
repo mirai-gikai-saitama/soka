@@ -28,7 +28,7 @@ jobs:
       - uses: actions/checkout@v6
         with:
           repository: mirai-gikai-lite/local-mirai-gikai
-          ref: 4af7e8bd2167c027d13c71969ef612df5f5d8d39
+          ref: 4bbd5fae5e806394593f0bcd2245432c4ff2911b
           path: lite
           persist-credentials: false
       - uses: actions/setup-node@v6
