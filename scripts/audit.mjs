@@ -129,10 +129,15 @@ for (const s of sessions) {
       m.id
     );
     for (const a of m.attendance ?? []) link(a.member_id, path);
+    const agenda = new Set();
     for (const t of s.committee_meeting_topics.filter(
       (t) => t.meeting_id === m.id
     )) {
       const num = clean(t.title).match(/^第(\d+)号議案/)?.[1];
+      if (num) {
+        check(!agenda.has(num), m.id + " 第" + num + "号議案の重複");
+        agenda.add(num);
+      }
       if (
         num &&
         !s.bills.some((b) =>
@@ -141,6 +146,8 @@ for (const s of sessions) {
       )
         review.push(t.id);
     }
+    const count = clean(m.summary).match(/付託議案(\d+)件/);
+    if (count) check(agenda.size === Number(count[1]), m.id + " 付託議案数");
   }
 }
 for (const d of flash) {
@@ -173,9 +180,11 @@ for (const d of flash) {
       speeches++;
       check(!!m.who, d.id);
     }
-    const tm = m.tm?.match(/\d+(?::\d+)+/)?.[0];
+    if (m.side === "sys" && !m.tm) continue;
+    const tm = m.tm?.match(/^録画(?:(\d+)時間)?(\d+)分(?:([0-5]\d)秒)?頃$/);
+    check(!!tm && (!tm[1] || Number(tm[2]) < 60), d.id + "#msg-" + j + " 録画時刻");
     if (!tm) continue;
-    const sec = tm.split(":").reduce((v, n) => v * 60 + Number(n), 0);
+    const sec = Number(tm[1] || 0) * 3600 + Number(tm[2]) * 60 + Number(tm[3] || 0);
     if (sec < prev) review.push(d.id + "#msg-" + j);
     prev = sec;
   }
