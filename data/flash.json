@@ -1,6 +1,7 @@
 [
  {
   "id": "2026-12-16-1",
+  "memberIds": ["member-aa119b2b1a03"],
   "date": "2026-12-16",
   "sessionId": "soka-2026-12",
   "title": "一般質問（3日目）平山杏香議員",
@@ -540,6 +541,7 @@
  },
  {
   "id": "2026-12-16-2",
+  "memberIds": ["member-2d6df4fcafdb"],
   "date": "2026-12-16",
   "sessionId": "soka-2026-12",
   "title": "一般質問（3日目）田中宣光議員",
@@ -849,6 +851,7 @@
  },
  {
   "id": "2026-12-16-3",
+  "memberIds": ["member-4c5b4720807b"],
   "date": "2026-12-16",
   "sessionId": "soka-2026-12",
   "title": "一般質問（3日目）河口美穂議員",
@@ -1082,6 +1085,7 @@
  },
  {
   "id": "2026-12-15-1",
+  "memberIds": ["member-df6a059377c3"],
   "date": "2026-12-15",
   "sessionId": "soka-2026-12",
   "title": "一般質問（2日目）豊田高史議員",
@@ -1299,6 +1303,7 @@
  },
  {
   "id": "2026-12-15-2",
+  "memberIds": ["member-d4f4f5697f8f"],
   "date": "2026-12-15",
   "sessionId": "soka-2026-12",
   "title": "一般質問（2日目）菊地慶太議員",
@@ -1396,6 +1401,7 @@
  },
  {
   "id": "2026-12-15-3",
+  "memberIds": ["member-417b950197c5"],
   "date": "2026-12-15",
   "sessionId": "soka-2026-12",
   "title": "一般質問（2日目）川﨑久範議員",
@@ -1611,6 +1617,7 @@
  },
  {
   "id": "2026-12-15-4",
+  "memberIds": ["member-dd73bd93bab7"],
   "date": "2026-12-15",
   "sessionId": "soka-2026-12",
   "title": "一般質問（2日目）田川浩司議員",
@@ -1780,6 +1787,7 @@
  },
  {
   "id": "2026-12-15-5",
+  "memberIds": ["member-ec184a81e0f0"],
   "date": "2026-12-15",
   "sessionId": "soka-2026-12",
   "title": "一般質問（2日目）浅古経一議員",
@@ -1913,6 +1921,7 @@
  },
  {
   "id": "2026-12-15-6",
+  "memberIds": ["member-609b77e052df"],
   "date": "2026-12-15",
   "sessionId": "soka-2026-12",
   "title": "一般質問（2日目）中村梨香議員",
@@ -2048,6 +2057,7 @@
  },
  {
   "id": "2026-12-15-7",
+  "memberIds": ["member-ff96f1767afa"],
   "date": "2026-12-15",
   "sessionId": "soka-2026-12",
   "title": "一般質問（2日目）関一幸議員",
@@ -2183,6 +2193,7 @@
  },
  {
   "id": "2026-12-14-1",
+  "memberIds": ["member-9d24bf7ffa60"],
   "date": "2026-12-14",
   "title": "一般質問（1日目）岸大輔議員",
   "sessionId": "soka-2026-12",
@@ -2290,6 +2301,7 @@
  },
  {
   "id": "2026-12-14-2",
+  "memberIds": ["member-e297b632a18a"],
   "date": "2026-12-14",
   "title": "一般質問（1日目）金井俊治議員",
   "sessionId": "soka-2026-12",
@@ -2509,6 +2521,7 @@
  },
  {
   "id": "2026-12-14-3",
+  "memberIds": ["member-00387a0bf156"],
   "date": "2026-12-14",
   "title": "一般質問（1日目）大越宏子議員",
   "sessionId": "soka-2026-12",
@@ -2678,6 +2691,7 @@
  },
  {
   "id": "2026-12-14-4",
+  "memberIds": ["member-dcff7d3c5778"],
   "date": "2026-12-14",
   "title": "一般質問（1日目）平野厚子議員",
   "sessionId": "soka-2026-12",
@@ -2883,6 +2897,7 @@
  },
  {
   "id": "2026-12-14-5",
+  "memberIds": ["member-0471b043d417"],
   "date": "2026-12-14",
   "title": "一般質問（1日目）森覚議員",
   "sessionId": "soka-2026-12",
@@ -2978,6 +2993,7 @@
  },
  {
   "id": "2026-12-14-6",
+  "memberIds": ["member-fc9fafdf25fb"],
   "date": "2026-12-14",
   "title": "一般質問（1日目）石川祐一議員",
   "sessionId": "soka-2026-12",
@@ -3121,6 +3137,7 @@
  },
  {
   "id": "2026-12-14-7",
+  "memberIds": ["member-6afca6291f8d"],
   "date": "2026-12-14",
   "title": "一般質問（1日目）藤原みどり議員",
   "sessionId": "soka-2026-12",
@@ -3248,6 +3265,7 @@
  },
  {
   "id": "2026-12-14-8",
+  "memberIds": ["member-a05de25b08f9"],
   "date": "2026-12-14",
   "title": "一般質問（1日目）佐藤敬治議員",
   "sessionId": "soka-2026-12",
@@ -3377,6 +3395,7 @@
  },
  {
   "id": "2026-12-10",
+  "memberIds": ["member-a7e8c1eadf7f", "member-79845cb1e117", "member-4c91c41979f1", "member-dbaad2b7c84c", "member-0471b043d417"],
   "date": "2026-12-10",
   "title": "建設環境委員会",
   "sessionId": "soka-2026-12",
@@ -4458,6 +4477,7 @@
  },
  {
   "id": "2026-12-09",
+  "memberIds": ["member-aa119b2b1a03", "member-2d6df4fcafdb", "member-e297b632a18a", "member-a05de25b08f9", "member-df96165f11a3"],
   "date": "2026-12-09",
   "title": "福祉子ども委員会",
   "sessionId": "soka-2026-12",
@@ -5333,6 +5353,7 @@
  },
  {
   "id": "2026-12-08",
+  "memberIds": ["member-dd73bd93bab7", "member-0dc62c3b549d", "member-bf0c6c07404f", "member-dcff7d3c5778", "member-417b950197c5"],
   "date": "2026-12-08",
   "title": "総務文教委員会",
   "sessionId": "soka-2026-12",

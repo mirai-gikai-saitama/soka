@@ -400,7 +400,7 @@
       "council_session_id": "soka-2024-02",
       "bill_number": "請願第2号",
       "name": "インボイス廃止を国に求める意見書を政府に送付することを求める請願書",
-      "status": "rejected",
+      "status": "not_adopted",
       "publish_status": "published",
       "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg386_kekkaitiran.pdf"
     },
@@ -435,6 +435,7 @@
   "general_questions": [
     {
       "id": "soka-2024-02-q-r1",
+      "questioner_id": "member-a7e8c1eadf7f",
       "council_session_id": "soka-2024-02",
       "questioner_name": "鈴木由和",
       "question_type": "representative",
@@ -624,6 +625,7 @@
     },
     {
       "id": "soka-2024-02-q-r3",
+      "questioner_id": "member-bf0c6c07404f",
       "council_session_id": "soka-2024-02",
       "questioner_name": "芝野勝利",
       "question_type": "representative",
@@ -708,6 +710,7 @@
     },
     {
       "id": "soka-2024-02-q-r4",
+      "questioner_id": "member-79845cb1e117",
       "council_session_id": "soka-2024-02",
       "questioner_name": "佐藤憲和",
       "question_type": "representative",
@@ -806,6 +809,7 @@
     },
     {
       "id": "soka-2024-02-q-r5",
+      "questioner_id": "member-d4f4f5697f8f",
       "council_session_id": "soka-2024-02",
       "questioner_name": "菊地慶太",
       "question_type": "representative",
@@ -939,6 +943,7 @@
     },
     {
       "id": "soka-2024-02-q-2",
+      "questioner_id": "member-e297b632a18a",
       "council_session_id": "soka-2024-02",
       "questioner_name": "金井俊治",
       "question_type": "general",
@@ -981,6 +986,7 @@
     },
     {
       "id": "soka-2024-02-q-3",
+      "questioner_id": "member-4c91c41979f1",
       "council_session_id": "soka-2024-02",
       "questioner_name": "木村忠義",
       "question_type": "general",
@@ -1009,6 +1015,7 @@
     },
     {
       "id": "soka-2024-02-q-4",
+      "questioner_id": "member-0dc62c3b549d",
       "council_session_id": "soka-2024-02",
       "questioner_name": "並木正成",
       "question_type": "general",
@@ -1037,6 +1044,7 @@
     },
     {
       "id": "soka-2024-02-q-5",
+      "questioner_id": "member-dbaad2b7c84c",
       "council_session_id": "soka-2024-02",
       "questioner_name": "矢部正平",
       "question_type": "general",
@@ -1072,6 +1080,7 @@
     },
     {
       "id": "soka-2024-02-q-6",
+      "questioner_id": "member-417b950197c5",
       "council_session_id": "soka-2024-02",
       "questioner_name": "川﨑久範",
       "question_type": "general",
@@ -1135,6 +1144,7 @@
     },
     {
       "id": "soka-2024-02-q-8",
+      "questioner_id": "member-6afca6291f8d",
       "council_session_id": "soka-2024-02",
       "questioner_name": "藤原みどり",
       "question_type": "general",
@@ -1170,6 +1180,7 @@
     },
     {
       "id": "soka-2024-02-q-9",
+      "questioner_id": "member-0471b043d417",
       "council_session_id": "soka-2024-02",
       "questioner_name": "森覚",
       "question_type": "general",
@@ -1247,6 +1258,7 @@
     },
     {
       "id": "soka-2024-02-q-11",
+      "questioner_id": "member-aa119b2b1a03",
       "council_session_id": "soka-2024-02",
       "questioner_name": "平山杏香",
       "question_type": "general",
@@ -1268,6 +1280,7 @@
     },
     {
       "id": "soka-2024-02-q-12",
+      "questioner_id": "member-2d6df4fcafdb",
       "council_session_id": "soka-2024-02",
       "questioner_name": "田中宣光",
       "question_type": "general",
@@ -1303,6 +1316,7 @@
     },
     {
       "id": "soka-2024-02-q-13",
+      "questioner_id": "member-eca592ffe447",
       "council_session_id": "soka-2024-02",
       "questioner_name": "佐藤利器",
       "question_type": "general",
@@ -1345,6 +1359,7 @@
     },
     {
       "id": "soka-2024-02-q-14",
+      "questioner_id": "member-dcff7d3c5778",
       "council_session_id": "soka-2024-02",
       "questioner_name": "平野厚子",
       "question_type": "general",
@@ -1415,6 +1430,7 @@
     },
     {
       "id": "soka-2024-02-q-16",
+      "questioner_id": "member-dd73bd93bab7",
       "council_session_id": "soka-2024-02",
       "questioner_name": "田川浩司",
       "question_type": "general",
@@ -1459,6 +1475,9 @@
   "committee_meetings": [
     {
       "id": "soka-2024-02-yosan-tokubetsu-2024-03-12",
+      "committee_kind": "特別委員会",
+      "evidence": "minutes",
+      "attendance": [{"member_id": "member-a7e8c1eadf7f", "spoke": false}, {"member_id": "member-dbaad2b7c84c", "spoke": false}, {"member_id": "member-2d6df4fcafdb", "spoke": false}, {"member_id": "member-0471b043d417", "spoke": false}, {"member_id": "member-0dc62c3b549d", "spoke": false}, {"member_id": "member-6afca6291f8d", "spoke": false}, {"member_id": "member-df96165f11a3", "spoke": false}, {"member_id": "member-79845cb1e117", "spoke": false}, {"member_id": "member-417b950197c5", "spoke": false}, {"member_id": "member-13a7afaa650f", "spoke": false}, {"member_id": "member-aa119b2b1a03", "spoke": false}],
       "committee_slug": "yosan-tokubetsu",
       "committee_name": "一般会計予算特別委員会",
       "meeting_date": "2024-03-12",
@@ -1469,6 +1488,9 @@
     },
     {
       "id": "soka-2024-02-kensetsu-kankyo-2024-03-11",
+      "committee_kind": "常任委員会",
+      "evidence": "minutes",
+      "attendance": [{"member_id": "member-f504bf66ce34", "spoke": false}, {"member_id": "member-4c91c41979f1", "spoke": false}, {"member_id": "member-bf0c6c07404f", "spoke": false}, {"member_id": "member-ff96f1767afa", "spoke": true}, {"member_id": "member-d4f4f5697f8f", "spoke": true}, {"member_id": "member-a7e8c1eadf7f", "spoke": false}, {"member_id": "member-df96165f11a3", "spoke": false}],
       "committee_slug": "kensetsu-kankyo",
       "committee_name": "建設環境委員会",
       "meeting_date": "2024-03-11",
@@ -1479,6 +1501,9 @@
     },
     {
       "id": "soka-2024-02-fukushi-kodomo-2024-03-08",
+      "committee_kind": "常任委員会",
+      "evidence": "minutes",
+      "attendance": [{"member_id": "member-dbaad2b7c84c", "spoke": false}, {"member_id": "member-dcff7d3c5778", "spoke": true}, {"member_id": "member-0dc62c3b549d", "spoke": false}, {"member_id": "member-79845cb1e117", "spoke": true}, {"member_id": "member-0471b043d417", "spoke": false}, {"member_id": "member-13a7afaa650f", "spoke": true}, {"member_id": "member-eca592ffe447", "spoke": false}, {"member_id": "member-fc9fafdf25fb", "spoke": false}],
       "committee_slug": "fukushi-kodomo",
       "committee_name": "福祉子ども委員会",
       "meeting_date": "2024-03-08",
@@ -1489,6 +1514,9 @@
     },
     {
       "id": "soka-2024-02-somu-bunkyo-2024-03-07",
+      "committee_kind": "常任委員会",
+      "evidence": "minutes",
+      "attendance": [{"member_id": "member-aa119b2b1a03", "spoke": true}, {"member_id": "member-dd73bd93bab7", "spoke": false}, {"member_id": "member-e297b632a18a", "spoke": true}, {"member_id": "member-6afca6291f8d", "spoke": true}, {"member_id": "member-2d6df4fcafdb", "spoke": true}, {"member_id": "member-417b950197c5", "spoke": true}],
       "committee_slug": "somu-bunkyo",
       "committee_name": "総務文教委員会",
       "meeting_date": "2024-03-07",
@@ -1499,6 +1527,9 @@
     },
     {
       "id": "soka-2024-02-yosan-tokubetsu-2024-03-05",
+      "committee_kind": "特別委員会",
+      "evidence": "minutes",
+      "attendance": [{"member_id": "member-a7e8c1eadf7f", "spoke": false}, {"member_id": "member-dbaad2b7c84c", "spoke": false}, {"member_id": "member-2d6df4fcafdb", "spoke": true}, {"member_id": "member-0471b043d417", "spoke": false}, {"member_id": "member-0dc62c3b549d", "spoke": false}, {"member_id": "member-6afca6291f8d", "spoke": true}, {"member_id": "member-df96165f11a3", "spoke": false}, {"member_id": "member-79845cb1e117", "spoke": true}, {"member_id": "member-417b950197c5", "spoke": false}, {"member_id": "member-13a7afaa650f", "spoke": true}, {"member_id": "member-aa119b2b1a03", "spoke": false}],
       "committee_slug": "yosan-tokubetsu",
       "committee_name": "一般会計予算特別委員会",
       "meeting_date": "2024-03-05",
@@ -1509,6 +1540,9 @@
     },
     {
       "id": "soka-2024-02-yosan-tokubetsu-2024-03-04",
+      "committee_kind": "特別委員会",
+      "evidence": "minutes",
+      "attendance": [{"member_id": "member-a7e8c1eadf7f", "spoke": false}, {"member_id": "member-dbaad2b7c84c", "spoke": false}, {"member_id": "member-2d6df4fcafdb", "spoke": true}, {"member_id": "member-0471b043d417", "spoke": true}, {"member_id": "member-0dc62c3b549d", "spoke": true}, {"member_id": "member-6afca6291f8d", "spoke": true}, {"member_id": "member-df96165f11a3", "spoke": true}, {"member_id": "member-79845cb1e117", "spoke": true}, {"member_id": "member-417b950197c5", "spoke": true}, {"member_id": "member-13a7afaa650f", "spoke": true}, {"member_id": "member-aa119b2b1a03", "spoke": true}],
       "committee_slug": "yosan-tokubetsu",
       "committee_name": "一般会計予算特別委員会",
       "meeting_date": "2024-03-04",
@@ -1519,6 +1553,9 @@
     },
     {
       "id": "soka-2024-02-yosan-tokubetsu-2024-03-01",
+      "committee_kind": "特別委員会",
+      "evidence": "minutes",
+      "attendance": [{"member_id": "member-a7e8c1eadf7f", "spoke": false}, {"member_id": "member-dbaad2b7c84c", "spoke": false}, {"member_id": "member-2d6df4fcafdb", "spoke": true}, {"member_id": "member-0471b043d417", "spoke": true}, {"member_id": "member-0dc62c3b549d", "spoke": true}, {"member_id": "member-6afca6291f8d", "spoke": true}, {"member_id": "member-df96165f11a3", "spoke": true}, {"member_id": "member-79845cb1e117", "spoke": true}, {"member_id": "member-417b950197c5", "spoke": true}, {"member_id": "member-13a7afaa650f", "spoke": true}, {"member_id": "member-aa119b2b1a03", "spoke": true}],
       "committee_slug": "yosan-tokubetsu",
       "committee_name": "一般会計予算特別委員会",
       "meeting_date": "2024-03-01",
@@ -1529,6 +1566,9 @@
     },
     {
       "id": "soka-2024-02-yosan-tokubetsu-2024-02-29",
+      "committee_kind": "特別委員会",
+      "evidence": "minutes",
+      "attendance": [{"member_id": "member-a7e8c1eadf7f", "spoke": false}, {"member_id": "member-dbaad2b7c84c", "spoke": false}, {"member_id": "member-2d6df4fcafdb", "spoke": true}, {"member_id": "member-0471b043d417", "spoke": true}, {"member_id": "member-0dc62c3b549d", "spoke": true}, {"member_id": "member-6afca6291f8d", "spoke": true}, {"member_id": "member-df96165f11a3", "spoke": true}, {"member_id": "member-79845cb1e117", "spoke": true}, {"member_id": "member-417b950197c5", "spoke": true}, {"member_id": "member-13a7afaa650f", "spoke": true}, {"member_id": "member-aa119b2b1a03", "spoke": true}],
       "committee_slug": "yosan-tokubetsu",
       "committee_name": "一般会計予算特別委員会",
       "meeting_date": "2024-02-29",
@@ -1539,6 +1579,9 @@
     },
     {
       "id": "soka-2024-02-yosan-tokubetsu-2024-02-21",
+      "committee_kind": "特別委員会",
+      "evidence": "minutes",
+      "attendance": [{"member_id": "member-a7e8c1eadf7f", "spoke": false}, {"member_id": "member-aa119b2b1a03", "spoke": false}, {"member_id": "member-dbaad2b7c84c", "spoke": false}, {"member_id": "member-0471b043d417", "spoke": false}, {"member_id": "member-2d6df4fcafdb", "spoke": false}, {"member_id": "member-6afca6291f8d", "spoke": false}, {"member_id": "member-0dc62c3b549d", "spoke": false}, {"member_id": "member-79845cb1e117", "spoke": false}, {"member_id": "member-417b950197c5", "spoke": false}, {"member_id": "member-13a7afaa650f", "spoke": false}],
       "committee_slug": "yosan-tokubetsu",
       "committee_name": "一般会計予算特別委員会",
       "meeting_date": "2024-02-21",

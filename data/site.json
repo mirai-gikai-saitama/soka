@@ -11,6 +11,6 @@
   "operator": "mirai-gikai-saitama",
   "dataSourceUrl": "https://github.com/mirai-gikai-saitama/soka",
   "usesAI": true,
-  "updated": "2026-12-19",
-  "sourceCodeUrl": "https://github.com/mirai-gikai-lite/local-mirai-gikai/tree/6c155c7d8afc135fa60290ce8ae06cbd39c663df"
+  "updated": "2026-12-21",
+  "sourceCodeUrl": "https://github.com/mirai-gikai-lite/local-mirai-gikai/tree/9d9502d7ba4407b405967f269cea61c928956225"
 }
