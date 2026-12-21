@@ -545,6 +545,7 @@
     },
     {
       "id": "soka-2026-02-q-3",
+      "questioner_id": "member-2d6df4fcafdb",
       "council_session_id": "soka-2026-02",
       "questioner_name": "田中宣光",
       "question_type": "representative",
@@ -657,6 +658,7 @@
     },
     {
       "id": "soka-2026-02-q-4",
+      "questioner_id": "member-d4f4f5697f8f",
       "council_session_id": "soka-2026-02",
       "questioner_name": "菊地慶太",
       "question_type": "representative",
@@ -846,6 +848,7 @@
     },
     {
       "id": "soka-2026-02-q-6",
+      "questioner_id": "member-fc9fafdf25fb",
       "council_session_id": "soka-2026-02",
       "questioner_name": "石川祐一",
       "question_type": "general",
@@ -865,6 +868,7 @@
     },
     {
       "id": "soka-2026-02-q-7",
+      "questioner_id": "member-6afca6291f8d",
       "council_session_id": "soka-2026-02",
       "questioner_name": "藤原みどり",
       "question_type": "general",
@@ -889,6 +893,7 @@
     },
     {
       "id": "soka-2026-02-q-8",
+      "questioner_id": "member-0471b043d417",
       "council_session_id": "soka-2026-02",
       "questioner_name": "森覚",
       "question_type": "general",
@@ -908,6 +913,7 @@
     },
     {
       "id": "soka-2026-02-q-9",
+      "questioner_id": "member-417b950197c5",
       "council_session_id": "soka-2026-02",
       "questioner_name": "川﨑久範",
       "question_type": "general",
@@ -926,6 +932,7 @@
     },
     {
       "id": "soka-2026-02-q-10",
+      "questioner_id": "member-0dc62c3b549d",
       "council_session_id": "soka-2026-02",
       "questioner_name": "並木正成",
       "question_type": "general",
@@ -936,7 +943,7 @@
         {
           "title": "学校教育に関する事柄について",
           "question_summary": "ア学校給食では公会計化の進捗、中学校調理委託の令和4〜6年度と7〜9年度の最低・最高・平均契約額、長栄小・新田中委託の今後の検討を尋ねた。イ学校用スマートフォンでは導入状況と市費・学校配当予算の台数、近隣自治体の状況、さらなる導入の考えを尋ねた。ウ校内教育支援センターひだまりでは設置校数・支援員数、令和8年度の新規設置と支援員、免許・資格、利用児童の学年別人数、増員の考えを尋ね、再質問で支援員未配置14校の体制を尋ねた。",
-          "answer_summary": "給食費は国の抜本的負担軽減の概要を受け、来年度の公会計化検討委員会で新制度に照らし課題を洗い出すとした。調理委託3年合計は令和4〜6年度が最低7,347万1,200円・最高9,252万8,700円・平均8,228万9,680円、令和7〜9年度が最低8,269万1,400円・最高1億2,540万4,400円（長栄小・新田中）・平均9,372万6,600円。長栄小の給食室で2校分1,000食規模を調理し、定期訪問と学期ごとの運営協議会で確認しながら意見を聞き持続可能な提供に努める。スマホは学校配当予算で小学校7校9台・中学校5校14台の計23台、教育委員会予算では旧来型携帯を全32校に1台ずつ導入し、近隣11自治体中スマホ導入は戸田・川口・三郷の3市で、費用対効果や教職員意見を参考に調査研究する。ひだまりは小学校21校中17校に設置し支援員3人を3校に配置、令和8年度に未設置4校へ設置し支援員を3人増やして計6人とする予定で、免許・資格要件はなく面接で採用し、配置3校の複数回利用者は1年1人・2年1人・3年3人・4年2人・5年4人・6年9人の計20人、未配置14校は管理職・教員等が支援し、増員は効果と状況を確認して検討するとした。"
+          "answer_summary": "給食費は国の抜本的負担軽減の概要を受け、来年度の公会計化検討委員会で新制度に照らし課題を洗い出すとした。調理委託3年合計は令和4〜6年度が最低7,347万1,200円・最高9,252万8,700円・平均8,228万9,680円、令和7〜9年度が最低8,269万1,400円・最高1億2,540万4,400円（長栄小・新田中）・平均9,372万6,600円。長栄小の給食室で2校分1,000食規模を調理し、定期訪問と学期ごとの運営協議会で確認しながら意見を聞き持続可能な提供に努める。スマホは学校配当予算で小学校7校9台・中学校5校14台の計23台、教育委員会予算では旧来型携帯を全小・中学校に1台ずつ、計32台導入し、近隣11自治体中スマホ導入は戸田・川口・三郷の3市で、費用対効果や教職員意見を参考に調査研究する。ひだまりは小学校21校中17校に設置し支援員3人を3校に配置、令和8年度に未設置4校へ設置し支援員を3人増やして計6人とする予定で、免許・資格要件はなく面接で採用し、配置3校の複数回利用者は1年1人・2年1人・3年3人・4年2人・5年4人・6年9人の計20人、未配置14校は管理職・教員等が支援し、増員は効果と状況を確認して検討するとした。"
         }
       ],
       "questioner_party": "SOKA新政議員団",
@@ -1003,6 +1010,7 @@
     },
     {
       "id": "soka-2026-02-q-13",
+      "questioner_id": "member-4c91c41979f1",
       "council_session_id": "soka-2026-02",
       "questioner_name": "木村忠義",
       "question_type": "general",
@@ -1022,6 +1030,7 @@
     },
     {
       "id": "soka-2026-02-q-14",
+      "questioner_id": "member-dd73bd93bab7",
       "council_session_id": "soka-2026-02",
       "questioner_name": "田川浩司",
       "question_type": "general",
@@ -1057,6 +1066,7 @@
     },
     {
       "id": "soka-2026-02-q-15",
+      "questioner_id": "member-aa119b2b1a03",
       "council_session_id": "soka-2026-02",
       "questioner_name": "平山杏香",
       "question_type": "general",
@@ -1078,6 +1088,7 @@
     },
     {
       "id": "soka-2026-02-q-17",
+      "questioner_id": "member-dcff7d3c5778",
       "council_session_id": "soka-2026-02",
       "questioner_name": "平野厚子",
       "question_type": "general",
@@ -1098,6 +1109,7 @@
     },
     {
       "id": "soka-2026-02-q-18",
+      "questioner_id": "member-dbaad2b7c84c",
       "council_session_id": "soka-2026-02",
       "questioner_name": "矢部正平",
       "question_type": "general",
@@ -1142,6 +1154,9 @@
   "committee_meetings": [
     {
       "id": "soka-2026-02-yosan-tokubetsu-2026-03-10",
+      "committee_kind": "特別委員会",
+      "evidence": "minutes",
+      "attendance": [{"member_id": "member-4c91c41979f1", "spoke": false}, {"member_id": "member-aa119b2b1a03", "spoke": false}, {"member_id": "member-dbaad2b7c84c", "spoke": false}, {"member_id": "member-2d6df4fcafdb", "spoke": false}, {"member_id": "member-0471b043d417", "spoke": false}, {"member_id": "member-0dc62c3b549d", "spoke": false}, {"member_id": "member-d4f4f5697f8f", "spoke": false}, {"member_id": "member-dcff7d3c5778", "spoke": true}, {"member_id": "member-eca592ffe447", "spoke": false}],
       "committee_slug": "yosan-tokubetsu",
       "committee_name": "一般会計予算特別委員会",
       "meeting_date": "2026-03-10",
@@ -1152,6 +1167,9 @@
     },
     {
       "id": "soka-2026-02-kensetsu-kankyo-2026-03-09",
+      "committee_kind": "常任委員会",
+      "evidence": "minutes",
+      "attendance": [{"member_id": "member-79845cb1e117", "spoke": false}, {"member_id": "member-dd73bd93bab7", "spoke": false}, {"member_id": "member-6afca6291f8d", "spoke": false}, {"member_id": "member-f504bf66ce34", "spoke": true}, {"member_id": "member-4c91c41979f1", "spoke": true}, {"member_id": "member-eca592ffe447", "spoke": true}],
       "committee_slug": "kensetsu-kankyo",
       "committee_name": "建設環境委員会",
       "meeting_date": "2026-03-09",
@@ -1162,6 +1180,9 @@
     },
     {
       "id": "soka-2026-02-fukushi-kodomo-2026-03-06",
+      "committee_kind": "常任委員会",
+      "evidence": "minutes",
+      "attendance": [{"member_id": "member-d4f4f5697f8f", "spoke": false}, {"member_id": "member-2d6df4fcafdb", "spoke": true}, {"member_id": "member-aa119b2b1a03", "spoke": false}, {"member_id": "member-dd73bd93bab7", "spoke": true}, {"member_id": "member-dcff7d3c5778", "spoke": true}, {"member_id": "member-13a7afaa650f", "spoke": false}, {"member_id": "member-e297b632a18a", "spoke": true}],
       "committee_slug": "fukushi-kodomo",
       "committee_name": "福祉子ども委員会",
       "meeting_date": "2026-03-06",
@@ -1172,6 +1193,9 @@
     },
     {
       "id": "soka-2026-02-somu-bunkyo-2026-03-05",
+      "committee_kind": "常任委員会",
+      "evidence": "minutes",
+      "attendance": [{"member_id": "member-dbaad2b7c84c", "spoke": false}, {"member_id": "member-0dc62c3b549d", "spoke": false}, {"member_id": "member-0471b043d417", "spoke": false}, {"member_id": "member-bf0c6c07404f", "spoke": false}, {"member_id": "member-417b950197c5", "spoke": false}, {"member_id": "member-ff96f1767afa", "spoke": false}, {"member_id": "member-fc9fafdf25fb", "spoke": false}],
       "committee_slug": "somu-bunkyo",
       "committee_name": "総務文教委員会",
       "meeting_date": "2026-03-05",
@@ -1182,6 +1206,9 @@
     },
     {
       "id": "soka-2026-02-yosan-tokubetsu-2026-03-03",
+      "committee_kind": "特別委員会",
+      "evidence": "minutes",
+      "attendance": [{"member_id": "member-4c91c41979f1", "spoke": false}, {"member_id": "member-aa119b2b1a03", "spoke": false}, {"member_id": "member-dbaad2b7c84c", "spoke": true}, {"member_id": "member-2d6df4fcafdb", "spoke": true}, {"member_id": "member-0471b043d417", "spoke": false}, {"member_id": "member-0dc62c3b549d", "spoke": true}, {"member_id": "member-d4f4f5697f8f", "spoke": true}, {"member_id": "member-dcff7d3c5778", "spoke": true}, {"member_id": "member-eca592ffe447", "spoke": true}],
       "committee_slug": "yosan-tokubetsu",
       "committee_name": "一般会計予算特別委員会",
       "meeting_date": "2026-03-03",
@@ -1192,6 +1219,9 @@
     },
     {
       "id": "soka-2026-02-yosan-tokubetsu-2026-03-02",
+      "committee_kind": "特別委員会",
+      "evidence": "minutes",
+      "attendance": [{"member_id": "member-4c91c41979f1", "spoke": false}, {"member_id": "member-aa119b2b1a03", "spoke": false}, {"member_id": "member-dbaad2b7c84c", "spoke": true}, {"member_id": "member-2d6df4fcafdb", "spoke": true}, {"member_id": "member-0471b043d417", "spoke": true}, {"member_id": "member-0dc62c3b549d", "spoke": false}, {"member_id": "member-d4f4f5697f8f", "spoke": true}, {"member_id": "member-dcff7d3c5778", "spoke": true}, {"member_id": "member-eca592ffe447", "spoke": true}],
       "committee_slug": "yosan-tokubetsu",
       "committee_name": "一般会計予算特別委員会",
       "meeting_date": "2026-03-02",
@@ -1202,6 +1232,9 @@
     },
     {
       "id": "soka-2026-02-yosan-tokubetsu-2026-02-27",
+      "committee_kind": "特別委員会",
+      "evidence": "minutes",
+      "attendance": [{"member_id": "member-4c91c41979f1", "spoke": false}, {"member_id": "member-aa119b2b1a03", "spoke": true}, {"member_id": "member-dbaad2b7c84c", "spoke": true}, {"member_id": "member-2d6df4fcafdb", "spoke": true}, {"member_id": "member-0471b043d417", "spoke": true}, {"member_id": "member-0dc62c3b549d", "spoke": false}, {"member_id": "member-d4f4f5697f8f", "spoke": true}, {"member_id": "member-dcff7d3c5778", "spoke": true}, {"member_id": "member-eca592ffe447", "spoke": true}],
       "committee_slug": "yosan-tokubetsu",
       "committee_name": "一般会計予算特別委員会",
       "meeting_date": "2026-02-27",
@@ -1212,6 +1245,9 @@
     },
     {
       "id": "soka-2026-02-yosan-tokubetsu-2026-02-26",
+      "committee_kind": "特別委員会",
+      "evidence": "minutes",
+      "attendance": [{"member_id": "member-4c91c41979f1", "spoke": false}, {"member_id": "member-aa119b2b1a03", "spoke": false}, {"member_id": "member-dbaad2b7c84c", "spoke": true}, {"member_id": "member-2d6df4fcafdb", "spoke": true}, {"member_id": "member-0471b043d417", "spoke": true}, {"member_id": "member-0dc62c3b549d", "spoke": false}, {"member_id": "member-d4f4f5697f8f", "spoke": false}, {"member_id": "member-dcff7d3c5778", "spoke": true}, {"member_id": "member-eca592ffe447", "spoke": true}],
       "committee_slug": "yosan-tokubetsu",
       "committee_name": "一般会計予算特別委員会",
       "meeting_date": "2026-02-26",
@@ -1222,6 +1258,9 @@
     },
     {
       "id": "soka-2026-02-somu-bunkyo-2026-02-25",
+      "committee_kind": "常任委員会",
+      "evidence": "minutes",
+      "attendance": [{"member_id": "member-dbaad2b7c84c", "spoke": false}, {"member_id": "member-0dc62c3b549d", "spoke": false}, {"member_id": "member-0471b043d417", "spoke": false}, {"member_id": "member-417b950197c5", "spoke": true}, {"member_id": "member-bf0c6c07404f", "spoke": false}, {"member_id": "member-fc9fafdf25fb", "spoke": false}, {"member_id": "member-ff96f1767afa", "spoke": false}],
       "committee_slug": "somu-bunkyo",
       "committee_name": "総務文教委員会",
       "meeting_date": "2026-02-25",
@@ -1232,6 +1271,9 @@
     },
     {
       "id": "soka-2026-02-yosan-tokubetsu-2026-02-18",
+      "committee_kind": "特別委員会",
+      "evidence": "minutes",
+      "attendance": [{"member_id": "member-4c91c41979f1", "spoke": false}, {"member_id": "member-aa119b2b1a03", "spoke": false}, {"member_id": "member-dbaad2b7c84c", "spoke": false}, {"member_id": "member-2d6df4fcafdb", "spoke": true}, {"member_id": "member-0471b043d417", "spoke": false}, {"member_id": "member-0dc62c3b549d", "spoke": false}, {"member_id": "member-d4f4f5697f8f", "spoke": false}, {"member_id": "member-dcff7d3c5778", "spoke": false}, {"member_id": "member-eca592ffe447", "spoke": false}],
       "committee_slug": "yosan-tokubetsu",
       "committee_name": "一般会計予算特別委員会",
       "meeting_date": "2026-02-18",

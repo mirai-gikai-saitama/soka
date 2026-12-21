@@ -9,6 +9,15 @@
   },
   "bills": [
     {
+      "id": "soka-2023-09-bill-61",
+      "council_session_id": "soka-2023-09",
+      "bill_number": "議案第61号",
+      "name": "令和5年度草加市一般会計補正予算（第5号）",
+      "status": "withdrawn",
+      "publish_status": "published",
+      "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg358_R0509kekka.pdf"
+    },
+    {
       "id": "soka-2023-09-bill-51",
       "council_session_id": "soka-2023-09",
       "bill_number": "議案第51号",
@@ -274,7 +283,7 @@
       "council_session_id": "soka-2023-09",
       "bill_number": "請願第2号",
       "name": "国へ「改正マイナンバー法を見直し、健康保険証の継続を求める意見書」の提出を求める請願書",
-      "status": "rejected",
+      "status": "not_adopted",
       "publish_status": "published",
       "pdf_url": "http://www.soka-shigikai.jp/voices/GikaiDoc/attach/Congress/Kg358_R0509kekka.pdf"
     },
@@ -408,6 +417,7 @@
   "general_questions": [
     {
       "id": "soka-2023-09-q-1",
+      "questioner_id": "member-d4f4f5697f8f",
       "council_session_id": "soka-2023-09",
       "questioner_name": "菊地慶太",
       "question_type": "general",
@@ -576,6 +586,7 @@
     },
     {
       "id": "soka-2023-09-q-4",
+      "questioner_id": "member-417b950197c5",
       "council_session_id": "soka-2023-09",
       "questioner_name": "川崎久範",
       "question_type": "general",
@@ -610,6 +621,7 @@
     },
     {
       "id": "soka-2023-09-q-5",
+      "questioner_id": "member-dbaad2b7c84c",
       "council_session_id": "soka-2023-09",
       "questioner_name": "矢部正平",
       "question_type": "general",
@@ -651,6 +663,7 @@
     },
     {
       "id": "soka-2023-09-q-6",
+      "questioner_id": "member-aa119b2b1a03",
       "council_session_id": "soka-2023-09",
       "questioner_name": "平山杏香",
       "question_type": "general",
@@ -685,6 +698,7 @@
     },
     {
       "id": "soka-2023-09-q-7",
+      "questioner_id": "member-e297b632a18a",
       "council_session_id": "soka-2023-09",
       "questioner_name": "金井俊治",
       "question_type": "general",
@@ -727,6 +741,7 @@
     },
     {
       "id": "soka-2023-09-q-8",
+      "questioner_id": "member-dcff7d3c5778",
       "council_session_id": "soka-2023-09",
       "questioner_name": "平野厚子",
       "question_type": "general",
@@ -769,6 +784,7 @@
     },
     {
       "id": "soka-2023-09-q-9",
+      "questioner_id": "member-2d6df4fcafdb",
       "council_session_id": "soka-2023-09",
       "questioner_name": "田中宣光",
       "question_type": "general",
@@ -789,6 +805,7 @@
     },
     {
       "id": "soka-2023-09-q-10",
+      "questioner_id": "member-dd73bd93bab7",
       "council_session_id": "soka-2023-09",
       "questioner_name": "田川浩司",
       "question_type": "general",
@@ -830,6 +847,7 @@
     },
     {
       "id": "soka-2023-09-q-11",
+      "questioner_id": "member-0dc62c3b549d",
       "council_session_id": "soka-2023-09",
       "questioner_name": "並木正成",
       "question_type": "general",
@@ -879,6 +897,7 @@
     },
     {
       "id": "soka-2023-09-q-12",
+      "questioner_id": "member-fc9fafdf25fb",
       "council_session_id": "soka-2023-09",
       "questioner_name": "石川祐一",
       "question_type": "general",
@@ -913,6 +932,7 @@
     },
     {
       "id": "soka-2023-09-q-13",
+      "questioner_id": "member-6afca6291f8d",
       "council_session_id": "soka-2023-09",
       "questioner_name": "藤原みどり",
       "question_type": "general",
@@ -941,6 +961,7 @@
     },
     {
       "id": "soka-2023-09-q-14",
+      "questioner_id": "member-0471b043d417",
       "council_session_id": "soka-2023-09",
       "questioner_name": "森覚",
       "question_type": "general",
@@ -968,6 +989,7 @@
     },
     {
       "id": "soka-2023-09-q-15",
+      "questioner_id": "member-ff96f1767afa",
       "council_session_id": "soka-2023-09",
       "questioner_name": "関一幸",
       "question_type": "general",
@@ -1085,6 +1107,7 @@
     },
     {
       "id": "soka-2023-09-q-19",
+      "questioner_id": "member-13a7afaa650f",
       "council_session_id": "soka-2023-09",
       "questioner_name": "松井優美子",
       "question_type": "general",
@@ -1114,6 +1137,9 @@
   "committee_meetings": [
     {
       "id": "soka-2023-09-kensetsu-kankyo-2023-09-13",
+      "committee_kind": "常任委員会",
+      "evidence": "minutes",
+      "attendance": [{"member_id": "member-fc9fafdf25fb", "spoke": false}, {"member_id": "member-f504bf66ce34", "spoke": true}, {"member_id": "member-4c91c41979f1", "spoke": false}, {"member_id": "member-bf0c6c07404f", "spoke": true}, {"member_id": "member-ff96f1767afa", "spoke": false}, {"member_id": "member-d4f4f5697f8f", "spoke": true}, {"member_id": "member-a7e8c1eadf7f", "spoke": true}, {"member_id": "member-df96165f11a3", "spoke": true}],
       "committee_slug": "kensetsu-kankyo",
       "committee_name": "建設環境委員会",
       "meeting_date": "2023-09-13",
@@ -1124,6 +1150,9 @@
     },
     {
       "id": "soka-2023-09-fukushi-kodomo-2023-09-12",
+      "committee_kind": "常任委員会",
+      "evidence": "minutes",
+      "attendance": [{"member_id": "member-dbaad2b7c84c", "spoke": false}, {"member_id": "member-0dc62c3b549d", "spoke": false}, {"member_id": "member-dcff7d3c5778", "spoke": true}, {"member_id": "member-0471b043d417", "spoke": true}, {"member_id": "member-13a7afaa650f", "spoke": true}, {"member_id": "member-eca592ffe447", "spoke": true}],
       "committee_slug": "fukushi-kodomo",
       "committee_name": "福祉子ども委員会",
       "meeting_date": "2023-09-12",
@@ -1134,6 +1163,9 @@
     },
     {
       "id": "soka-2023-09-somu-bunkyo-2023-09-11",
+      "committee_kind": "常任委員会",
+      "evidence": "minutes",
+      "attendance": [{"member_id": "member-aa119b2b1a03", "spoke": true}, {"member_id": "member-dd73bd93bab7", "spoke": false}, {"member_id": "member-e297b632a18a", "spoke": true}, {"member_id": "member-6afca6291f8d", "spoke": true}, {"member_id": "member-2d6df4fcafdb", "spoke": true}, {"member_id": "member-417b950197c5", "spoke": true}],
       "committee_slug": "somu-bunkyo",
       "committee_name": "総務文教委員会",
       "meeting_date": "2023-09-11",
@@ -1144,6 +1176,9 @@
     },
     {
       "id": "soka-2023-09-kessan-tokubetsu-2023-09-06",
+      "committee_kind": "特別委員会",
+      "evidence": "minutes",
+      "attendance": [{"member_id": "member-2d6df4fcafdb", "spoke": false}, {"member_id": "member-0471b043d417", "spoke": false}, {"member_id": "member-dbaad2b7c84c", "spoke": true}, {"member_id": "member-6afca6291f8d", "spoke": true}, {"member_id": "member-0dc62c3b549d", "spoke": true}, {"member_id": "member-d4f4f5697f8f", "spoke": true}, {"member_id": "member-df96165f11a3", "spoke": true}, {"member_id": "member-13a7afaa650f", "spoke": true}, {"member_id": "member-aa119b2b1a03", "spoke": true}, {"member_id": "member-a7e8c1eadf7f", "spoke": true}],
       "committee_slug": "kessan-tokubetsu",
       "committee_name": "一般会計決算特別委員会",
       "meeting_date": "2023-09-06",
@@ -1154,6 +1189,9 @@
     },
     {
       "id": "soka-2023-09-kessan-tokubetsu-2023-09-05",
+      "committee_kind": "特別委員会",
+      "evidence": "minutes",
+      "attendance": [{"member_id": "member-2d6df4fcafdb", "spoke": false}, {"member_id": "member-0471b043d417", "spoke": false}, {"member_id": "member-dbaad2b7c84c", "spoke": true}, {"member_id": "member-6afca6291f8d", "spoke": true}, {"member_id": "member-0dc62c3b549d", "spoke": false}, {"member_id": "member-d4f4f5697f8f", "spoke": true}, {"member_id": "member-df96165f11a3", "spoke": true}, {"member_id": "member-13a7afaa650f", "spoke": true}, {"member_id": "member-aa119b2b1a03", "spoke": true}, {"member_id": "member-a7e8c1eadf7f", "spoke": true}],
       "committee_slug": "kessan-tokubetsu",
       "committee_name": "一般会計決算特別委員会",
       "meeting_date": "2023-09-05",
@@ -1164,6 +1202,9 @@
     },
     {
       "id": "soka-2023-09-kessan-tokubetsu-2023-09-04",
+      "committee_kind": "特別委員会",
+      "evidence": "minutes",
+      "attendance": [{"member_id": "member-2d6df4fcafdb", "spoke": false}, {"member_id": "member-0471b043d417", "spoke": false}, {"member_id": "member-dbaad2b7c84c", "spoke": true}, {"member_id": "member-6afca6291f8d", "spoke": true}, {"member_id": "member-0dc62c3b549d", "spoke": true}, {"member_id": "member-d4f4f5697f8f", "spoke": true}, {"member_id": "member-df96165f11a3", "spoke": false}, {"member_id": "member-13a7afaa650f", "spoke": true}, {"member_id": "member-aa119b2b1a03", "spoke": true}, {"member_id": "member-a7e8c1eadf7f", "spoke": true}],
       "committee_slug": "kessan-tokubetsu",
       "committee_name": "一般会計決算特別委員会",
       "meeting_date": "2023-09-04",
@@ -1174,6 +1215,9 @@
     },
     {
       "id": "soka-2023-09-kessan-tokubetsu-2023-08-31",
+      "committee_kind": "特別委員会",
+      "evidence": "minutes",
+      "attendance": [{"member_id": "member-2d6df4fcafdb", "spoke": false}, {"member_id": "member-0471b043d417", "spoke": false}, {"member_id": "member-dbaad2b7c84c", "spoke": false}, {"member_id": "member-6afca6291f8d", "spoke": false}, {"member_id": "member-0dc62c3b549d", "spoke": false}, {"member_id": "member-d4f4f5697f8f", "spoke": false}, {"member_id": "member-13a7afaa650f", "spoke": false}, {"member_id": "member-a7e8c1eadf7f", "spoke": true}, {"member_id": "member-aa119b2b1a03", "spoke": false}],
       "committee_slug": "kessan-tokubetsu",
       "committee_name": "一般会計決算特別委員会",
       "meeting_date": "2023-08-31",
@@ -1184,6 +1228,14 @@
     }
   ],
   "bill_contents": [
+    {
+      "id": "soka-2023-09-bill-61-normal",
+      "bill_id": "soka-2023-09-bill-61",
+      "difficulty_level": "normal",
+      "title": "令和5年度草加市一般会計補正予算（第5号）の撤回",
+      "summary": "第61号議案は委員会での審査後に撤回され、本会議での採決は行われませんでした。",
+      "content": "第61号議案は委員会での審査後に撤回され、本会議での採決は行われませんでした。"
+    },
     {
       "id": "soka-2023-09-bill-51-normal",
       "bill_id": "soka-2023-09-bill-51",

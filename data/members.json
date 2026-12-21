@@ -1,6 +1,8 @@
 [
   {
     "id": "member-a7e8c1eadf7f",
+    "name_kana": "すずきよしかず",
+    "committee_names": ["建設環境委員会"],
     "name": "鈴木由和",
     "is_active": true,
     "faction_id": "mirai-soka-shimin",
@@ -8,6 +10,8 @@
   },
   {
     "id": "member-eca592ffe447",
+    "name_kana": "さとうりき",
+    "committee_names": ["総務文教委員会"],
     "name": "佐藤利器",
     "is_active": true,
     "faction_id": "mirai-soka-shimin",
@@ -15,6 +19,8 @@
   },
   {
     "id": "member-79845cb1e117",
+    "name_kana": "さとうのりかず",
+    "committee_names": ["建設環境委員会", "広報広聴委員会", "議会運営委員会"],
     "name": "佐藤憲和",
     "is_active": true,
     "faction_id": "mirai-soka-shimin",
@@ -22,6 +28,8 @@
   },
   {
     "id": "member-ff96f1767afa",
+    "name_kana": "せきかずゆき",
+    "committee_names": ["建設環境委員会", "広報広聴委員会", "議会運営委員会"],
     "name": "関一幸",
     "is_active": true,
     "faction_id": "mirai-soka-shimin",
@@ -29,6 +37,8 @@
   },
   {
     "id": "member-dd73bd93bab7",
+    "name_kana": "たがわこうじ",
+    "committee_names": ["総務文教委員会", "議会運営委員会"],
     "name": "田川浩司",
     "is_active": true,
     "faction_id": "mirai-soka-shimin",
@@ -36,6 +46,8 @@
   },
   {
     "id": "member-0dc62c3b549d",
+    "name_kana": "なみきまさなり",
+    "committee_names": ["総務文教委員会"],
     "name": "並木正成",
     "is_active": true,
     "faction_id": "mirai-soka-shimin",
@@ -43,6 +55,8 @@
   },
   {
     "id": "member-aa119b2b1a03",
+    "name_kana": "ひらやまきょうか",
+    "committee_names": ["福祉子ども委員会"],
     "name": "平山杏香",
     "is_active": true,
     "faction_id": "mirai-soka-shimin",
@@ -50,6 +64,8 @@
   },
   {
     "id": "member-13a7afaa650f",
+    "name_kana": "まついゆみこ",
+    "committee_names": ["福祉子ども委員会"],
     "name": "松井優美子",
     "is_active": true,
     "faction_id": "mirai-soka-shimin",
@@ -57,6 +73,8 @@
   },
   {
     "id": "member-ec184a81e0f0",
+    "name_kana": "あさこきょういち",
+    "committee_names": ["総務文教委員会", "議会運営委員会"],
     "name": "浅古経一",
     "is_active": true,
     "faction_id": "jimin-mushozoku",
@@ -64,6 +82,8 @@
   },
   {
     "id": "member-4c91c41979f1",
+    "name_kana": "きむらただよし",
+    "committee_names": ["建設環境委員会"],
     "name": "木村忠義",
     "is_active": true,
     "faction_id": "jimin-mushozoku",
@@ -71,6 +91,8 @@
   },
   {
     "id": "member-bf0c6c07404f",
+    "name_kana": "しばのかつとし",
+    "committee_names": ["総務文教委員会"],
     "name": "芝野勝利",
     "is_active": true,
     "faction_id": "jimin-mushozoku",
@@ -78,6 +100,8 @@
   },
   {
     "id": "member-f504bf66ce34",
+    "name_kana": "しらいしたかお",
+    "committee_names": ["福祉子ども委員会"],
     "name": "白石孝雄",
     "is_active": true,
     "faction_id": "jimin-mushozoku",
@@ -85,6 +109,8 @@
   },
   {
     "id": "member-2d6df4fcafdb",
+    "name_kana": "たなかのりみつ",
+    "committee_names": ["福祉子ども委員会", "広報広聴委員会", "議会運営委員会"],
     "name": "田中宣光",
     "is_active": true,
     "faction_id": "jimin-mushozoku",
@@ -92,6 +118,8 @@
   },
   {
     "id": "member-609b77e052df",
+    "name_kana": "なかむらりか",
+    "committee_names": ["福祉子ども委員会", "広報広聴委員会", "議会運営委員会"],
     "name": "中村梨香",
     "is_active": true,
     "faction_id": "jimin-mushozoku",
@@ -99,6 +127,8 @@
   },
   {
     "id": "member-dbaad2b7c84c",
+    "name_kana": "やべしょうへい",
+    "committee_names": ["建設環境委員会"],
     "name": "矢部正平",
     "is_active": true,
     "faction_id": "jimin-mushozoku",
@@ -106,6 +136,8 @@
   },
   {
     "id": "member-fc9fafdf25fb",
+    "name_kana": "いしかわゆういち",
+    "committee_names": ["総務文教委員会", "議会運営委員会"],
     "name": "石川祐一",
     "is_active": true,
     "faction_id": "komeito-soka",
@@ -113,6 +145,8 @@
   },
   {
     "id": "member-00387a0bf156",
+    "name_kana": "おおこしひろこ",
+    "committee_names": ["建設環境委員会"],
     "name": "大越宏子",
     "is_active": true,
     "faction_id": "komeito-soka",
@@ -120,6 +154,8 @@
   },
   {
     "id": "member-e297b632a18a",
+    "name_kana": "かないとしはる",
+    "committee_names": ["福祉子ども委員会", "議会運営委員会"],
     "name": "金井俊治",
     "is_active": true,
     "faction_id": "komeito-soka",
@@ -127,6 +163,8 @@
   },
   {
     "id": "member-6afca6291f8d",
+    "name_kana": "ふじわらみどり",
+    "committee_names": ["総務文教委員会", "広報広聴委員会"],
     "name": "藤原みどり",
     "is_active": true,
     "faction_id": "komeito-soka",
@@ -134,6 +172,8 @@
   },
   {
     "id": "member-0471b043d417",
+    "name_kana": "もりさとる",
+    "committee_names": ["建設環境委員会"],
     "name": "森覚",
     "is_active": true,
     "faction_id": "komeito-soka",
@@ -141,6 +181,8 @@
   },
   {
     "id": "member-d4f4f5697f8f",
+    "name_kana": "きくちけいた",
+    "committee_names": ["総務文教委員会"],
     "name": "菊地慶太",
     "is_active": true,
     "faction_id": "kokumin-minshu-club",
@@ -148,6 +190,8 @@
   },
   {
     "id": "member-9d24bf7ffa60",
+    "name_kana": "きしだいすけ",
+    "committee_names": ["福祉子ども委員会", "広報広聴委員会"],
     "name": "岸大輔",
     "is_active": true,
     "faction_id": "kokumin-minshu-club",
@@ -155,6 +199,8 @@
   },
   {
     "id": "member-df6a059377c3",
+    "name_kana": "とよだたかし",
+    "committee_names": ["建設環境委員会", "議会運営委員会"],
     "name": "豊田高史",
     "is_active": true,
     "faction_id": "kokumin-minshu-club",
@@ -162,6 +208,8 @@
   },
   {
     "id": "member-a05de25b08f9",
+    "name_kana": "さとうけいじ",
+    "committee_names": ["福祉子ども委員会", "議会運営委員会"],
     "name": "佐藤敬治",
     "is_active": true,
     "faction_id": "kyosanto-soka",
@@ -169,6 +217,8 @@
   },
   {
     "id": "member-dcff7d3c5778",
+    "name_kana": "ひらのあつこ",
+    "committee_names": ["総務文教委員会", "広報広聴委員会"],
     "name": "平野厚子",
     "is_active": true,
     "faction_id": "kyosanto-soka",
@@ -176,17 +226,27 @@
   },
   {
     "id": "member-4c5b4720807b",
+    "name_kana": "かわぐちみほ",
+    "committee_names": ["建設環境委員会"],
+    "unaffiliated": true,
     "name": "河口美穂",
     "is_active": true,
     "official_profile_url": "http://www.soka-shigikai.jp/g07_giinlistS.asp?SrchID=89"
   },
   {
     "id": "member-417b950197c5",
+    "name_kana": "かわさきひさのり",
+    "committee_names": ["総務文教委員会"],
+    "unaffiliated": true,
+    "official_profile_url": "http://www.soka-shigikai.jp/g07_giinlistS.asp?SrchID=90",
     "name": "川﨑久範",
     "is_active": true
   },
   {
     "id": "member-df96165f11a3",
+    "name_kana": "よしざわてつお",
+    "committee_names": ["福祉子ども委員会"],
+    "unaffiliated": true,
     "name": "吉沢哲夫",
     "is_active": true,
     "official_profile_url": "http://www.soka-shigikai.jp/g07_giinlistS.asp?SrchID=113"

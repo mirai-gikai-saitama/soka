@@ -340,6 +340,7 @@
   "general_questions": [
     {
       "id": "soka-2023-12-q-1",
+      "questioner_id": "member-e297b632a18a",
       "council_session_id": "soka-2023-12",
       "questioner_name": "金井俊治",
       "question_type": "general",
@@ -410,6 +411,7 @@
     },
     {
       "id": "soka-2023-12-q-3",
+      "questioner_id": "member-d4f4f5697f8f",
       "council_session_id": "soka-2023-12",
       "questioner_name": "菊地慶太",
       "question_type": "general",
@@ -501,6 +503,7 @@
     },
     {
       "id": "soka-2023-12-q-5",
+      "questioner_id": "member-0471b043d417",
       "council_session_id": "soka-2023-12",
       "questioner_name": "森覚",
       "question_type": "general",
@@ -529,6 +532,7 @@
     },
     {
       "id": "soka-2023-12-q-6",
+      "questioner_id": "member-dbaad2b7c84c",
       "council_session_id": "soka-2023-12",
       "questioner_name": "矢部正平",
       "question_type": "general",
@@ -571,6 +575,7 @@
     },
     {
       "id": "soka-2023-12-q-7",
+      "questioner_id": "member-6afca6291f8d",
       "council_session_id": "soka-2023-12",
       "questioner_name": "藤原みどり",
       "question_type": "general",
@@ -606,6 +611,7 @@
     },
     {
       "id": "soka-2023-12-q-8",
+      "questioner_id": "member-417b950197c5",
       "council_session_id": "soka-2023-12",
       "questioner_name": "川﨑久範",
       "question_type": "general",
@@ -634,6 +640,7 @@
     },
     {
       "id": "soka-2023-12-q-9",
+      "questioner_id": "member-0dc62c3b549d",
       "council_session_id": "soka-2023-12",
       "questioner_name": "並木正成",
       "question_type": "general",
@@ -662,6 +669,7 @@
     },
     {
       "id": "soka-2023-12-q-10",
+      "questioner_id": "member-2d6df4fcafdb",
       "council_session_id": "soka-2023-12",
       "questioner_name": "田中宣光",
       "question_type": "general",
@@ -725,6 +733,7 @@
     },
     {
       "id": "soka-2023-12-q-12",
+      "questioner_id": "member-dcff7d3c5778",
       "council_session_id": "soka-2023-12",
       "questioner_name": "平野厚子",
       "question_type": "general",
@@ -872,6 +881,7 @@
     },
     {
       "id": "soka-2023-12-q-15",
+      "questioner_id": "member-dd73bd93bab7",
       "council_session_id": "soka-2023-12",
       "questioner_name": "田川浩司",
       "question_type": "general",
@@ -907,6 +917,7 @@
     },
     {
       "id": "soka-2023-12-q-16",
+      "questioner_id": "member-aa119b2b1a03",
       "council_session_id": "soka-2023-12",
       "questioner_name": "平山杏香",
       "question_type": "general",
@@ -942,6 +953,7 @@
     },
     {
       "id": "soka-2023-12-q-17",
+      "questioner_id": "member-79845cb1e117",
       "council_session_id": "soka-2023-12",
       "questioner_name": "佐藤憲和",
       "question_type": "general",
@@ -993,6 +1005,9 @@
   "committee_meetings": [
     {
       "id": "soka-2023-12-somu-bunkyo-2023-12-20",
+      "committee_kind": "常任委員会",
+      "evidence": "minutes",
+      "attendance": [{"member_id": "member-aa119b2b1a03", "spoke": false}, {"member_id": "member-dd73bd93bab7", "spoke": false}, {"member_id": "member-e297b632a18a", "spoke": true}, {"member_id": "member-6afca6291f8d", "spoke": false}, {"member_id": "member-2d6df4fcafdb", "spoke": true}, {"member_id": "member-417b950197c5", "spoke": false}],
       "committee_slug": "somu-bunkyo",
       "committee_name": "総務文教委員会",
       "meeting_date": "2023-12-20",
@@ -1003,6 +1018,9 @@
     },
     {
       "id": "soka-2023-12-fukushi-kodomo-2023-12-15",
+      "committee_kind": "常任委員会",
+      "evidence": "minutes",
+      "attendance": [{"member_id": "member-dbaad2b7c84c", "spoke": false}, {"member_id": "member-dcff7d3c5778", "spoke": true}, {"member_id": "member-0dc62c3b549d", "spoke": false}, {"member_id": "member-79845cb1e117", "spoke": true}, {"member_id": "member-0471b043d417", "spoke": false}, {"member_id": "member-13a7afaa650f", "spoke": false}, {"member_id": "member-eca592ffe447", "spoke": false}, {"member_id": "member-fc9fafdf25fb", "spoke": false}],
       "committee_slug": "fukushi-kodomo",
       "committee_name": "福祉子ども委員会",
       "meeting_date": "2023-12-15",
@@ -1013,6 +1031,9 @@
     },
     {
       "id": "soka-2023-12-kensetsu-kankyo-2023-12-14",
+      "committee_kind": "常任委員会",
+      "evidence": "minutes",
+      "attendance": [{"member_id": "member-f504bf66ce34", "spoke": false}, {"member_id": "member-4c91c41979f1", "spoke": false}, {"member_id": "member-bf0c6c07404f", "spoke": false}, {"member_id": "member-ff96f1767afa", "spoke": false}, {"member_id": "member-d4f4f5697f8f", "spoke": true}, {"member_id": "member-a7e8c1eadf7f", "spoke": true}, {"member_id": "member-df96165f11a3", "spoke": true}],
       "committee_slug": "kensetsu-kankyo",
       "committee_name": "建設環境委員会",
       "meeting_date": "2023-12-14",
@@ -1023,6 +1044,9 @@
     },
     {
       "id": "soka-2023-12-fukushi-kodomo-2023-12-13",
+      "committee_kind": "常任委員会",
+      "evidence": "minutes",
+      "attendance": [{"member_id": "member-dbaad2b7c84c", "spoke": false}, {"member_id": "member-dcff7d3c5778", "spoke": true}, {"member_id": "member-0dc62c3b549d", "spoke": false}, {"member_id": "member-79845cb1e117", "spoke": true}, {"member_id": "member-0471b043d417", "spoke": true}, {"member_id": "member-13a7afaa650f", "spoke": true}, {"member_id": "member-eca592ffe447", "spoke": false}, {"member_id": "member-fc9fafdf25fb", "spoke": true}],
       "committee_slug": "fukushi-kodomo",
       "committee_name": "福祉子ども委員会",
       "meeting_date": "2023-12-13",
@@ -1033,6 +1057,9 @@
     },
     {
       "id": "soka-2023-12-somu-bunkyo-2023-12-12",
+      "committee_kind": "常任委員会",
+      "evidence": "minutes",
+      "attendance": [{"member_id": "member-aa119b2b1a03", "spoke": false}, {"member_id": "member-dd73bd93bab7", "spoke": false}, {"member_id": "member-e297b632a18a", "spoke": true}, {"member_id": "member-6afca6291f8d", "spoke": true}, {"member_id": "member-2d6df4fcafdb", "spoke": true}, {"member_id": "member-417b950197c5", "spoke": true}],
       "committee_slug": "somu-bunkyo",
       "committee_name": "総務文教委員会",
       "meeting_date": "2023-12-12",

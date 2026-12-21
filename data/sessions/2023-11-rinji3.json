@@ -23,6 +23,9 @@
   "committee_meetings": [
     {
       "id": "soka-2023-11-rinji3-kensetsu-kankyo-2023-11-01",
+      "committee_kind": "常任委員会",
+      "evidence": "minutes",
+      "attendance": [{"member_id": "member-f504bf66ce34", "spoke": false}, {"member_id": "member-4c91c41979f1", "spoke": false}, {"member_id": "member-bf0c6c07404f", "spoke": false}, {"member_id": "member-ff96f1767afa", "spoke": true}, {"member_id": "member-d4f4f5697f8f", "spoke": false}, {"member_id": "member-a7e8c1eadf7f", "spoke": false}, {"member_id": "member-df96165f11a3", "spoke": false}],
       "committee_slug": "kensetsu-kankyo",
       "committee_name": "建設環境委員会",
       "meeting_date": "2023-11-01",
